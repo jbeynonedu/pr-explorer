@@ -11,3 +11,5 @@
 
 ## Pantheism (TOOL-EXACT)
 - "At its most general, pantheism may be understood either (a) positively, as the view that God is identical with the cosmos (i.e., the view that there exists nothing which is outside of God), or (b) negatively, as the rejection of any view that [...] considers God as distinct from the universe." (lead; the two snippets joined at the omission)
+- Pantheism author: William Mander (first published 1 Oct 2012, rev. 17 Aug 2023) — reported by the checker's WebFetch, 27 Nov 2026.
+- Pantheism (TOOL, checker): "many pantheists would deny that God is personal".

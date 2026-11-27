@@ -15,15 +15,15 @@ sources: [aquinas-summa-q25, sep-omnipotence]
 
 ## Able to do anything logically possible
 
-Read literally, "all-powerful" might mean able to bring about anything whatsoever, even a square circle. Thomas Aquinas (c. 1225–1274) held that this idea is incoherent. In the *Summa Theologiae* (1265–1274) he argues that omnipotence covers only what is possible:
+Read literally, "all-powerful" might mean able to bring about anything whatsoever, even a square circle. Thomas Aquinas (c. 1225–1274) held that this idea is incoherent, though a few philosophers have defended it. In the *Summa Theologiae* (1265–1274) he argues that omnipotence covers only what is possible:
 
-> everything that does not imply a contradiction in terms, is numbered amongst those possible things, in respect of which God is called omnipotent [...] Hence it is better to say that such things cannot be done, than that God cannot do them.
+> everything that does not imply a contradiction in terms, is numbered amongst those possible things, in respect of which God is called omnipotent: whereas whatever implies contradiction does not come within the scope of divine omnipotence, because it cannot have the aspect of possibility. Hence it is better to say that such things cannot be done, than that God cannot do them.
 >
 > — Aquinas, *Summa Theologiae* I, q. 25, a. 3 (trans. Fathers of the English Dominican Province)
 
 In other words, a "square circle" is not a task that God fails at: the words describe nothing that could be done. On the same reasoning, Aquinas holds that God cannot change the past, since for something past not to have happened is a contradiction.
 
-Philosophers have since found further limits. Even an omnipotent being could not cause another person's *free* choice, if free choices are uncaused. So one common definition of omnipotence is power that no being could exceed, rather than power to do absolutely everything.
+Philosophers have since found further limits. If free will in the libertarian sense is real, even an omnipotent being could not cause another person's free choice. So omnipotence may instead be defined as maximal power: power that no being could exceed.
 
 ## The paradox of the stone
 
@@ -45,15 +45,15 @@ Dictionary:
 S ⊃ N, ~S ⊃ N, S ∨ ~S ∴ N
 ```
 
-This is a [constructive dilemma](constructive-dilemma) whose two consequents are the same, and it is [valid](valid). So the dispute is about whether it is [sound](sound).
+This is a [constructive dilemma](constructive-dilemma) whose two consequents are the same, and it is [valid](valid). Premise 3 cannot be false, so the dispute is about premises 1 and 2.
 
-**The main reply.** For a being that is omnipotent by its very nature, "a stone its maker cannot lift" describes something impossible, like a square circle. Failing to make it is not a lack of power, so in premise 2 "something God cannot do" is not a genuine limit. On Aquinas's terms, such a stone cannot be made, rather than God being unable to make it.
+**A first reply.** For a being that is omnipotent by its very nature, "a stone its maker cannot lift" describes something impossible, like a square circle. Failing to make it is not a lack of power, so in premise 2 "something God cannot do" is not a genuine limit. On Aquinas's terms, such a stone cannot be made, rather than God being unable to make it.
 
-**A second reply** applies to a being that is omnipotent but could cease to be. Such a being could make the stone and then stop being omnipotent, so it can do both things, at different times.
+**A second reply** applies to a being that is omnipotent but could cease to be. Such a being could make the stone and then stop being omnipotent, so it can do both things, at different times. Classical theists hold that God is omnipotent by nature, so for them the first reply is the relevant one.
 
 ## Omnipotence and goodness
 
-Aquinas also holds that God cannot sin, because sinning is a failure in action and so a lack of power, not an exercise of it. Critics argue that if God cannot do evil, there is something God cannot do; defenders reply that omnipotence does not require every power that a weaker being has. How omnipotence fits with perfect goodness is central to [the problem of evil](problem-of-evil).
+Aquinas also holds that God cannot sin: to be able to sin is to be able to fall short in action, which he says is incompatible with omnipotence. Critics argue that if God cannot do evil, there is something God cannot do. Defenders reply that omnipotence does not require every power that some other being has. How much evil, if any, is compatible with an omnipotent and morally perfect God is central to [the problem of evil](problem-of-evil).
 
 ## Related concepts
 [God (god, gods)](god) · [Omniscience](omniscience) · [Benevolence](benevolence) · [The problem of evil/suffering](problem-of-evil) · [Constructive dilemma](constructive-dilemma) · [Deductively valid and invalid](valid) · [Sound and unsound](sound)

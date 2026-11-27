@@ -32,3 +32,6 @@
 - "The term “God” is used with a wide variety of different meanings. These tend to fall, however, into two main groups. On the one hand, there are metaphysical interpretations of the term: God is a prime mover, or a first cause, or a necessary being that has its necessity of itself, or the ground of being, or a being whose essence is identical with its existence."
 - "On the other hand, there are interpretations that connect the term “God” in a clear and relatively straightforward way with religious attitudes, such as those of worship"
 - "A natural answer is that God must be a person who, at the very least, is very powerful, very knowledgeable, and morally very good."
+- "Alternatively, it has been argued that the world is a better place if people develop desirable traits of character—such as patience, and courage—by struggling against obstacles, including suffering." (§1.3, EXACT, added at checking)
+- "God’s allowing natural evils is justified because the existence of natural evils is entailed by natural laws, and a world without natural laws would be a much worse world." (§7.4, EXACT; theodicy as described by Tooley, who then objects)
+- SUMMARY §7.1: objections Tooley raises to soul-making include animal pain and the suffering of young children.

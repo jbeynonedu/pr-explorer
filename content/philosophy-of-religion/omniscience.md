@@ -6,14 +6,14 @@ units: [2]
 section: philosophy-of-religion
 status: drafted
 related: [god, proposition, omnipotence, benevolence, problem-of-evil, hypothetical-syllogism, valid, free-will, determinism]
-sources: [sep-omniscience, boethius-consolation-james]
+sources: [sep-omniscience, boethius-consolation-james, sep-problem-of-evil]
 ---
 
 # Omniscience
 
 **Omniscience is complete or maximal knowledge: knowing every true [proposition](proposition). Along with omnipotence and perfect goodness, it is usually counted among the central attributes of [God](god).** Some definitions add that an omniscient being believes nothing false.
 
-Philosophers dispute what complete knowledge includes. The best-known question is whether it includes knowledge of the future, and in particular of what people will freely choose.
+Philosophers dispute what complete knowledge includes. A central question is whether it includes knowledge of the future, and in particular of what people will freely choose.
 
 ## Foreknowledge and free will
 
@@ -35,9 +35,9 @@ Dictionary:
 K ⊃ N, N ⊃ ~F ∴ K ⊃ ~F
 ```
 
-This is a [hypothetical syllogism](hypothetical-syllogism), so it is [valid](valid) as long as each statement keeps the same meaning throughout. Responses therefore question a premise, or the meaning of "necessary".
+This is a [hypothetical syllogism](hypothetical-syllogism), so it is [valid](valid) as long as each statement keeps the same meaning throughout. Responses therefore question a premise or the meaning of "necessary", or accept the argument and deny that God knows free actions in advance.
 
-**Boethius: God is outside time.** Boethius (c. 475–526?), in *The Consolation of Philosophy*, accepts the argument but denies that God has *fore*knowledge. God sees all of time at once, in an eternal present:
+**Boethius: God is outside time.** Boethius (c. 475–526?), in *The Consolation of Philosophy* (c. 524), accepts the argument but denies that God has *fore*knowledge. God sees all of time at once, in an eternal present:
 
 > thou wilt more rightly deem it not foreknowledge as of something future, but knowledge of a moment that never passes.
 >
@@ -47,12 +47,12 @@ He compares this to ordinary seeing: when you watch someone walking, your seeing
 
 **Aquinas: an ambiguity in premise 1.** Thomas Aquinas (c. 1225–1274) pointed out that premise 1 can mean two things:
 
-- *It is necessary that, if God knows you will do it, you will do it.* This is true. But it does not say that your action is necessary, so premise 2 no longer connects with it and the argument fails.
+- *It is necessary that, if God knows you will do it, you will do it.* This is true. But the consequent of premise 1 is then no longer the antecedent of premise 2, so the argument is invalid.
 - *If God knows you will do it, then your doing it is a necessary truth.* This links to premise 2, but it is false: God knows contingent truths as well as necessary ones.
 
-On either reading, the argument fails. A harder version of the argument avoids this ambiguity by relying on the fixed past: God's belief yesterday about what you will do is now past and cannot be changed, and it seems to follow that neither can your action. Replies to this version are still debated.
+On either reading, the argument fails. (Boethius had drawn a similar distinction between two kinds of necessity.) A harder version of the argument relies on the fixed past. God's belief yesterday about what you will do is now past and cannot be changed. It seems to follow that your action cannot be changed either. Replies to this version are still debated.
 
-**Open theism.** Some philosophers accept the argument and limit omniscience instead: the future free actions of creatures are not yet there to be known, so not knowing them is no defect. Critics reply that this makes it harder to explain how God guides the world.
+**Open theism.** Some philosophers accept the argument and deny that omniscience extends to future free actions. On this view the future is left open, to make room for human freedom. Critics reply that this makes it harder to explain how God guides the world.
 
 ## Why it matters
 

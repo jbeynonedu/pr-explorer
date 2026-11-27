@@ -16,7 +16,7 @@ sources: [sep-concept-of-religion, sep-concepts-of-god, abs-census-2021, kierkeg
 <!-- tab: What religion is -->
 ## Defining religion
 
-**Substantive definitions** define religion by what is believed. The narrowest require belief in a supreme god: Edward Herbert (1583–1648) listed five "common notions" of religion, beginning with belief in a supreme deity. Edward Burnett Tylor (1832–1917) widened this in 1871 to belief in spiritual beings of any kind. Later definitions widened it again, to belief in an unseen order of things. Only the widest of these includes non-theistic forms of Buddhism, which are today widely counted as religions. Whether any single belief is common to all religions is an open question.
+**Substantive definitions** define religion by what is believed. The narrowest require belief in a supreme god: Edward Herbert (1583–1648) listed five "Common Notions" of religion, beginning with belief in a supreme deity. Edward Burnett Tylor (1832–1917) widened this in 1871 to belief in spiritual beings of any kind. Later definitions widened it again, to belief in an unseen order of things. Only the widest of these includes non-theistic forms of Buddhism, which are today widely counted as religions. Whether any single belief is common to all religions is an open question.
 
 **Functional definitions** define religion by what it does: for example, uniting people into a moral community, or organising a person's highest concern. Because they do not depend on any particular belief, they can count nationalism, capitalism or Marxism as religions. A substantive and a functional definition can pick out quite different practices.
 
@@ -32,16 +32,16 @@ Some scholars argue that the concept of religion itself was shaped by Christian,
 
 ## Religion and god
 
-Not every religion centres on a creator [god](god). The Advaita Vedanta tradition is non-theistic, and in Theravada Buddhism and Daoism the central aim is usually a quest for the ultimate good rather than the worship of a god. The arguments in this topic concern God as conceived in classical theism: the God of Judaism, Christianity and Islam.
+Not every religion centres on a personal [god](god). The Advaita Vedanta tradition is non-theistic, and in Theravada Buddhism and Daoism the central aim is usually a quest for the ultimate good rather than the worship of a god. The arguments for and against God's existence usually concern God as a maximally great being: omnipotent, omniscient, perfectly good and omnipresent.
 
 ## Religion in Australia
 
-In the 2021 Census, the most common responses to the religion question were Christianity (43.9%), no religion (38.9%), Islam (3.2%), Hinduism (2.7%) and Buddhism (2.4%). "No religion" rose from 30.1% in 2016. The question is optional and records *affiliation*: the religion a person names, which may differ from what they believe or practise.
+In the 2021 Census, the most common responses to the religion question were Christianity (43.9%), no religion (38.9%), Islam (3.2%), Hinduism (2.7%) and Buddhism (2.4%). "No religion" rose from 30.1% in 2016. The question is optional and records *affiliation*: the religion a person names, which may differ from their practice of or participation in a religion.
 
 <!-- tab: Faith and reason -->
 ## Faith and reason
 
-The arguments for God's existence and the [problem of evil](problem-of-evil) treat religious belief as something to be judged by reasons. Three well-known discussions ask whether that is the right way to judge it.
+The arguments for God's existence and the [problem of evil](problem-of-evil) treat religious belief as something to be judged by reasons. Three well-known discussions ask how faith and reason relate.
 
 ## Kierkegaard: faith beyond reason
 
@@ -49,15 +49,15 @@ The arguments for God's existence and the [problem of evil](problem-of-evil) tre
 
 > He believed by virtue of the absurd
 >
-> — Kierkegaard, *Fear and Trembling*, "Problemata: Preliminary Expectoration" (trans. Lowrie)
+> — Kierkegaard (as Johannes de silentio), *Fear and Trembling*, "Problemata: Preliminary Expectoration" (trans. Lowrie)
 
 In other words, Abraham believed that God would not in the end take Isaac, though no human calculation could support that belief: it was "absurd" that God, having required the sacrifice, would withdraw the requirement. The book asks whether Abraham's relation to God can override ethics, which it treats as what applies to everyone and can be publicly explained.
 
-The phrase "leap of faith" does not appear in *Fear and Trembling*. Kierkegaard's works use "leap" elsewhere: *The Concept of Anxiety* (1844), another pseudonymous work, says a free action comes from a leap and cannot be shown to be necessary. Whether he held that faith requires rejecting reason is disputed among his interpreters.
+*Fear and Trembling* uses the word "leap" in other ways, but never the phrase "leap of faith". *The Concept of Anxiety* (1844), another pseudonymous work, says a morally free action comes from a leap and cannot be seen as necessary. Whether he held that faith requires rejecting reason is disputed among his interpreters.
 
 ## Pascal: wagering on God
 
-Blaise Pascal (1623–1662) left notes, published after his death as the *Pensées* (1670), that include the argument known as Pascal's Wager. It begins from the claim that "Reason cannot decide this question" of whether God exists. Yet you must choose, and Pascal compares the outcomes:
+Blaise Pascal (1623–1662) left notes, published after his death as the *Pensées* (1670), that include the argument known as Pascal's Wager. It rests on the claim that "Reason cannot decide this question" of whether God exists. Yet you must choose. The Wager is commonly set out as a table of outcomes:
 
 | | God exists | God does not exist |
 | --- | --- | --- |
@@ -71,6 +71,8 @@ Pascal raises an objection himself: what if you cannot make yourself believe? Hi
 - **Many gods.** If reason cannot decide, other religions' gods are also live options, and the same reasoning could favour any of them. Defenders reply that some of these hypotheses are more probable than others.
 - **Belief and evidence.** Even if wagering serves your interests, belief may still need to be proportioned to the evidence (compare [credible](credible)).
 - **Motive.** A God might not reward belief adopted for self-interested reasons.
+
+Defenders have offered replies to each objection, and the debate continues.
 
 ## Flew: the invisible gardener
 
