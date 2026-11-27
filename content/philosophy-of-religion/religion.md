@@ -4,7 +4,7 @@ title: Religion
 type: term
 units: [2]
 section: philosophy-of-religion
-status: drafted
+status: checked
 related: [god, ontological-argument, cosmological-argument, teleological-argument, problem-of-evil, necessary-sufficient, credible, falsification, pseudoscience, morality]
 sources: [sep-concept-of-religion, sep-concepts-of-god, abs-census-2021, kierkegaard-fear-trembling, sep-kierkegaard, pascal-pensees-krailsheimer, sep-pascal-wager, flew-falsification, law-2023]
 ---
@@ -32,7 +32,7 @@ Some scholars argue that the concept of religion itself was shaped by Christian,
 
 ## Religion and god
 
-Not every religion centres on a personal [god](god). The Advaita Vedanta tradition is non-theistic, and in Theravada Buddhism and Daoism the central aim is usually a quest for the ultimate good rather than the worship of a god. The arguments for and against God's existence usually concern God as a maximally great being: omnipotent, omniscient, perfectly good and omnipresent.
+Not every religion centres on a personal [god](god). The Advaita Vedanta tradition is non-theistic, and in Theravada Buddhism and Daoism the central aim is usually a quest for the ultimate good rather than the worship of a god. Many of the arguments for and against God's existence concern God as a maximally great being: omnipotent, omniscient, perfectly good and omnipresent.
 
 ## Religion in Australia
 
@@ -72,7 +72,7 @@ Pascal raises an objection himself: what if you cannot make yourself believe? Hi
 - **Belief and evidence.** Even if wagering serves your interests, belief may still need to be proportioned to the evidence (compare [credible](credible)).
 - **Motive.** A God might not reward belief adopted for self-interested reasons.
 
-Defenders have offered replies to each objection, and the debate continues.
+Each objection has been disputed, and the debate continues.
 
 ## Flew: the invisible gardener
 

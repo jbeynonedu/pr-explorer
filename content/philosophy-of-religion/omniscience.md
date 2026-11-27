@@ -4,7 +4,7 @@ title: Omniscience
 type: term
 units: [2]
 section: philosophy-of-religion
-status: drafted
+status: checked
 related: [god, proposition, omnipotence, benevolence, problem-of-evil, hypothetical-syllogism, valid, free-will, determinism]
 sources: [sep-omniscience, boethius-consolation-james, sep-problem-of-evil]
 ---
@@ -43,14 +43,14 @@ This is a [hypothetical syllogism](hypothetical-syllogism), so it is [valid](val
 >
 > — Boethius, *The Consolation of Philosophy*, Book V, prose 6 (trans. H. R. James)
 
-He compares this to ordinary seeing: when you watch someone walking, your seeing does not make them walk. Critics reply that a similar argument can be built from the fact that it was already true, in the past, that God eternally knows what you will do.
+He compares this to ordinary seeing: when you watch someone walking, your seeing does not make them walk.
 
 **Aquinas: an ambiguity in premise 1.** Thomas Aquinas (c. 1225–1274) pointed out that premise 1 can mean two things:
 
 - *It is necessary that, if God knows you will do it, you will do it.* This is true. But the consequent of premise 1 is then no longer the antecedent of premise 2, so the argument is invalid.
 - *If God knows you will do it, then your doing it is a necessary truth.* This links to premise 2, but it is false: God knows contingent truths as well as necessary ones.
 
-On either reading, the argument fails. (Boethius had drawn a similar distinction between two kinds of necessity.) A harder version of the argument relies on the fixed past. God's belief yesterday about what you will do is now past and cannot be changed. It seems to follow that your action cannot be changed either. Replies to this version are still debated.
+On either reading, the argument fails. (Boethius had drawn a similar distinction between two kinds of necessity.) A harder version of the argument relies on the fixed past. God's belief yesterday about what you will do is now past and cannot be changed. It seems to follow that your action cannot be changed either. Critics of Boethius argue that this version applies even to a God outside time, since it was already true in the past that God eternally knows what you will do. Replies to this version are still debated.
 
 **Open theism.** Some philosophers accept the argument and deny that omniscience extends to future free actions. On this view the future is left open, to make room for human freedom. Critics reply that this makes it harder to explain how God guides the world.
 

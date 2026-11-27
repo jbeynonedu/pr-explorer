@@ -4,7 +4,7 @@ title: Good
 type: term
 units: [2, 3]
 section: philosophy-of-religion
-status: drafted
+status: checked
 related: [evil, benevolence, god, descriptive-normative, is-ought, appeal-to-nature, constructive-dilemma, value, morality, ethics]
 sources: [sep-intrinsic-value, plato-euthyphro-jowett, sep-theological-voluntarism]
 ---
@@ -50,14 +50,14 @@ Dictionary:
 W ∨ B, W ⊃ A, B ⊃ I ∴ A ∨ I
 ```
 
-The argument is a valid [constructive dilemma](constructive-dilemma), so the debate is about its premises. Critics press both horns; defenders dispute premise 1 or premise 2.
+The argument is a valid [constructive dilemma](constructive-dilemma), so the debate is about its premises. Critics press both horns; defenders dispute premise 2 or premise 3.
 
 - **The first horn** is the view called divine command theory (more broadly, theological voluntarism). If God's commands could have been otherwise, morality seems arbitrary, and it seems that if God commanded torture, torture would be obligatory. And if goodness just is what God wills, God's goodness seems to consist only in meeting a standard God has set for Godself, which hardly seems admirable.
-- **The second horn** seems to make goodness a standard outside God that God must follow. Some theists hold that this would limit God's freedom and power.
+- **The second horn** seems to make goodness a standard outside God that God must follow. Some theists hold that this would limit God's power.
 
 **Replies.** Defenders answer in two main ways:
 
-- Some reject premise 1 as incomplete: goodness is grounded in God, for example as likeness to God, so it is neither independent of God nor a matter of God's commands. Commands then account only for moral *obligation*.
+- Some deny premise 3: God commands what is good because it is good, but goodness is grounded in God, for example as likeness to God, so it is not independent of God. Commands then account only for moral *obligation*.
 - Others deny premise 2: God's commands are limited by God's reasons, such as being benevolent and just, so a horrendous command could never be given.
 
 Critics answer that the theory still implies that torture *would* be obligatory if God commanded it, and that this counts against it. Defenders have replied to this objection too, and the debate continues.

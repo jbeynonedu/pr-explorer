@@ -4,7 +4,7 @@ title: Benevolence
 type: term
 units: [2]
 section: philosophy-of-religion
-status: drafted
+status: checked
 related: [god, good, evil, omnipotence, omniscience, problem-of-evil]
 sources: [sep-theological-voluntarism, sep-concepts-of-god, sep-problem-of-evil, iep-logical-problem-of-evil]
 ---
@@ -17,7 +17,7 @@ Benevolence is one part of what it means to call God [good](good). Saying that G
 
 ## What would a perfectly good being do?
 
-The [problem of evil](problem-of-evil) turns on this question. One simple version uses the premise that if God is morally perfect, then God wants to eliminate all evil. The argument needs some premise about what a good being would want, but this one is open to challenge. Some evils may be logically necessary for goods that outweigh them. For example, people may develop courage and patience by struggling against suffering, and the possibility of moral evil may be the price of free will. If there are such evils, a perfectly good being might not want to eliminate them. So a more careful premise says that a perfectly good and all-knowing being would prevent an evil *unless* doing so would allow an equal or greater evil. The same holds if preventing it would rule out an equal or greater good.
+The [problem of evil](problem-of-evil) turns on this question. One simple version uses the premise that if God is morally perfect, then God wants to eliminate all evil. The argument needs some premise about what a good being would want, but this one is open to challenge. Some evils may be logically necessary for goods that outweigh them. For example, people may develop courage and patience by struggling against suffering, and the possibility of moral evil may be the price of free will. If there are such evils, a perfectly good being might not want to eliminate them. So a more careful premise says that a perfectly good and all-knowing being would prevent an evil, if it can, *unless* doing so would allow an equal or greater evil. The same holds if preventing it would rule out an equal or greater good.
 
 Philosophers of religion call a reason that would justify allowing an evil a **morally sufficient reason**. A human example: parents who let their child feel the pain of a vaccination have a morally sufficient reason, the child's long-term health. Theists claim that if God has reasons for allowing evil, they will probably be something like this. Critics reply that many evils, such as the suffering of animals and young children, are hard to explain in this way. Whether any such reasons could cover the evils that actually occur is the central dispute in [the problem of evil](problem-of-evil).
 

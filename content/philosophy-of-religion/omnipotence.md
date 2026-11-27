@@ -4,7 +4,7 @@ title: Omnipotence
 type: term
 units: [2]
 section: philosophy-of-religion
-status: drafted
+status: checked
 related: [god, omniscience, benevolence, problem-of-evil, constructive-dilemma, valid, sound]
 sources: [aquinas-summa-q25, sep-omnipotence]
 ---
@@ -45,11 +45,11 @@ Dictionary:
 S ⊃ N, ~S ⊃ N, S ∨ ~S ∴ N
 ```
 
-This is a [constructive dilemma](constructive-dilemma) whose two consequents are the same, and it is [valid](valid). Premise 3 cannot be false, so the dispute is about premises 1 and 2.
+This is a form of [constructive dilemma](constructive-dilemma) whose two consequents are the same, and it is [valid](valid). Premise 3 cannot be false, so the dispute is about premises 1 and 2.
 
 **A first reply.** For a being that is omnipotent by its very nature, "a stone its maker cannot lift" describes something impossible, like a square circle. Failing to make it is not a lack of power, so in premise 2 "something God cannot do" is not a genuine limit. On Aquinas's terms, such a stone cannot be made, rather than God being unable to make it.
 
-**A second reply** applies to a being that is omnipotent but could cease to be. Such a being could make the stone and then stop being omnipotent, so it can do both things, at different times. Classical theists hold that God is omnipotent by nature, so for them the first reply is the relevant one.
+**A second reply** applies to a being that is omnipotent but could cease to be. Such a being could make the stone while omnipotent. Only after it had stopped being omnipotent would there be a stone it could not lift. Classical theists hold that God is omnipotent by nature, so for them the first reply is the relevant one.
 
 ## Omnipotence and goodness
 

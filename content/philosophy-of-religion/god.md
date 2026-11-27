@@ -4,7 +4,7 @@ title: God (god, gods)
 type: term
 units: [2]
 section: philosophy-of-religion
-status: drafted
+status: checked
 related: [religion, omnipotence, omniscience, benevolence, good, ontological-argument, cosmological-argument, teleological-argument, problem-of-evil, proposition]
 sources: [sep-concepts-of-god, sep-monotheism, sep-problem-of-evil, sep-atheism-pantheism, sep-omnipotence, sep-omniscience]
 ---
@@ -22,7 +22,7 @@ Theism conceives of God as maximally great: so perfect that nothing greater can 
 - perfectly [good](benevolence)
 - omnipresent: present everywhere
 
-God is also held to create, sustain and govern the world. Classical Christian theists have added further attributes: simplicity, timelessness (being outside time altogether), immutability (having no real properties that can change) and impassibility (being unaffected by creatures). These further attributes are debated among theists themselves, impassibility most of all. The famous wording by Anselm of Canterbury (1033–1109) of the idea of a perfect being, and the argument he built on it, are set out in [ontological argument(s)](ontological-argument).
+God is also held to create, sustain and govern the world. Classical Christian theists have added further attributes: simplicity, timelessness (being outside time altogether), immutability (having no real properties that can change) and impassibility (being unaffected by creatures). These further attributes are debated among theists themselves. The famous wording by Anselm of Canterbury (1033–1109) of the idea of a perfect being, and the argument he built on it, are set out in [ontological argument(s)](ontological-argument).
 
 ## Two ways of thinking about God
 

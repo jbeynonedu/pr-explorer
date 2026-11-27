@@ -4,7 +4,7 @@ title: Evil
 type: term
 units: [2, 3]
 section: philosophy-of-religion
-status: drafted
+status: checked
 related: [good, benevolence, god, problem-of-evil, suffering, morality, ethics]
 sources: [sep-concept-of-evil, augustine-city-of-god-dods, sep-problem-of-evil]
 ---
@@ -22,7 +22,7 @@ Evil in the broad sense is usually divided into two kinds:
 - **Moral evil** results from the intentions or negligence of moral agents: a murder, a lie, a theft.
 - **Natural evil** does not: a cyclone, a disease, a toothache.
 
-The distinction matters in [the problem of evil](problem-of-evil). Free will is often appealed to in explaining why God allows moral evil, but critics point out that it does not obviously explain natural evil. One reply is that a world governed by regular natural laws makes effective action possible, and such laws will sometimes cause harm.
+The distinction matters in [the problem of evil](problem-of-evil). Free will is often appealed to in explaining why God allows moral evil, but critics point out that it does not obviously explain natural evil. One reply is that natural evils follow from natural laws, and a world without natural laws would be much worse.
 
 ## Evil as privation
 
@@ -34,7 +34,7 @@ Augustine of Hippo (354–430) at first accepted Manichaeism, a religion that ta
 
 In other words, evil is like a hole: disease is the absence of health, and sin is the absence of virtue. If this is right, God creates no evil, since everything God creates is good.
 
-Critics raise two objections. First, even if God creates no evil, we must still ask why God allows these absences. Second, some evils seem real, not missing: pain is a distinct experience that is bad in itself, and a sadistic torturer is not merely lacking kindness but wants others to suffer. The first objection shows that the privation view answers only part of the problem of evil. Defenders of the privation view have replied to the second objection, and the debate continues.
+Critics raise two objections. First, even if God creates no evil, we must still ask why God allows these absences. Second, some evils seem real, not missing: pain is a distinct experience that is bad in itself, and a sadistic torturer is not merely lacking kindness but wants others to suffer. On the first objection, the privation view answers only part of the problem of evil. Defenders of the privation view have replied to these objections, and the debate continues.
 
 ## Evil in ethics
 
