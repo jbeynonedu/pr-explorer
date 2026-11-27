@@ -4,7 +4,7 @@ title: God (god, gods)
 type: term
 units: [2]
 section: philosophy-of-religion
-status: checked
+status: approved
 related: [religion, omnipotence, omniscience, benevolence, good, ontological-argument, cosmological-argument, teleological-argument, problem-of-evil, proposition]
 sources: [sep-concepts-of-god, sep-monotheism, sep-problem-of-evil, sep-atheism-pantheism, sep-omnipotence, sep-omniscience]
 ---

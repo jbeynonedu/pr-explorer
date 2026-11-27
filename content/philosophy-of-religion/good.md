@@ -4,7 +4,7 @@ title: Good
 type: term
 units: [2, 3]
 section: philosophy-of-religion
-status: checked
+status: approved
 related: [evil, benevolence, god, descriptive-normative, is-ought, appeal-to-nature, constructive-dilemma, value, morality, ethics]
 sources: [sep-intrinsic-value, plato-euthyphro-jowett, sep-theological-voluntarism]
 ---

@@ -4,7 +4,7 @@ title: Evil
 type: term
 units: [2, 3]
 section: philosophy-of-religion
-status: checked
+status: approved
 related: [good, benevolence, god, problem-of-evil, suffering, morality, ethics]
 sources: [sep-concept-of-evil, augustine-city-of-god-dods, sep-problem-of-evil]
 ---

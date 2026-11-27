@@ -4,7 +4,7 @@ title: Omniscience
 type: term
 units: [2]
 section: philosophy-of-religion
-status: checked
+status: approved
 related: [god, proposition, omnipotence, benevolence, problem-of-evil, hypothetical-syllogism, valid, free-will, determinism]
 sources: [sep-omniscience, boethius-consolation-james, sep-problem-of-evil]
 ---

@@ -42,7 +42,10 @@ Dictionary:
 - `N = "There is something God cannot do."`
 
 ```sf
-S ⊃ N, ~S ⊃ N, S ∨ ~S ∴ N
+1. S ⊃ N
+2. ~S ⊃ N
+3. S ∨ ~S
+C. N
 ```
 
 This is a form of [constructive dilemma](constructive-dilemma) whose two consequents are the same, and it is [valid](valid). Premise 3 cannot be false, so the dispute is about premises 1 and 2.
