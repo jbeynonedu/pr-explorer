@@ -13,3 +13,8 @@
 - §1: Religious attitudes seem appropriate only if their object is maximally great ("so perfect and splendid that nothing greater is conceivable"); conceptions of maximal greatness vary between traditions. Theistic Vedanta (Ramanuja, 1017?–1137?; Madhva, 1197–1276) treats Brahman/Vishnu as personal, omniscient, omnipotent, omnipresent, all merciful.
 - §2: Classical Christian theists add simplicity, timelessness, immutability, impassibility. Timelessness: God "altogether outside of time". Impassibility is debated: Hartshorne argues a perfect being would be responsive to suffering; Anselm, Bernard and Aquinas offer ways to reconcile compassion with impassibility.
 - §4: Limited deities: Plato's demiurge (*Timaeus*); process theism (Hartshorne: God's power and knowledge limited but as perfect as possible); J. S. Mill (*Theism*, 1874): evidence suggests a designer of great but limited power and some benevolence; Mill finds the evidence incompatible with unlimited power, intelligence and benevolence.
+
+## Added at drafting (EXACT, via project search of the Project PDF, 27 Nov 2026)
+- "The object of attitudes valorized in the major religious traditions is typically regarded as maximally great. Conceptions of maximal greatness differ but theists believe that a maximally great reality must be a maximally great person or God." (lead)
+- "These attitudes seem fully appropriate only if their object is maximally great—so perfect and splendid that nothing greater is conceivable." (§1)
+- "A late pagan's attitude towards his gods was often too casual to be described as ultimate in Tillich's sense and yet was surely religious." (§1)

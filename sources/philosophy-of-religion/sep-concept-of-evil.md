@@ -17,3 +17,8 @@
 - §2.1: Manichaean dualism (two coequal principles) as an early theory; Augustine first accepted it, then rejected it for the Neoplatonist (privation) view.
 - §2.2: Kant (*Religion within the Limits of Reason Alone*) gave the first purely secular theory of evil.
 - Drafting note: link `problem-of-evil` (broad sense) and Unit 3 (narrow sense); Augustine's own words from `augustine-privation.md`.
+
+## Added at drafting (EXACT, lead, Project PDF page 1, 27 Nov 2026)
+- "The suffering of a toothache is evil in the broad sense as is a harmless lie."
+- "The problem of evil is the problem of accounting for evil in a world created by an all-powerful, all-knowing, all-good God."
+- "Since the narrow concept of evil involves moral condemnation, it is appropriately ascribed only to moral agents and their actions."

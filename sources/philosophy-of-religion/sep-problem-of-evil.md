@@ -27,3 +27,8 @@
 - §5.1: Appeal to human cognitive limitations (sceptical theism) as an attempted total refutation.
 - §7: Theodicies: soul-making (Hick 1966/1977, with a quotation from Hick 1977 at 255–6); free will; Swinburne's freedom to do great evil; natural laws (Reichenbach 1976); religious theodicies. Objections listed by Tooley (animal pain, children, natural evil, amount).
 - Moral vs natural evil: the entry uses "natural evil" (e.g. §1.3, §7.2: evils "caused by natural processes, such as earthquakes, hurricanes ... diseases") and "moral evil".
+
+## Added at drafting (EXACT, §1.1, via project search of the Project PDF, 27 Nov 2026)
+- "The term “God” is used with a wide variety of different meanings. These tend to fall, however, into two main groups. On the one hand, there are metaphysical interpretations of the term: God is a prime mover, or a first cause, or a necessary being that has its necessity of itself, or the ground of being, or a being whose essence is identical with its existence."
+- "On the other hand, there are interpretations that connect the term “God” in a clear and relatively straightforward way with religious attitudes, such as those of worship"
+- "A natural answer is that God must be a person who, at the very least, is very powerful, very knowledgeable, and morally very good."

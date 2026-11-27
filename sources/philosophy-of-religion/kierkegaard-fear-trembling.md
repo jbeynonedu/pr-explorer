@@ -5,7 +5,7 @@
 - Kierkegaard's dates (1813–1855 per OneNote): to source.
 
 ## EXACT (script-copied from the Project file)
-- "He believed by virtue of the absurd; for there could be no question of human calculation, and it was indeed the absurd that God who required it of him should the next instant recall the requirement." (Prelude/Panegyric section, on Abraham)
+- "He believed by virtue of the absurd; for there could be no question of human calculation, and it was indeed the absurd that God who required it of him should the next instant recall the requirement." ("Problemata: Preliminary Expectoration", on Abraham; confirmed from section headings in the Project file at drafting)
 - "Now the story of Abraham contains such a teleological suspension of the ethical." (Problem I)
 
 ## ACCURACY FLAG for drafting
