@@ -17,6 +17,9 @@ TOOL-EXACT = as returned by WebSearch/WebFetch (27 Nov 2026). EXACT = copied fro
 - Gaunilo: fl. 11th century, monk of Marmoutier (Britannica; see `anselm-gaunilo.md`).
 - David Hume (1711–1776): `sources/induction/thinker-dates.md`. *Dialogues* published 1779 (see `hume-dialogues.md`).
 - William Paley (1743–1805): Bland p. 95 (`sources/induction/bland-induction.md`); matches approved `analogy`.
+- Mackie, Hick, Plantinga, Rowe: see `iep-evidential-problem-of-evil.md` (Dates).
+- Darwin (1809–1882): see `religion-and-science.md`.
+- al-Ghāzāli (1058–1111), Ibn Sina (c. 980–1037): SEP "Cosmological Argument" §1 (`sep-cosmological-argument.md`).
 
 ## Locator
 - Plato, *Euthyphro* 10a: TOOL-EXACT Perseus XML (Fowler trans., `tlg0059.tlg001.perseus-eng2`): milestone `n="10a"` immediately precedes "Is that which is holy loved by the gods because it is holy, or is it holy because it is loved by the gods?"; next milestone 10b. https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0059.tlg001.perseus-eng2:7-11/xml/ . The Jowett wording quoted in entries is from `plato-euthyphro.md`.
