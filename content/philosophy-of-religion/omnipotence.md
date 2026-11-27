@@ -4,7 +4,7 @@ title: Omnipotence
 type: term
 units: [2]
 section: philosophy-of-religion
-status: checked
+status: approved
 related: [god, omniscience, benevolence, problem-of-evil, constructive-dilemma, valid, sound]
 sources: [aquinas-summa-q25, sep-omnipotence]
 ---

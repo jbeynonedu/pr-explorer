@@ -47,7 +47,10 @@ Dictionary:
 - `I = "Goodness is independent of God."`
 
 ```sf
-W ∨ B, W ⊃ A, B ⊃ I ∴ A ∨ I
+1. W ∨ B
+2. W ⊃ A
+3. B ⊃ I
+C. A ∨ I
 ```
 
 The argument is a valid [constructive dilemma](constructive-dilemma), so the debate is about its premises. Critics press both horns; defenders dispute premise 2 or premise 3.

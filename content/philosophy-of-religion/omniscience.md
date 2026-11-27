@@ -32,7 +32,9 @@ Dictionary:
 - `F = "You are free with respect to doing the action."`
 
 ```sf
-K ⊃ N, N ⊃ ~F ∴ K ⊃ ~F
+1. K ⊃ N
+2. N ⊃ ~F
+C. K ⊃ ~F
 ```
 
 This is a [hypothetical syllogism](hypothetical-syllogism), so it is [valid](valid) as long as each statement keeps the same meaning throughout. Responses therefore question a premise or the meaning of "necessary", or accept the argument and deny that God knows free actions in advance.
