@@ -4,7 +4,7 @@ title: The problem of evil and suffering
 type: argument
 units: [2]
 section: philosophy-of-religion
-status: checked
+status: approved
 related: [evil, god, omnipotence, omniscience, benevolence, good, valid, sound, modus-tollens, hidden-premise, deductive-vs-inductive, free-will, suffering]
 sources: [hume-dialogues, sep-problem-of-evil, iep-logical-problem-of-evil, iep-evidential-problem-of-evil, aquinas-summa, augustine-privation, thinker-dates]
 ---
@@ -194,19 +194,29 @@ flowchart TD
 
 ## Theodicies
 
-A theodicy offers reasons God might actually have.
+A theodicy offers reasons God might actually have. Each of the main types answers some evils better than others, so each is followed by the objections critics raise.
 
-- **Soul-making.** John Hick (1922–2012), in *Evil and the God of Love* (1966), argued that humans are created unfinished. A world of suffering, trials and temptations is better suited to "soul-making" than a world of constant pleasure. Goodness built up through moral effort, Hick argued, is more valuable than goodness created ready-made. He called this an "Irenaean" theodicy.
-- **Free will.** Moral evil results from the misuse of libertarian freedom, which is valuable enough to be worth the risk.
-- **Natural laws.** Natural evils are unavoidable by-products of regular natural laws, and a world without such laws would be much worse (Bruce Reichenbach, 1976).
+**Soul-making.** John Hick (1922–2012), in *Evil and the God of Love* (1966), argued that humans are created unfinished. On his view, the world is designed as a place where people, through their own free choices, can grow spiritually and become fit for communion with God. A world of suffering, trials and temptations is better suited to this "soul-making" than a world of constant pleasure. Someone who has become good by facing and mastering temptation is, Hick argued, good "in a richer and more valuable sense" than someone created good from the start. He called this an "Irenaean" theodicy.
 
-Augustine of Hippo (354–430) held that evil is not a thing God created but a lack of good; on this view and its critics, see [evil](evil).
+*Objections:* critics ask why growth of character should need suffering as terrible as terminal illness or genocide. Soul-making also seems to say nothing about animal pain, or about young children who suffer and die before they can grow through it. And the world seems poorly arranged for the purpose: some people die young, some suffer too much to develop, and some live lives of ease with no challenge at all.
 
-*Objections:* critics ask whether these reasons cover all the suffering there is: the pain of animals, the suffering of young children, and its sheer amount.
+**Free will.** Libertarian free will is of great value. Since a free action cannot be caused by anything outside the agent, not even God can make someone *freely* do what is right. So it is better that God creates agents who are free, even though some will misuse their freedom, than agents who are not.
+
+*Objections:* most people think we *should* intervene to stop a murder, so the value of freedom does not show that it must never be interfered with. Free will need not include the power to do great harm to others. And many evils, such as earthquakes and diseases, are not caused by anyone's choices.
+
+*Reply:* Richard Swinburne (1988), who holds that "the required theodicy can be provided", argues that how valuable freedom is depends on the range of choices it covers. A world in which no one could seriously harm or help anyone else would be a "toy world", with little real responsibility for others.
+
+**Natural laws.** Bruce Reichenbach (1976) argued as follows. Effective action needs a world in which events happen regularly. Events are regular only if they are governed by natural laws. Laws that operate regularly will sometimes harm people, as when an earthquake strikes. So natural evils come with natural laws, and a world without such laws would be much worse. Swinburne adds that experience of natural evil teaches us how to cause or prevent harm, which gives our free choices their weight.
+
+*Objections:* an occasional miracle would not make effective action impossible, and many of the worst disasters could have been prevented without anyone noticing. Which evils a world contains also depends on its starting conditions and on exactly which laws it has: a world with the same physics could have had no carnivores, or pains that switch off once they serve no purpose. And this theodicy does not explain moral evil.
+
+**Heavenly good.** Marilyn McCord Adams (1999) argued that the vision of God is an incommensurable good: one so great that no earthly good or evil can be weighed against it. This is offered as an answer to the hardest cases, horrendous evils.
+
+**Evil as privation.** Augustine of Hippo (354–430) held that evil is not a thing God created but a lack or loss of good, as disease is a lack of health. On this view everything God creates is good, and evil arises when something falls short of the good it should have. Critics reply that this explains what evil *is* rather than why God allows it, and that some evils, such as pain, seem to be real experiences, not mere absences. See [evil](evil).
 
 ## Where the debate stands
 
-Trakakis concludes that it may be premature to declare any side the winner, and that Rowe's argument is harder to refute than is often thought. The Explorer gives no verdict.
+Trakakis concludes that it may be premature to declare any side the winner, and that Rowe's argument is harder to refute than is often thought.
 
 <!-- tab: Evaluating it -->
 ## How to evaluate it

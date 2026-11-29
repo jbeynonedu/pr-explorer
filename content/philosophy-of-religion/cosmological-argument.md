@@ -4,7 +4,7 @@ title: Cosmological arguments
 type: argument
 units: [2]
 section: philosophy-of-religion
-status: checked
+status: approved
 related: [god, ontological-argument, teleological-argument, composition-division, valid, sound, modus-ponens, hidden-premise, deductive-vs-inductive]
 sources: [aquinas-summa, hume-dialogues, sep-cosmological-argument, thinker-dates]
 ---
@@ -158,7 +158,7 @@ C. Therefore, a beginningless temporal series of events cannot exist.
 
 Craig supports the first premise of this sub-argument with puzzles. Imagine a library with an actually infinite number of red books and an actually infinite number of black books, one black book for every red one. It would contain as many red books as books in total, and removing books would not make the collection smaller. He argues that such results are absurd in reality.
 
-*Reply:* critics answer that modern set theory treats actual infinities as consistent. It was noticed centuries ago that there are as many square numbers as whole numbers (pair 1 with 1, 2 with 4, 3 with 9, and so on). What looks absurd may only be unfamiliar.
+*Reply:* critics answer that mathematicians work with infinite collections all the time without contradiction. Infinite collections just behave differently from finite ones. For example, there are as many even numbers as whole numbers, because every whole number can be paired with exactly one even number: 1 with 2, 2 with 4, 3 with 6, and so on. So what looks absurd may only be unfamiliar.
 
 ## The Big Bang
 
@@ -174,7 +174,7 @@ Hawking also asked "Who created God?" Theists answer that premise 1 applies only
 1. Deductive and valid, so the debate is about the two premises.
 2. Premise 1: is it an *a priori* truth, a generalisation from experience, or neither? Does it apply to the universe as a whole?
 3. Premise 2: are the philosophical arguments against an infinite past successful? What exactly does the scientific evidence show?
-4. The conclusion: what more is needed to reach God?
+4. The conclusion: the gap to God applies here too (see the Aquinas tab).
 
 <!-- version: Leibniz -->
 <!-- tab: The argument -->
@@ -243,10 +243,8 @@ In Hume's *Dialogues Concerning Natural Religion* (published 1779), the characte
 2. Premise 1: is the principle of sufficient reason true? Is it known, or assumed?
 3. Premise 2: is the move from parts to whole fallacious here, or justified for this property? (See [composition and division](composition-division).)
 4. Cleanthes's challenge in Hume's *Dialogues* (Part IX): can there be a being whose non-existence "implies a contradiction"? If not, is "necessary being" coherent?
-5. As with every version: does a necessary being have to be God?
 
 <!-- versions-end -->
-The Explorer gives no verdict. Most discussions hold that, even if a cosmological argument succeeds, more must be said to show that the first cause or necessary being has the attributes of God; some defenders argue that those attributes follow (see the gap to God, in the Aquinas tab).
 
 ## Related concepts
 [God](god) · [Ontological arguments](ontological-argument) · [Teleological arguments](teleological-argument) · [Composition and division](composition-division) · [Valid and invalid](valid) · [Sound and unsound](sound) · [Modus ponens](modus-ponens) · [Hidden premise](hidden-premise) · [Deductive and inductive arguments](deductive-vs-inductive)

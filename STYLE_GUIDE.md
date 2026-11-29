@@ -53,7 +53,7 @@
 ## 7. Contested questions
 - Present the strongest version of each position, as its own defenders would state it.
 - Pair objections with replies where replies exist.
-- The Explorer gives no verdict on God, ethical or political questions. Evaluation sections show *how* to evaluate (premise by premise), not what to conclude.
+- The Explorer gives no verdict on God, ethical or political questions. Evaluation sections show *how* to evaluate (premise by premise), not what to conclude. Entry text never says so ("the Explorer gives no verdict"): neutrality is shown through balanced presentation (John, 30 Nov 2026).
 
 ## 8. Entry types (minimum contents; shape the rest to the concept)
 | Type | Must contain | Typical length |

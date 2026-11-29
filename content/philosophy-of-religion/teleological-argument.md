@@ -4,7 +4,7 @@ title: Teleological arguments
 type: argument
 units: [2]
 section: philosophy-of-religion
-status: checked
+status: approved
 related: [god, cosmological-argument, ontological-argument, analogy, faulty-analogy, induction, strong-weak, deductive-vs-inductive, hidden-premise, pseudoscience, falsification]
 sources: [paley-natural-theology, hume-dialogues, aquinas-summa, sep-teleological-arguments, religion-and-science, thinker-dates]
 ---
@@ -13,7 +13,7 @@ sources: [paley-natural-theology, hume-dialogues, aquinas-summa, sep-teleologica
 
 **Teleological arguments, also called design arguments, reason from order, purpose or apparent design in nature to a designing mind.** Like the [cosmological](cosmological-argument) argument, they start from experience, so they are *a posteriori*. Unlike it, they are often set out as [inductive](induction) arguments: their premises are meant to make the conclusion probable, not certain. So the question is usually whether they are [strong or weak](strong-weak); versions set out deductively are judged as valid or invalid, sound or unsound.
 
-Design arguments go back at least to the ancient Greeks. They had their greatest influence in the eighteenth and early nineteenth centuries. This entry sets out three versions: the watch argument of William Paley (1743–1805), the Fifth Way of Thomas Aquinas (c. 1225–1274), and the modern argument from fine-tuning. In each case a second step is needed to identify the designer as God.
+Design arguments go back at least to the ancient Greeks. They had their greatest influence in the eighteenth and early nineteenth centuries. This entry sets out three versions: the watch argument of William Paley (1743–1805), the Fifth Way of Thomas Aquinas (c. 1225–1274), and the modern argument from fine-tuning.
 
 <!-- version: Paley -->
 <!-- tab: The argument -->
@@ -60,7 +60,7 @@ The five criteria for arguments from analogy can be applied to Paley's argument.
 | Diversity | The similarities are of different kinds: structure, arrangement and function. | All the similarities come back to one feature: function. |
 | Disanalogy | Differences (living things grow and reproduce) do not touch the feature that matters. | Living things grow and reproduce; watches do not. Philo, a character in Hume's *Dialogues* (see Objections and replies), argues that the world as a whole is more like an animal or a plant than a machine. |
 
-The table shows how to evaluate; it does not decide. The [faulty analogy](faulty-analogy) entry notes that whether such analogies are faulty is debated, and judged by the same test.
+The [faulty analogy](faulty-analogy) entry notes that whether such analogies are faulty is debated, and judged by the same test.
 
 ## Argument map
 
@@ -112,7 +112,7 @@ Darwin, in *On the Origin of Species* (1859), explained how natural selection, a
 1. **Classify it.** Inductive and *a posteriori*, so ask whether it is strong or weak, and whether its premises are true.
 2. **Apply the analogy test.** Work through the five criteria, as in the table. Which disanalogies bear on the conclusion?
 3. **Consider rival explanations.** An inductive conclusion is weakened if another explanation fits the evidence as well or better. How does natural selection affect the argument?
-4. **Check what is concluded.** Does the argument reach God, or only some designer? (Hume, Part V.)
+4. **Check what is concluded.** Does the argument show one perfect, infinite designer, or only some designer? (Philo, Part V.)
 
 <!-- version: Fifth Way -->
 <!-- tab: The argument -->
@@ -154,7 +154,7 @@ C. D
 
 - **Premise 1:** is "acting for an end" the right description of regular behaviour in nature, or only of some of it?
 - **Premise 2:** is every end-directed process directed by a mind? Natural selection is offered as a counterexample for living things.
-- **The gap to God:** "this being we call God" needs the same further step as the [cosmological argument](cosmological-argument).
+- **The gap to God:** "this being we call God" needs the further step discussed under the [cosmological argument](cosmological-argument).
 
 <!-- version: Fine-tuning -->
 <!-- tab: The argument -->
@@ -217,10 +217,8 @@ Most authors in the science-and-religion field are critical of the conflict mode
 2. **Test premise 1.** What does physics actually say about how narrow the life-permitting range is?
 3. **Test premise 2.** Can probabilities be assigned here? Does the anthropic principle remove the need for explanation?
 4. **Compare rivals.** Design, chance, a multiverse, future physics: which explains the evidence best, and by what standard?
-5. **Check what is concluded.** Like every design argument, this one needs a further step to reach God.
 
 <!-- versions-end -->
-The Explorer gives no verdict.
 
 ## Related concepts
 [God](god) · [Cosmological arguments](cosmological-argument) · [Ontological arguments](ontological-argument) · [Analogy](analogy) · [Faulty analogy](faulty-analogy) · [Induction](induction) · [Inductively strong and weak](strong-weak) · [Deductive and inductive arguments](deductive-vs-inductive) · [Hidden premise](hidden-premise) · [Pseudoscience](pseudoscience) · [Falsification](falsification)

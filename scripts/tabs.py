@@ -74,12 +74,12 @@ def build(h, labels, eid):
     return before + _group(middle, 'TABMARK', labels, eid, 'Parts of this entry', 'tabs') + after
 
 CSS = """.tabs{margin:20px 0}
-.tabs [role=tablist]{display:flex;flex-wrap:wrap;gap:6px;border-bottom:2px solid rgba(127,127,127,.3);margin-bottom:8px;position:sticky;top:0;background:var(--bg);z-index:2;padding-top:6px}
+.tabs [role=tablist]{display:flex;flex-wrap:wrap;gap:6px;border-bottom:2px solid rgba(127,127,127,.3);margin-bottom:8px;position:sticky;top:var(--crumbs-h,0px);background:var(--bg);z-index:3;padding-top:6px}
 .tabs [role=tab]{font:inherit;font-weight:600;padding:8px 14px;border:0;border-bottom:3px solid transparent;margin-bottom:-2px;background:none;color:var(--mute);cursor:pointer;border-radius:8px 8px 0 0}
 .tabs [role=tab][aria-selected=true]{color:var(--ink);border-bottom-color:currentColor}
 .tabs [role=tab]:hover{color:var(--ink)}
 .tabs.inner{margin:12px 0}
-.tabs.inner [role=tablist]{position:static;border-bottom-width:1px}
+.tabs.inner [role=tablist]{top:calc(var(--crumbs-h,0px) + var(--outer-h,0px));z-index:2;border-bottom-width:1px}
 .tabs.inner [role=tab]{font-weight:500;padding:6px 12px}
 .tabs [role=tabpanel]:focus-visible{outline:2px solid currentColor;outline-offset:4px}
 """
@@ -90,9 +90,19 @@ function prShowTab(t){
  list.querySelectorAll('[role=tab]').forEach(b=>{const on=b===t;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;
   const p=box.querySelector('#'+CSS.escape(b.getAttribute('aria-controls')));if(p)p.hidden=!on});
  const p=box.querySelector('#'+CSS.escape(t.getAttribute('aria-controls')));
- if(p&&window.prRunMermaid){const m=p.querySelectorAll('pre.mermaid:not([data-processed])');if(m.length)window.prRunMermaid(m)}
- if(list.getBoundingClientRect().top<0)list.scrollIntoView({block:'start'});
+ if(p&&window.prRunMermaid){const m=[...p.querySelectorAll('pre.mermaid:not([data-processed])')].filter(x=>!x.closest('[hidden]'));if(m.length)window.prRunMermaid(m)}
+ prMeasure();
+ const off=(parseFloat(getComputedStyle(box).getPropertyValue('--crumbs-h'))||0)+(box.classList.contains('inner')?(parseFloat(getComputedStyle(box).getPropertyValue('--outer-h'))||0):0),top=box.getBoundingClientRect().top;
+ if(top<off)window.scrollBy(0,top-off);
 }
+// sticky offsets: breadcrumb bar height, and each outer (version) tab bar's height for the inner bar beneath it
+function prMeasure(){
+ const c=document.getElementById('crumbs');
+ document.documentElement.style.setProperty('--crumbs-h',(c&&getComputedStyle(c).position==='sticky')?c.offsetHeight+'px':'0px');
+ document.querySelectorAll('.tabs.outer').forEach(o=>{const l=o.querySelector(':scope>[role=tablist]');if(l)o.style.setProperty('--outer-h',l.offsetHeight+'px')});
+}
+prMeasure();addEventListener('resize',prMeasure);addEventListener('load',prMeasure);
+try{new MutationObserver(()=>prMeasure()).observe(document.body,{childList:true,subtree:true})}catch(e){}
 document.addEventListener('click',e=>{const t=e.target.closest('[role=tab]');if(t)prShowTab(t)});
 document.addEventListener('keydown',e=>{const t=e.target.closest&&e.target.closest('[role=tab]');if(!t)return;
  const all=[...t.parentElement.querySelectorAll('[role=tab]')],i=all.indexOf(t);

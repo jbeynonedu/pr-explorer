@@ -4,7 +4,7 @@ title: Ontological arguments
 type: argument
 units: [2]
 section: philosophy-of-religion
-status: checked
+status: approved
 related: [god, omnipotence, cosmological-argument, teleological-argument, valid, sound, begging-the-question, hidden-premise, faulty-analogy, deductive-vs-inductive]
 sources: [anselm-gaunilo, descartes-meditation-v, kant-ontological, sep-ontological-arguments, aquinas-summa, thinker-dates]
 ---
@@ -134,7 +134,7 @@ Some critics, such as William Rowe (1989), argue that ontological arguments [beg
    - Is "that than which nothing greater can be conceived" a coherent idea? (Gaunilo, Plantinga's reply.)
 4. **Check the reconstruction.** Anselm's text can be set out in more than one way. Ask whether a criticism targets Anselm or only one reconstruction of him.
 
-The Explorer gives no verdict. Critics such as Oppy hold that no known ontological argument gives reasonable non-theists reason to believe; defenders such as Plantinga hold that some versions show belief in God to be rational, and no one has shown that no ontological argument could succeed.
+Critics such as Oppy hold that no known ontological argument gives reasonable non-theists reason to believe; defenders such as Plantinga hold that some versions show belief in God to be rational, and no one has shown that no ontological argument could succeed.
 
 <!-- version: Descartes -->
 <!-- tab: The argument -->
@@ -238,7 +238,6 @@ Given premise 2 and S5, the two possibility premises cannot both be true. So the
 3. Premise 1: what reason is there to accept "possibly, God exists" rather than "possibly, God does not exist"? Is the answer independent of the conclusion?
 4. Ask what the argument is meant to do: persuade a non-believer, or show that belief is rational for someone who already finds the premise plausible?
 
-The debate on these questions continues; the Explorer gives no verdict.
 
 <!-- versions-end -->
 ## Related concepts
