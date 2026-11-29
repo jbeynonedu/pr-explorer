@@ -107,7 +107,17 @@ Topic description: "In this topic, students will explore and demonstrate how the
 - public funding of pseudoscience
 - public scientific literacy/confidence in the context of fallibility.
 
+**Organise information in order to**
+- arrange premises and conclusions into standard argument form
+- produce a written argument.
+
+**Synthesise** information, ideas and arguments related to philosophy of science, including criticisms and counterarguments.
+
 **Evaluate** claims and arguments inherent in philosophical theories and views about the status of scientific knowledge, using appropriate criteria such as truth, validity, soundness and/or strength.
+
+**Evaluate** the role of reason in discourse about science and knowledge.
+
+**Create** responses that communicate ideas and arguments relating to philosophy of science.
 
 ## Unit 2, Topic 3: Philosophy of mind (p. 16)
 
