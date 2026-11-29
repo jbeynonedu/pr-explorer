@@ -35,3 +35,6 @@
 - "Alternatively, it has been argued that the world is a better place if people develop desirable traits of character—such as patience, and courage—by struggling against obstacles, including suffering." (§1.3, EXACT, added at checking)
 - "God’s allowing natural evils is justified because the existence of natural evils is entailed by natural laws, and a world without natural laws would be a much worse world." (§7.4, EXACT; theodicy as described by Tooley, who then objects)
 - SUMMARY §7.1: objections Tooley raises to soul-making include animal pain and the suffering of young children.
+
+## Added at checking, 30 Nov 2026 (TOOL-EXACT, SEP §7.2 via WebFetch by the checker)
+- Plantinga suggested natural evils "may ultimately be due to the immoral actions of supernatural beings" (Plantinga 1974a, 58, as reported by Tooley).

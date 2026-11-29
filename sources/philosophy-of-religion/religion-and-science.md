@@ -24,3 +24,9 @@ TOOL-EXACT = as returned by WebFetch/WebSearch, 27 Nov 2026. All sources in copy
 - Holding (TOOL-EXACT, quoted by Education Week, 4 Jan 2006): "The overwhelming evidence at trial established that ID is a religious view," the judge wrote, "a mere relabeling of creationism, and not a scientific theory." Also (TOOL-EXACT via CBS News, 20 Dec 2005) ID arguments "may be true, a proposition on which the court takes no position, ID is not science."
 - Context: the school board required students to hear a statement presenting ID as an alternative to evolution; eleven parents sued under the First Amendment's Establishment Clause (AIP).
 - Use: a court ruling about what may be taught as science in US public schools; it does not settle whether design arguments are sound (SEP Teleological §4.2 makes this point; and the court itself took no position on whether ID is true).
+
+## Added at checking, 30 Nov 2026 (WebFetch of SEP "Religion and Science")
+- Barbour's taxonomy is cited as "Barbour (2000)"; Gould's NOMA passage is cited as Gould 2001, p. 739 (TOOL summary).
+- §2.1 (on Christianity): TOOL-EXACT "the conflict view between Christianity and science prevails" (in the public sphere).
+- Behe is not named in the parts read; "irreducible complexity" is attributed to ID creationists (§3.1, Dembski 1998). Behe (1996) and "irreducible complexity" are from SEP Teleological §4.2 (`sep-teleological-arguments.md`).
+- Kitzmiller: Education Week prints "The overwhelming evidence at trial established that ID is a religious view," the judge wrote, "a mere relabeling of creationism, and not a scientific theory." Quote the two parts separately.

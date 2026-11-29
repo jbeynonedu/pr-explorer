@@ -11,7 +11,7 @@ sources: [paley-natural-theology, hume-dialogues, aquinas-summa, sep-teleologica
 
 # Teleological arguments
 
-**Teleological arguments, also called design arguments, reason from order, purpose or apparent design in nature to a designing mind.** The name comes from the Greek *telos*, "end" or "purpose". Like the [cosmological](cosmological-argument) argument, they start from experience, so they are *a posteriori*. Unlike it, they are usually set out as [inductive](induction) arguments: their premises are meant to make the conclusion probable, not certain. So the question for each is whether it is [strong or weak](strong-weak).
+**Teleological arguments, also called design arguments, reason from order, purpose or apparent design in nature to a designing mind.** Like the [cosmological](cosmological-argument) argument, they start from experience, so they are *a posteriori*. Unlike it, they are often set out as [inductive](induction) arguments: their premises are meant to make the conclusion probable, not certain. So the question is usually whether they are [strong or weak](strong-weak); versions set out deductively are judged as valid or invalid, sound or unsound.
 
 Design arguments go back at least to the ancient Greeks. They had their greatest influence in the eighteenth and early nineteenth centuries. This entry sets out three versions: William Paley's watch, Aquinas's Fifth Way, and the modern argument from fine-tuning. In each case a second step is needed to identify the designer as God.
 
@@ -46,7 +46,7 @@ Paley's argument is usually read as an [argument from analogy](analogy):
 C. Therefore, the natural world probably has a designer.
 ```
 
-**Classification.** Inductive and a posteriori. Because the argument is inductive, it is judged as strong or weak, not valid or invalid, and no truth table applies. The SEP entry notes that Paley's text also contains a second pattern: design-like features cannot be produced by unguided natural processes, so they must come from a designer. Read that way, the argument depends on a premise about what nature can do without a designer, which is what Darwin's theory later challenged.
+**Classification.** Inductive and *a posteriori*. Because the argument is inductive, it is judged as strong or weak, not valid or invalid, and no truth table applies. Commentators note that Paley's text also contains a second pattern: design-like features cannot be produced by unguided natural processes, so they must come from a designer. Read that way, the argument depends on a premise about what nature can do without a designer, which is what Darwin's theory later challenged.
 
 ## Applying the analogy test
 
@@ -56,11 +56,11 @@ The five criteria for arguments from analogy can be applied to Paley's argument.
 | --- | --- | --- |
 | Truth | Organs such as the eye really do have parts that work together, like a watch's. | The likeness is real but partial. |
 | Relevance | Parts working together for a purpose are exactly what we take as a sign of design in human artefacts. | Whether purpose in nature is the same kind of thing as purpose in artefacts is the point in dispute. |
-| Number | Paley gives many examples from anatomy and biology. | Many examples of one kind of likeness add less than many kinds. |
-| Diversity | The examples range across living things. | All the examples are of one feature: function. |
-| Disanalogy | Differences (living things grow and reproduce) do not touch the feature that matters. | Living things grow and reproduce; watches do not. Hume argued that the world is more like an animal or a plant than a machine. |
+| Number | Watch and eye share several relevant similarities: intricate parts, precise fit, and a function that fails if the parts are altered. | These may be one similarity (function) described several ways. |
+| Diversity | The similarities are of different kinds: structure, arrangement and function. | All the similarities come back to one feature: function. |
+| Disanalogy | Differences (living things grow and reproduce) do not touch the feature that matters. | Living things grow and reproduce; watches do not. In Hume's *Dialogues*, Philo argues that the world as a whole is more like an animal or a plant than a machine. |
 
-The table shows how to evaluate; it does not decide. The approved entry on [faulty analogy](faulty-analogy) notes that whether such analogies are faulty is debated, and judged by the same test.
+The table shows how to evaluate; it does not decide. The [faulty analogy](faulty-analogy) entry notes that whether such analogies are faulty is debated, and judged by the same test.
 
 ## Argument map
 
@@ -69,11 +69,11 @@ The table shows how to evaluate; it does not decide. The approved entry on [faul
 flowchart TD
   P1["1. Watches and parts of<br/>nature both have parts<br/>working for a purpose"] --> C["C. The natural world<br/>probably has a designer"]
   P2["2. A watch has<br/>a designer"] --> C
-  HU["Hume: the world is more<br/>like an organism"] -.->|weakens| P1
+  HU["Philo (Hume): the world is<br/>more like an organism"] -.->|weakens| P1
   DA["Darwin: natural selection<br/>can produce function"] -.->|rival explanation| C
-  ND["Hume: which designer?<br/>one, perfect, infinite?"] -.->|limits| C
+  ND["Philo (Hume): which designer?<br/>one, perfect, infinite?"] -.->|limits| C
 ```
-*Text alternative:* Premises 1 and 2 together support the conclusion. Hume's disanalogy weakens premise 1. Darwin's theory offers a rival explanation of the evidence. Hume's second objection accepts that there may be a designer but limits what can be concluded about it.
+*Text alternative:* Premises 1 and 2 together support the conclusion. Philo's disanalogy weakens premise 1. Darwin's theory offers a rival explanation of the evidence. Philo's second objection accepts that there may be a designer but limits what can be concluded about it.
 
 <!-- tab: Objections and replies -->
 ## Hume: a weak analogy
@@ -86,7 +86,7 @@ David Hume (1711–1776) attacked the design argument in his *Dialogues Concerni
 
 In other words: we know houses have builders because we have seen houses built. We have never seen a world made, and the world is not much like a house. Philo also notes that we have experience of only one universe, and of only a small part of it.
 
-*Reply:* defenders answer that reasoning to an explanation can properly go beyond what we have directly seen. Isaac Newton generalised his law of gravitation from a small range of observations. Whether the design inference is like this is part of the debate.
+*Reply:* defenders answer that reasoning to an explanation can properly go beyond what we have directly seen. The law of gravitation, for example, was generalised to all matter everywhere from a small range of observations. Whether the design inference is like this is part of the debate.
 
 ## Hume: which designer?
 
@@ -96,7 +96,7 @@ Even if the analogy works, Philo argues, it shows much less than its defenders c
 >
 > — Hume, *Dialogues Concerning Natural Religion*, Part V
 
-*Reply:* this objection limits the conclusion rather than rejecting it. In Part XII, Philo himself allows that the cause of order in the universe probably bears "some remote analogy to human intelligence". The SEP entry adds that how much can be said about the designer depends on which features of nature the argument starts from.
+*Reply:* this objection limits the conclusion rather than rejecting it. In Part XII, Philo considers the view that "the cause or causes of order in the universe probably bear some remote analogy to human intelligence". How much can be said about the designer depends on which features of nature the argument starts from.
 
 Who speaks for Hume in the *Dialogues* is itself debated, so these objections are best credited to Philo.
 
@@ -109,7 +109,7 @@ Charles Darwin (1809–1882), in *On the Origin of Species* (1859), explained ho
 <!-- tab: Evaluating it -->
 ## How to evaluate it
 
-1. **Classify it.** Inductive and a posteriori, so ask whether it is strong or weak, and whether its premises are true.
+1. **Classify it.** Inductive and *a posteriori*, so ask whether it is strong or weak, and whether its premises are true.
 2. **Apply the analogy test.** Work through the five criteria, as in the table. Which disanalogies bear on the conclusion?
 3. **Consider rival explanations.** An inductive conclusion is weakened if another explanation fits the evidence as well or better. How does natural selection affect the argument?
 4. **Check what is concluded.** Does the argument reach God, or only some designer? (Hume, Part V.)
@@ -124,28 +124,31 @@ The last of the "five ways" of Thomas Aquinas (c. 1225–1274), in the *Summa Th
 >
 > — Aquinas, *Summa Theologiae* I q. 2 a. 3, trans. Fathers of the English Dominican Province (1920)
 
-In other words: things without minds behave regularly, in ways that achieve ends. That cannot be by chance. Something without a mind can be directed to an end only by something with one, as an arrow by an archer. So an intelligent being directs nature.
+In other words: things without minds behave regularly, in ways that achieve ends. That cannot be by chance, so it is by design. Something without a mind can be directed to an end only by something with one, as an arrow by an archer. So an intelligent being directs nature.
 
 ## Standard form
 
 ```sf
 1. Things that lack intelligence act for an end.
-2. If things that lack intelligence act for an end, then they are directed by an intelligent being.
+2. If things that lack intelligence act for an end, then they achieve their end by design, not by chance.
+3. If things that lack intelligence achieve their end by design, then they are directed by an intelligent being.
 C. Therefore, things that lack intelligence are directed by an intelligent being.
 ```
 
 Dictionary:
 
 - `A = "Things that lack intelligence act for an end."`
+- `N = "Things that lack intelligence achieve their end by design, not by chance."`
 - `D = "Things that lack intelligence are directed by an intelligent being."`
 
 ```sf
 1. A
-2. A ⊃ D
+2. A ⊃ N
+3. N ⊃ D
 C. D
 ```
 
-**Classification.** Set out this way the argument is deductive and valid ([modus ponens](modus-ponens)). Premise 1 comes from experience, so it is a posteriori.
+**Classification.** Set out this way the argument is deductive and valid (two steps of [modus ponens](modus-ponens)). Premise 2 is where the contest lies: is regular behaviour evidence of design rather than of natural law or necessity? Aquinas's conclusion also says that one intelligent being directs *all* natural things; going from "each is directed by an intelligence" to "one intelligence directs all" is a further step. Premise 1 comes from experience, so it is *a posteriori*.
 
 ## Objections and evaluation
 
@@ -167,40 +170,40 @@ The argument is usually set out as an **inference to the best explanation**:
 C. Therefore, the fine-tuning of the universe is better explained by design than by chance.
 ```
 
-**Classification.** Inductive and a posteriori. Like other inferences to the best explanation, it is strong only if no rival explanation does as well.
+**Classification.** Inductive and *a posteriori*. Like other inferences to the best explanation, it is strong only if no rival explanation does as well.
 
 <!-- tab: Objections and replies -->
 ## No explanation needed: the anthropic principle
 
-Critics reply that we should not be surprised to observe a life-permitting universe, since we could not observe any other. This is the **weak anthropic principle**. Elliott Sober gives a related argument using a fishing net. If your net has holes 10 inches wide, catching only fish over 10 inches long tells you about your net, not about the lake. In the same way, he argues, observers could only ever find life-permitting constants, so finding them does not favour design over chance.
+Critics reply that we should not be surprised to observe a life-permitting universe, since we could not observe any other. This is the **weak anthropic principle**. Elliott Sober (2009) gives a related argument using a fishing net. If your net has holes 10 inches wide, catching only fish over 10 inches long tells you about your net, not about the lake. In the same way, he argues, observers could only ever find life-permitting constants, so finding them does not favour design over chance.
 
-*Reply:* the weak anthropic principle is disputed: defenders argue that being unable to observe anything else does not remove the need to explain what we do observe. Sober's analysis in particular has been criticised by Bradley Monton and Matthew Kotzen.
+*Reply:* Sober's analysis has been criticised by Bradley Monton (2006) and Matthew Kotzen (2012), and whether observation selection removes the need for explanation is still debated.
 
 ## The multiverse
 
 Another reply is that there may be a very large number of universes, with different constants. If so, it is unsurprising that some permit life, and we find ourselves in one of those.
 
-*Reply:* defenders answer that a multiverse explains fine-tuning only if the process that produces universes is not itself biased against life, which raises the question again.
+*Reply:* defenders answer that a multiverse explains fine-tuning only if the process that produces universes is not itself biased against life.
 
 ## Probabilities
 
-Some critics (such as McGrew, McGrew and Vestrup) argue that we cannot meaningfully assign probabilities to the values of the constants, so premise 2 makes no clear sense. Defenders have answered this in turn.
+Some critics, such as Timothy McGrew, Lydia McGrew and Eric Vestrup (2001), argue that we cannot meaningfully assign probabilities to the values of the constants, so premise 2 makes no clear sense. Defenders have answered this in turn.
 
-The SEP entry notes that some philosophers, such as Neil Manson, argue that neither theism nor naturalism explains fine-tuning better than the other.
+Some philosophers, such as Neil Manson (2018), argue that neither theism nor naturalism explains fine-tuning better than the other.
 
 <!-- tab: Religion and science -->
 ## Religion and science
 
-Design arguments are where religion and science most often meet. Ian Barbour's taxonomy of the relationship, described by the SEP entry as the most influential, has four models:
+Design arguments are one place where religion and science meet. The most influential taxonomy of their relationship, by Ian Barbour (2000), has four models:
 
 - **Conflict:** science and religion are in perpetual conflict.
-- **Independence:** they explore separate domains and ask different questions. Stephen Jay Gould's idea of "non-overlapping magisteria" (NOMA) is an example: science covers empirical questions, religion questions of meaning and value.
+- **Independence:** they explore separate domains and ask different questions. Stephen Jay Gould's idea of non-overlapping magisteria (NOMA; Gould 2001) is an example: science covers empirical questions, religion questions of meaning and value.
 - **Dialogue:** each can learn from the other.
 - **Integration:** a closer unification of science and theology.
 
-The SEP entry reports that most authors in the science-and-religion field are critical of the conflict model, while in public debate the conflict view is common. It also notes a difficulty for NOMA: if religion makes no factual claims at all, its claims about value become hard to justify.
+Most authors in the science-and-religion field are critical of the conflict model, though in public debate the view that Christianity and science conflict is common. Critics note a difficulty for NOMA: if religion makes no factual claims at all, its claims about value become hard to justify.
 
-**Intelligent Design.** From the 1990s, the Intelligent Design movement argued that some biological systems are too complex to have evolved by natural selection. Michael Behe called such systems "irreducibly complex". In *Kitzmiller v. Dover Area School District* (2005), a United States federal judge ruled that Intelligent Design could not be taught as science in a public school. The judge found it "a religious view, a mere relabeling of creationism, and not a scientific theory". The court took no position on whether Intelligent Design is true. Whether it counts as science is a question about [pseudoscience](pseudoscience) and [falsification](falsification); whether design arguments are sound is a separate question.
+**Intelligent Design.** From the 1990s, the Intelligent Design movement argued that some biological systems are too complex to have evolved by natural selection; Michael Behe (1996) called this irreducible complexity. In *Kitzmiller v. Dover Area School District* (2005), a school board in Pennsylvania required students to hear a statement presenting Intelligent Design as an alternative to evolution. A United States federal judge ruled the policy unconstitutional. He wrote that the evidence showed "ID is a religious view," and "a mere relabeling of creationism, and not a scientific theory". The court took no position on whether Intelligent Design is true. Whether it counts as science is a question about [pseudoscience](pseudoscience) and [falsification](falsification); whether design arguments succeed is a separate question.
 
 ## Questions to explore
 
@@ -210,14 +213,14 @@ The SEP entry reports that most authors in the science-and-religion field are cr
 <!-- tab: Evaluating it -->
 ## How to evaluate it
 
-1. **Classify it.** Inductive (inference to the best explanation) and a posteriori.
+1. **Classify it.** Inductive (inference to the best explanation) and *a posteriori*.
 2. **Test premise 1.** What does physics actually say about how narrow the life-permitting range is?
 3. **Test premise 2.** Can probabilities be assigned here? Does the anthropic principle remove the need for explanation?
 4. **Compare rivals.** Design, chance, a multiverse, future physics: which explains the evidence best, and by what standard?
 5. **Check what is concluded.** Like every design argument, this one needs a further step to reach God.
 
 <!-- versions-end -->
-The Explorer gives no verdict. The SEP entry ends without one, noting that convictions about design are unlikely to disappear.
+The Explorer gives no verdict.
 
 ## Related concepts
 [God](god) · [Cosmological arguments](cosmological-argument) · [Ontological arguments](ontological-argument) · [Analogy](analogy) · [Faulty analogy](faulty-analogy) · [Induction](induction) · [Inductively strong and weak](strong-weak) · [Deductive and inductive arguments](deductive-vs-inductive) · [Hidden premise](hidden-premise) · [Pseudoscience](pseudoscience) · [Falsification](falsification)

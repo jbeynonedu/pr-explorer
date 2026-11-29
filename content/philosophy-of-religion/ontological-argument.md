@@ -6,18 +6,12 @@ units: [2]
 section: philosophy-of-religion
 status: drafted
 related: [god, omnipotence, cosmological-argument, teleological-argument, valid, sound, begging-the-question, hidden-premise, faulty-analogy, deductive-vs-inductive]
-sources: [anselm-gaunilo, descartes-meditation-v, kant-ontological, sep-ontological-arguments, aquinas-summa, hume-dialogues, thinker-dates]
+sources: [anselm-gaunilo, descartes-meditation-v, kant-ontological, sep-ontological-arguments, aquinas-summa, thinker-dates]
 ---
 
 # Ontological arguments
 
 **Ontological arguments try to show that God exists from the concept of God alone.** They do not start from anything observed in the world. Their premises are meant to come from reason alone, by thinking about what "God" means. Arguments of this kind are called *a priori*. Arguments that start from experience, such as the [cosmological](cosmological-argument) and [teleological](teleological-argument) arguments, are called *a posteriori*.
-
-Thomas Aquinas (c. 1225–1274) put the distinction this way:
-
-> Demonstration can be made in two ways: One is through the cause, and is called "a priori," and this is to argue from what is prior absolutely. The other is through the effect, and is called a demonstration "a posteriori"; this is to argue from what is prior relatively only to us.
->
-> — Aquinas, *Summa Theologiae* I q. 2 a. 2, trans. Fathers of the English Dominican Province (1920)
 
 There is no single ontological argument but a family of them. This entry sets out three: Anselm's, Descartes's, and the modern modal version. All three are deductive, so the question for each is whether it is [valid](valid) and [sound](sound).
 
@@ -25,13 +19,13 @@ There is no single ontological argument but a family of them. This entry sets ou
 <!-- tab: The argument -->
 ## Context
 
-Saint Anselm of Canterbury (1033–1109) gave the first ontological argument in his *Proslogion* (1077–78), which is written as a prayer addressed to God. He begins from a description of God that he takes believers to accept:
+Saint Anselm of Canterbury (1033–1109) gave the first ontological argument in his *Proslogion* (1077–78), which addresses God directly as "you". He begins from a description of God that he takes believers to accept:
 
 > And indeed, we believe that you are a being than which nothing greater can be conceived.
 >
 > — Anselm, *Proslogion*, ch. II, trans. S. N. Deane (1903)
 
-Anselm's opponent is "the fool" of Psalm 14, who "has said in his heart, There is no God". Anselm argues that even the fool understands this description, so the being it describes exists at least "in the understanding" (in the mind). The question is whether it also exists in reality.
+Anselm's opponent is "the fool", who "has said in his heart, There is no God". Anselm argues that even the fool understands this description, so the being it describes exists at least "in the understanding" (in the mind). The question is whether it also exists in reality.
 
 ## The argument in Anselm's words
 
@@ -72,7 +66,7 @@ C. R
 
 **Classification.** The argument is deductive and a priori. It is valid: from 3 and 2 by [modus tollens](modus-tollens), it is not the case that U is true and R is false; since U is true (premise 1), R must be true. A truth table confirms this. So anyone who rejects the conclusion must reject a premise.
 
-Premise 3 is true by definition. The debate is about premises 1 and 2. Premise 2 rests on the claim that existing in reality is "greater" than existing only in the mind. That claim is the main target of the objections.
+Premise 3 follows from the definition, provided the description is coherent. Most of the debate is about premises 1 and 2. Commentators note that it is unclear exactly how Anselm's conclusion follows from his own steps, so this is one reconstruction among several. Premise 2 rests on the claim that existing in reality is "greater" than existing only in the mind. That claim is the main target of the objections.
 
 ## Argument map
 
@@ -84,9 +78,9 @@ flowchart TD
   P3["3. Nothing greater than it<br/>can be conceived<br/>(by definition)"] --> C
   GA["Gaunilo's island"] -.->|same form proves<br/>too much| C
   KA["Kant: existence is<br/>not a real predicate"] -.->|rejects| P2
-  AQ["Aquinas: understanding<br/>the words is not enough"] -.->|rejects| P1
+  AQ["Aquinas: understanding<br/>the words is not enough"] -.->|rejects the step<br/>to reality| C
 ```
-*Text alternative:* Premises 1–3 together support the conclusion. Gaunilo's island attacks the form of the argument as a whole. Kant rejects premise 2. Aquinas questions premise 1, as a step towards the conclusion.
+*Text alternative:* Premises 1–3 together support the conclusion. Gaunilo's island attacks the form of the argument as a whole. Kant rejects premise 2. Aquinas grants premise 1 but denies that the conclusion follows from understanding the words.
 
 <!-- tab: Objections and replies -->
 ## Gaunilo: the lost island
@@ -97,23 +91,23 @@ The earliest objection came from Gaunilo, an eleventh-century monk of Marmoutier
 >
 > — Gaunilo, *In Behalf of the Fool* §6, trans. Deane
 
-Gaunilo's point is about the argument's *form*. An argument with exactly the same form "proves" that the most excellent island exists, which is absurd. So the form must be flawed, even if we cannot yet say where. An argument used this way is called a *parody*.
+Gaunilo's point is about the argument's *form*. An argument with exactly the same form "proves" that the most excellent island exists, which is absurd. The two arguments stand or fall together: if the island argument fails, something in the shared reasoning must fail too, even if we cannot yet say what. An argument used this way is called a *parody*.
 
 *Reply:* Anselm answered that his reasoning applies only to "that than which a greater cannot be conceived", not to anything else. Much later, Alvin Plantinga (born 1932) developed the point. An island has no *intrinsic maximum*: however many palm trees it has, one more could always be added. Greatness for a being can have a maximum, for example knowing everything. So "the greatest conceivable island" may not name a coherent idea, while "the greatest conceivable being" does.
 
-*Response:* critics reply that more palm trees do not always make an island greater, and that greatness in islands involves trade-offs. Others hold that the parody can be rebuilt with a concept that *does* have a maximum.
+*Response:* critics such as Graham Oppy (2024) reply that more palm trees do not always make an island greater, and that greatness in islands involves trade-offs. They add that the parody can be rebuilt with something that *does* have a maximum, such as a perfect test score.
 
 ## Kant: existence is not a real predicate
 
-Immanuel Kant (1724–1804) attacked the claim that existence adds to a thing's greatness, in the *Critique of Pure Reason* (1781). A real predicate adds something to the concept of a thing, as "omnipotent" adds to "God". "Exists" does not; it only says that something answers to the concept:
+Immanuel Kant (1724–1804) argued, in the *Critique of Pure Reason* (1781), that existence is not a "real predicate". A real predicate adds something to the concept of a thing, as "omnipotent" adds to "God". "Exists" does not; it only says that something answers to the concept:
 
 > A hundred real dollars contain no more than a hundred possible dollars.
 >
 > — Kant, *Critique of Pure Reason*, "Of the Impossibility of an Ontological Proof of the Existence of God", trans. J. M. D. Meiklejohn
 
-In other words: the concept of a hundred dollars is the same whether or not you have them in your pocket. If existence is not part of what makes something great, then premise 2 of Anselm's argument fails.
+In other words: the concept of a hundred dollars is the same whether or not you have them in your pocket. Critics apply this to Anselm: if existing adds nothing to the concept of a thing, it is hard to see how existing in reality could make a being "greater", as premise 2 claims.
 
-*Reply:* the SEP entry reports that "existence is not a predicate" is one of several general objections to ontological arguments, and argues that such objections rest on assumptions more controversial than are needed to reject the arguments. Modal versions (see the Modal tab) do not rely on existence being a perfection.
+*Reply:* whether existence is a predicate is itself disputed, and Kant's claim has been defended and challenged since. Plantinga's modal version (see the Modal tab) does not rely on existence in general being a perfection; it relies instead on *necessary* existence being part of maximal greatness.
 
 ## Aquinas: knowing the meaning is not enough
 
@@ -123,11 +117,11 @@ Aquinas set out an Anselm-style argument as an objection to his own view, and re
 >
 > — Aquinas, *Summa Theologiae* I q. 2 a. 1, Reply to Objection 2
 
-In other words: you can understand the description without that settling anything about reality. Aquinas held that God's existence must be shown a posteriori, from God's effects.
+In other words: Aquinas grants that the description is understood, so the being "exists mentally". What he denies is that this settles whether it exists in reality.
 
 ## Does it beg the question?
 
-Some critics, such as William Rowe, argue that ontological arguments [beg the question](begging-the-question): a premise can be accepted only by someone who already accepts the conclusion. Anselm's premise 1, however, asks only that the fool understand the description, which the fool does.
+Some critics, such as William Rowe (1989), argue that ontological arguments [beg the question](begging-the-question): a premise can be accepted only by someone who already accepts the conclusion. Whether this applies to Anselm's premises is part of the debate.
 
 <!-- tab: Evaluating it -->
 ## How to evaluate it
@@ -135,12 +129,12 @@ Some critics, such as William Rowe, argue that ontological arguments [beg the qu
 1. **Classify it.** Deductive and a priori, so ask whether it is valid and sound.
 2. **Check validity.** The reconstruction above is valid. Parodies such as Gaunilo's do not show it invalid; they claim that some premise in the shared form must be false.
 3. **Test the premises.**
-   - Premise 1: does understanding a description put the thing "in the understanding" in Anselm's sense? (Aquinas.)
+   - Premise 1: does understanding a description put the thing "in the understanding" in Anselm's sense? And does that tell us anything about reality? (Aquinas.)
    - Premise 2: is existing in reality greater than existing only in the mind? Is existence a property at all? (Kant.)
    - Is "that than which nothing greater can be conceived" a coherent idea? (Gaunilo, Plantinga's reply.)
 4. **Check the reconstruction.** Anselm's text can be set out in more than one way. Ask whether a criticism targets Anselm or only one reconstruction of him.
 
-The Explorer gives no verdict. The SEP entry reports a "fairly widespread consensus, even amongst theists," that no known ontological argument gives reasonable non-theists reason to believe. It also notes that no one has shown that no ontological argument could succeed.
+The Explorer gives no verdict. Oppy reports a "fairly widespread consensus, even amongst theists," that no known ontological argument gives reasonable non-theists reason to believe. He also notes that no one has shown that no ontological argument could succeed.
 
 <!-- version: Descartes -->
 <!-- tab: The argument -->
@@ -159,7 +153,7 @@ In other words: God is defined as the being with every perfection. Existence is 
 ```sf
 1. God has every perfection.
 2. Existence is a perfection.
-3. If God has every perfection and existence is a perfection, then God exists.
+3. If God has every perfection and existence is a perfection, then God exists. (HP)
 C. Therefore, God exists.
 ```
 
@@ -181,7 +175,7 @@ C. X
 <!-- tab: Objections and replies -->
 ## Does premise 1 assume God exists?
 
-The SEP entry sets out the main difficulty. If premise 1 says that God, an existing being, has every perfection, it already assumes God exists, so the argument cannot move an atheist or agnostic. If it says only that *by definition* God has every perfection, then the most that follows is that *by definition* God exists. That shows what the concept contains, not that anything answers to it.
+Critics set out the main difficulty as a dilemma. If premise 1 says that God, an existing being, has every perfection, it already assumes God exists, so the argument cannot move an atheist or agnostic. If it says only that *by definition* God has every perfection, then the most that follows is that *by definition* God exists. That shows what the concept contains, not that anything answers to it.
 
 Descartes raised a similar worry himself: perhaps God must exist only once we have *supposed* God has all perfections. His reply was that the idea of God is not one he made up. Like the idea of a triangle, it has a fixed nature that he discovers rather than invents.
 
@@ -199,15 +193,15 @@ Kant called this version "Cartesian" and aimed his criticism partly at it. If yo
 3. Does premise 1 describe a real being or only a definition? If only a definition, does the conclusion follow in the sense needed?
 4. Is Descartes's comparison with the triangle a good one? (See [faulty analogy](faulty-analogy).)
 
-The SEP entry adds that it is now quite common to claim that Descartes was not offering an argument in these passages at all. That is a further question of interpretation.
+It is now quite common to claim that Descartes was not offering an argument in these passages at all. That is a further question of interpretation.
 
 <!-- version: Modal -->
 <!-- tab: The argument -->
 ## Context
 
-In the twentieth century, several philosophers, including Alvin Plantinga in *The Nature of Necessity* (1974), gave **modal** ontological arguments. "Modal" refers to the modes of truth: what is *possibly* true and what is *necessarily* true. These versions do not rely on existence being a perfection. They use the idea of a **maximally great being**: one that exists *necessarily* and has maximal excellence (omnipotence, omniscience and moral perfection) in every possible situation.
+In the twentieth century, several philosophers, including Alvin Plantinga in *The Nature of Necessity* (1974), gave **modal** ontological arguments. "Modal" refers to the modes of truth: what is *possibly* true and what is *necessarily* true. These versions do not rely on existence being a perfection. Plantinga's version does not rely on existence in general being a perfection. It uses the idea of a **maximally great being**: one that exists *necessarily* and is essentially omnipotent, omniscient and morally perfect.
 
-The key idea is that a necessary being cannot exist "by chance". Either it exists in every possible world, or it exists in none. So if it is even possible that it exists, it must exist.
+The key idea is that a necessary being could not exist merely by chance. Given a widely used system of modal logic (S5), if it is even possible that such a being exists, then it exists necessarily. That system can itself be challenged.
 
 ## Standard form
 
@@ -219,7 +213,7 @@ C. Therefore, it is necessary that God exists.
 
 Here "God" means a maximally great being. Premise 2 follows from what a maximally great being is: it would exist necessarily.
 
-**Classification.** Deductive and a priori. Whether it is valid cannot be shown with the operators used in this course (~, &, ∨, ⊃). Checking it needs **modal logic**, the logic of "necessarily" and "possibly". In the widely used modal system called S5, the argument is valid. So the debate is about the premises, and above all about premise 1.
+**Classification.** Deductive and a priori. Whether it is valid cannot be shown with the four logical operators ~, &, ∨ and ⊃. Checking it needs **modal logic**, the logic of "necessarily" and "possibly". In the widely used modal system called S5, the argument is valid. So the debate is about the premises, and above all about premise 1.
 
 <!-- tab: Objections and replies -->
 ## The mirror argument
@@ -232,7 +226,7 @@ Critics point out that a parallel argument is just as valid in S5:
 C. Therefore, it is necessary that God does not exist.
 ```
 
-The two first premises cannot both be true. So the possibility premise is not as harmless as it looks: accepting "possibly, God exists" in this sense is accepting that God necessarily exists. Without some independent reason to prefer one possibility premise over the other, critics argue, the argument cannot persuade someone who does not already accept its conclusion.
+Given premise 2 and S5, the two possibility premises cannot both be true. So the possibility premise is not as harmless as it looks: accepting "possibly, God exists" in this sense is accepting that God necessarily exists. Without some independent reason to prefer one possibility premise over the other, critics argue, the argument cannot persuade someone who does not already accept its conclusion.
 
 *Reply:* Plantinga himself said that such arguments may not prove their conclusion, but can show that it is *rational* to accept it. A person who finds the possibility premise plausible on reflection may reasonably believe it. Defenders have also searched for independent reasons to favour the first premise.
 
@@ -252,7 +246,7 @@ The debate on these questions continues; the Explorer gives no verdict.
 
 ## Sources
 - Anselm, *Proslogion* (1077–78), chs II–III; Gaunilo, *In Behalf of the Fool* §6; Anselm's reply ch. III. Trans. Sidney Norton Deane, *St. Anselm: Proslogium; Monologium; An Appendix In Behalf Of The Fool By Gaunilo; And Cur Deus Homo* (Open Court, 1903). Internet Medieval Sourcebook (Fordham University). Public domain.
-- Descartes, R., *Meditations on First Philosophy* (1641), Meditation V, trans. John Veitch. Standard Ebooks, *Philosophical Works*. Public domain.
+- Descartes, R., *Meditations on the First Philosophy* (1641), Meditation V, trans. John Veitch. Standard Ebooks, *Philosophical Works*. Public domain.
 - Kant, I., *Critique of Pure Reason* (1781; 2nd edn 1787), Transcendental Dialectic, Book II, ch. III, §4, trans. J. M. D. Meiklejohn. Project Gutenberg. Public domain.
 - Aquinas, T., *Summa Theologiae* I q. 2 aa. 1–2, trans. Fathers of the English Dominican Province (2nd edn 1920). New Advent. Public domain.
 - Oppy, G., "Ontological Arguments", *Stanford Encyclopedia of Philosophy* (rev. 3 Jun 2024), §§1–2, 5–6, 8, 11–13. https://plato.stanford.edu/entries/ontological-arguments/

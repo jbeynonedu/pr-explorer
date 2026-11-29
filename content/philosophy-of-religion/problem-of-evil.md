@@ -11,9 +11,9 @@ sources: [hume-dialogues, sep-problem-of-evil, iep-logical-problem-of-evil, iep-
 
 # The problem of evil and suffering
 
-**The problem of evil asks how evil and suffering can exist if there is a God who is all-powerful, all-knowing and perfectly good.** It is one of the main arguments *against* the existence of God. Here "evil" is used in the philosophers' broad sense, covering all suffering as well as wrongdoing (see [evil](evil)). It includes **moral evil**, which results from the free choices of persons, such as murder, and **natural evil**, which results from the operations of nature, such as earthquakes and disease.
+**The problem of evil asks how evil and suffering can exist if there is a God who is all-powerful, all-knowing and perfectly good.** It is one of the main arguments *against* the existence of God. Here "evil" is used in the philosophers' broad sense, covering all suffering as well as wrongdoing (see [evil](evil)). It includes **moral evil**, which results from the intentions or negligence of moral agents, such as murder, and **natural evil**, which does not, such as earthquakes and disease.
 
-The problem is old. In David Hume's *Dialogues Concerning Natural Religion* (published 1779), the sceptic Philo states it in a form he attributes to the ancient Greek philosopher Epicurus:
+The problem is old. In the *Dialogues Concerning Natural Religion* (published 1779) by David Hume (1711–1776), the sceptic Philo states it in a form he attributes to Epicurus:
 
 > EPICURUS's old questions are yet unanswered. Is he willing to prevent evil, but not able? then is he impotent. Is he able, but not willing? then is he malevolent. Is he both able and willing? whence then is evil?
 >
@@ -25,7 +25,7 @@ The problem arises for God as described in classical theism: [omnipotent](omnipo
 <!-- tab: The argument -->
 ## Context
 
-In the 1950s, J. L. Mackie (1917–1981), an Australian philosopher, argued in "Evil and Omnipotence" (1955) that belief in God is not merely unsupported but "positively irrational", because the central claims of theism are inconsistent with one another. The claims are:
+In "Evil and Omnipotence" (1955), the Australian philosopher J. L. Mackie (1917–1981) argued that belief in God is not merely unsupported but "positively irrational", because the central claims of theism are inconsistent with one another. The claims are:
 
 1. God is omnipotent.
 2. God is omniscient.
@@ -37,7 +37,7 @@ A set of claims is inconsistent if a contradiction can be deduced from them, so 
 <!-- tab: Standard form and map -->
 ## Standard form
 
-The SEP entry sets out the argument this way:
+One standard way to set out the argument:
 
 ```sf
 1. If God exists, then God is omnipotent, omniscient, and morally perfect.
@@ -113,11 +113,11 @@ Plantinga calls his response a **defence**: it shows only that God and evil are 
 
 ## Natural evil
 
-The free will defence explains moral evil. Natural evil, such as disease and earthquakes, is not caused by human choices. One possible reason, set out in the IEP entry, is that natural evil entered the world as part of the punishment for the first human sin; Plantinga also made other suggestions about who might be responsible for natural evil. Many find such explanations hard to believe. But for the logical problem, defenders point out, a reason need only be *possible*.
+The free will defence explains moral evil. Natural evil, such as disease and earthquakes, is not caused by human choices. Plantinga suggested that natural evil might ultimately be due to the free actions of supernatural beings. Another possible reason sometimes offered is that natural evil entered the world as part of the punishment for the first human sin. Many find such explanations hard to believe. But for the logical problem, defenders point out, a reason need only be *possible*.
 
 ## Where the debate stands
 
-The IEP entry by James Beebe reports that "all parties admit" Plantinga's defence rebuts the logical problem as atheists formulated it in the mid-twentieth century. Mackie himself later conceded that the problem does not show that theism's central claims are logically inconsistent, though he doubted the defence offered "a real solution". Critics have raised problems for parts of the defence. In heaven, for example, the redeemed are thought unable to sin, yet still free and valuable. The debate has largely moved to the evidential problem.
+The philosopher James Beebe reports that "all parties admit" Plantinga's defence rebuts the logical problem as atheists formulated it in the mid-twentieth century. Mackie himself later conceded that the problem does not show that theism's central claims are logically inconsistent, though he doubted the defence offered "a real solution". Critics have raised problems for parts of the defence. One is a dilemma about heaven, where the redeemed are thought to be unable to sin. If they lack morally significant freedom, yet their existence is of great value, why was such freedom worth the cost on Earth? If they do have it, then God *can* create free beings who never do wrong. The debate has largely moved to the evidential problem.
 
 <!-- tab: Evaluating it -->
 ## How to evaluate it
@@ -163,14 +163,14 @@ Dictionary:
 C. ~G
 ```
 
-**Classification.** The argument itself is deductive and valid ([modus tollens](modus-tollens)). Most of the debate concerns premise 1, and premise 1 is supported *inductively*:
+**Classification.** The argument itself is deductive and valid: premise 1 denies the consequent of premise 2 (`S` is equivalent to `~~S`), so it is a [modus tollens](modus-tollens). Most of the debate concerns premise 1, and premise 1 is supported *inductively*:
 
 ```sf
 1. No good that we know of justifies God in permitting the fawn's suffering.
 C. Therefore, probably no good at all justifies God in permitting it.
 ```
 
-Critics call this a **"noseeum" inference**: from "we can't see one" to "there isn't one".
+Wykstra calls this a **"noseeum" inference**: from "we can't see one" to "there isn't one".
 
 ## Argument map
 
@@ -190,22 +190,23 @@ flowchart TD
 
 **Sceptical theists**, such as Stephen Wykstra (1984), reject the noseeum inference. If God exists, God's knowledge vastly exceeds ours. So we should *not* expect to see God's reasons for allowing a particular evil. Our failing to see them is then weak evidence that there are none. Plantinga makes a similar point: why suppose that the theist would be the first to know God's reasons?
 
-*Reply:* critics answer that a loving God, like a loving parent, would be expected to make its reasons known, at least in part. The comparison between God and a parent whose reasons a small child cannot grasp is weaker than it looks.
+*Reply:* Rowe replies that the comparison with a parent whose reasons a small child cannot grasp has loopholes. A loving parent, and so a loving God, would have strong reason to help us understand, at least in part, the goods for which we suffer.
 
 ## Theodicies
 
 A theodicy offers reasons God might actually have.
 
-- **Soul-making.** John Hick (1922–2012), in *Evil and the God of Love* (1966), argued that humans are created unfinished. A world with real dangers and suffering is suited to "soul-making": developing desirable traits of character, such as patience and courage, by struggling against obstacles. Hick called this an "Irenaean" theodicy.
+- **Soul-making.** John Hick (1922–2012), in *Evil and the God of Love* (1966), argued that humans are created unfinished. A world of suffering, trials and temptations is better suited to "soul-making" than a world of constant pleasure. Goodness built up through moral effort, Hick argued, is more valuable than goodness created ready-made. He called this an "Irenaean" theodicy.
 - **Free will.** Moral evil results from the misuse of libertarian freedom, which is valuable enough to be worth the risk.
 - **Natural laws.** Natural evils are unavoidable by-products of regular natural laws, and a world without such laws would be much worse (Bruce Reichenbach).
-- **Privation.** Augustine of Hippo (354–430) held that evil is not a thing God created but a lack of good. See [evil](evil).
 
-*Objections:* critics such as Michael Tooley ask whether these reasons cover all the suffering there is: the pain of animals, the suffering of young children, and its sheer amount.
+Augustine of Hippo (354–430) held that evil is not a thing God created but a lack of good; on this view and its critics, see [evil](evil).
+
+*Objections:* critics ask whether these reasons cover all the suffering there is: the pain of animals, the suffering of young children, and its sheer amount.
 
 ## Where the debate stands
 
-Trakakis concludes that it may be premature to declare any side the winner, and that Rowe's argument is harder to refute than is often thought. The Explorer gives no verdict.
+Nick Trakakis concludes that it may be premature to declare any side the winner, and that Rowe's argument is harder to refute than is often thought. The Explorer gives no verdict.
 
 <!-- tab: Evaluating it -->
 ## How to evaluate it
