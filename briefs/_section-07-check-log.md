@@ -23,3 +23,9 @@ Checked with `briefs/_checker-prompt.md`: one checker per entry in parallel, the
 - Privation view: replies exist (Anglin and Goetz 1982; Grant 2015) but their content is not sourced; entry says only that defenders have replied.
 - Flew replies: Mitchell only (via Law 2023, CC BY); Hare not used.
 - Paradox of the stone: no sourced objection to the logical-possibility reply (Mavrodes not sourced).
+
+## Arguments: check rounds (30 Nov 2026)
+- Round 1: one checker per entry (ontological, cosmological, teleological, problem of evil). Main fixes: Hume speaker labels (pack rebuilt); Aquinas misplaced on the ontological map; modal "cannot both be true" needs premise 2 + S5; unsourced replies removed or attributed; SEP/IEP named in entry text removed; researcher years added; Fifth Way given its "by design, not by chance" step; Kitzmiller quote split as printed; heaven dilemma restated; Plantinga's natural-evil suggestion sourced (SEP §7.2).
+- Round 2 (re-checker): first-mention dates moved to first mentions; Alston (not Rowe) conceded the parent analogy's loopholes; Wykstra 1996 for "noseeum"; ontological closing line balanced (Oppy vs Plantinga).
+- All quotations verified word for word by code; all symbolic forms valid by truth table; modal claims checked by brute force in S5.
+- Open for John: (1) lengths: about 2,100–2,850 words each (brief 1,500–2,200); (2) no Swinburne in fine-tuning (not sourced; decision 1 said "where sourced"); (3) Barbour (2000), Gould, Alston, Beebe and Trakakis appear without life dates or work years where none is sourced; (4) "Questions to explore" kept in teleological (religion and science), 2 questions; (5) Religion and science placed as a tab inside the Fine-tuning version; (6) Epicurus/Lactantius attribution note not included (not sourced); (7) Rowe's dates (Wikipedia only) not used.

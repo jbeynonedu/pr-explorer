@@ -4,7 +4,7 @@ title: Teleological arguments
 type: argument
 units: [2]
 section: philosophy-of-religion
-status: drafted
+status: checked
 related: [god, cosmological-argument, ontological-argument, analogy, faulty-analogy, induction, strong-weak, deductive-vs-inductive, hidden-premise, pseudoscience, falsification]
 sources: [paley-natural-theology, hume-dialogues, aquinas-summa, sep-teleological-arguments, religion-and-science, thinker-dates]
 ---
@@ -13,13 +13,13 @@ sources: [paley-natural-theology, hume-dialogues, aquinas-summa, sep-teleologica
 
 **Teleological arguments, also called design arguments, reason from order, purpose or apparent design in nature to a designing mind.** Like the [cosmological](cosmological-argument) argument, they start from experience, so they are *a posteriori*. Unlike it, they are often set out as [inductive](induction) arguments: their premises are meant to make the conclusion probable, not certain. So the question is usually whether they are [strong or weak](strong-weak); versions set out deductively are judged as valid or invalid, sound or unsound.
 
-Design arguments go back at least to the ancient Greeks. They had their greatest influence in the eighteenth and early nineteenth centuries. This entry sets out three versions: William Paley's watch, Aquinas's Fifth Way, and the modern argument from fine-tuning. In each case a second step is needed to identify the designer as God.
+Design arguments go back at least to the ancient Greeks. They had their greatest influence in the eighteenth and early nineteenth centuries. This entry sets out three versions: the watch argument of William Paley (1743–1805), the Fifth Way of Thomas Aquinas (c. 1225–1274), and the modern argument from fine-tuning. In each case a second step is needed to identify the designer as God.
 
 <!-- version: Paley -->
 <!-- tab: The argument -->
 ## Context
 
-William Paley (1743–1805) was an English philosopher and Anglican clergyman. His *Natural Theology* (1802) opens with the best-known design argument:
+Paley was an English philosopher and Anglican clergyman. His *Natural Theology* (1802) opens with the best-known design argument:
 
 > In crossing a heath, suppose I pitched my foot against a stone, and were asked how the stone came to be there; I might possibly answer, that, for any thing I knew to the contrary, it had lain there for ever: nor would it perhaps be very easy to show the absurdity of this answer. But suppose I had found a watch upon the ground, and it should be inquired how the watch happened to be in that place; I should hardly think of the answer which I had before given, that, for any thing I knew, the watch might have always been there.
 >
@@ -46,7 +46,7 @@ Paley's argument is usually read as an [argument from analogy](analogy):
 C. Therefore, the natural world probably has a designer.
 ```
 
-**Classification.** Inductive and *a posteriori*. Because the argument is inductive, it is judged as strong or weak, not valid or invalid, and no truth table applies. Commentators note that Paley's text also contains a second pattern: design-like features cannot be produced by unguided natural processes, so they must come from a designer. Read that way, the argument depends on a premise about what nature can do without a designer, which is what Darwin's theory later challenged.
+**Classification.** Inductive and *a posteriori*. Because the argument is inductive, it is judged as strong or weak, not valid or invalid, and no truth table applies. Commentators note that Paley's text also contains a second pattern: design-like features cannot be produced by unguided natural processes, so they must come from a designer. Read that way, the argument depends on a premise about what nature can do without a designer, which is what the theory of Charles Darwin (1809–1882) later challenged.
 
 ## Applying the analogy test
 
@@ -58,7 +58,7 @@ The five criteria for arguments from analogy can be applied to Paley's argument.
 | Relevance | Parts working together for a purpose are exactly what we take as a sign of design in human artefacts. | Whether purpose in nature is the same kind of thing as purpose in artefacts is the point in dispute. |
 | Number | Watch and eye share several relevant similarities: intricate parts, precise fit, and a function that fails if the parts are altered. | These may be one similarity (function) described several ways. |
 | Diversity | The similarities are of different kinds: structure, arrangement and function. | All the similarities come back to one feature: function. |
-| Disanalogy | Differences (living things grow and reproduce) do not touch the feature that matters. | Living things grow and reproduce; watches do not. In Hume's *Dialogues*, Philo argues that the world as a whole is more like an animal or a plant than a machine. |
+| Disanalogy | Differences (living things grow and reproduce) do not touch the feature that matters. | Living things grow and reproduce; watches do not. Philo, a character in Hume's *Dialogues* (see Objections and replies), argues that the world as a whole is more like an animal or a plant than a machine. |
 
 The table shows how to evaluate; it does not decide. The [faulty analogy](faulty-analogy) entry notes that whether such analogies are faulty is debated, and judged by the same test.
 
@@ -102,7 +102,7 @@ Who speaks for Hume in the *Dialogues* is itself debated, so these objections ar
 
 ## Darwin: a rival explanation
 
-Charles Darwin (1809–1882), in *On the Origin of Species* (1859), explained how natural selection, acting on unplanned variation over long periods, can produce living things well adapted to their surroundings. If that explanation is right, the functional features Paley pointed to can be explained without a designer. This undercuts the second reading of Paley's argument: it gives a reason to doubt that design-like features can *only* come from design.
+Darwin, in *On the Origin of Species* (1859), explained how natural selection, acting on unplanned variation over long periods, can produce living things well adapted to their surroundings. If that explanation is right, the functional features Paley pointed to can be explained without a designer. This undercuts the second reading of Paley's argument: it gives a reason to doubt that design-like features can *only* come from design.
 
 *Reply:* defenders reply that undercutting one argument is not the same as showing there is no design. Natural selection itself works within laws of nature, and a designer may still be needed at a deeper level, as Paley himself suggested. This is one motive for the fine-tuning argument.
 
@@ -131,7 +131,7 @@ In other words: things without minds behave regularly, in ways that achieve ends
 ```sf
 1. Things that lack intelligence act for an end.
 2. If things that lack intelligence act for an end, then they achieve their end by design, not by chance.
-3. If things that lack intelligence achieve their end by design, then they are directed by an intelligent being.
+3. If things that lack intelligence achieve their end by design, not by chance, then they are directed by an intelligent being.
 C. Therefore, things that lack intelligence are directed by an intelligent being.
 ```
 
@@ -160,7 +160,7 @@ C. D
 <!-- tab: The argument -->
 ## The argument from fine-tuning
 
-The most discussed modern design argument starts not from biology but from physics. Its starting point is that the basic constants of physics fall within a narrow range that permits life. Very small changes in values such as the cosmological constant, or the strength of the force that holds atomic nuclei together, would have made life impossible. Physicists who have written on this, such as Lee Smolin, say it calls for an explanation.
+The most discussed modern design argument starts not from biology but from physics. Its starting point is that the basic constants of physics fall within a narrow range that permits life. Very small changes in values such as the cosmological constant, or the strength of the force that holds atomic nuclei together, would have made life impossible. Physicists who have written on this, such as Lee Smolin (1999), say it calls for an explanation.
 
 The argument is usually set out as an **inference to the best explanation**:
 
@@ -183,7 +183,7 @@ Critics reply that we should not be surprised to observe a life-permitting unive
 
 Another reply is that there may be a very large number of universes, with different constants. If so, it is unsurprising that some permit life, and we find ourselves in one of those.
 
-*Reply:* defenders answer that a multiverse explains fine-tuning only if the process that produces universes is not itself biased against life.
+*Reply:* defenders answer that a multiverse explains fine-tuning only if the process that produces universes is not biased against life. Whether it is biased for, against or neither is an open question.
 
 ## Probabilities
 
@@ -197,13 +197,13 @@ Some philosophers, such as Neil Manson (2018), argue that neither theism nor nat
 Design arguments are one place where religion and science meet. The most influential taxonomy of their relationship, by Ian Barbour (2000), has four models:
 
 - **Conflict:** science and religion are in perpetual conflict.
-- **Independence:** they explore separate domains and ask different questions. Stephen Jay Gould's idea of non-overlapping magisteria (NOMA; Gould 2001) is an example: science covers empirical questions, religion questions of meaning and value.
+- **Independence:** they explore separate domains and ask different questions. Stephen Jay Gould's idea of non-overlapping magisteria (NOMA) is an example: science covers empirical questions, religion questions of meaning and value.
 - **Dialogue:** each can learn from the other.
 - **Integration:** a closer unification of science and theology.
 
 Most authors in the science-and-religion field are critical of the conflict model, though in public debate the view that Christianity and science conflict is common. Critics note a difficulty for NOMA: if religion makes no factual claims at all, its claims about value become hard to justify.
 
-**Intelligent Design.** From the 1990s, the Intelligent Design movement argued that some biological systems are too complex to have evolved by natural selection; Michael Behe (1996) called this irreducible complexity. In *Kitzmiller v. Dover Area School District* (2005), a school board in Pennsylvania required students to hear a statement presenting Intelligent Design as an alternative to evolution. A United States federal judge ruled the policy unconstitutional. He wrote that the evidence showed "ID is a religious view," and "a mere relabeling of creationism, and not a scientific theory". The court took no position on whether Intelligent Design is true. Whether it counts as science is a question about [pseudoscience](pseudoscience) and [falsification](falsification); whether design arguments succeed is a separate question.
+**Intelligent Design.** In recent decades, the Intelligent Design movement argued that some biological systems are too complex to have evolved by natural selection; Michael Behe (1996) called this irreducible complexity. In *Kitzmiller v. Dover Area School District* (2005), a school board in Pennsylvania required students to hear a statement presenting Intelligent Design as an alternative to evolution. A United States federal judge ruled the policy unconstitutional. He wrote that the evidence showed "ID is a religious view," and "a mere relabeling of creationism, and not a scientific theory". The court took no position on whether Intelligent Design is true. Whether it counts as science is a question about [pseudoscience](pseudoscience) and [falsification](falsification); whether design arguments succeed is a separate question.
 
 ## Questions to explore
 

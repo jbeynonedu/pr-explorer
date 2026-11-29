@@ -4,7 +4,7 @@ title: The problem of evil and suffering
 type: argument
 units: [2]
 section: philosophy-of-religion
-status: drafted
+status: checked
 related: [evil, god, omnipotence, omniscience, benevolence, good, valid, sound, modus-tollens, hidden-premise, deductive-vs-inductive, free-will, suffering]
 sources: [hume-dialogues, sep-problem-of-evil, iep-logical-problem-of-evil, iep-evidential-problem-of-evil, aquinas-summa, augustine-privation, thinker-dates]
 ---
@@ -99,7 +99,7 @@ Alvin Plantinga (born 1932), in *God, Freedom, and Evil* (1974), gave the best-k
 
 > (MSR1) God's creation of persons with morally significant free will is something of tremendous value.
 >
-> — as stated in J. R. Beebe, "Logical Problem of Evil", *Internet Encyclopedia of Philosophy*, §4
+> — Plantinga's reason, as stated by James R. Beebe, "Logical Problem of Evil", §4
 
 Free will here means **libertarian** freedom: being able either to do an action or to refrain, without being determined by prior causes. Creatures with *morally significant* freedom must be able to choose wrongly. So God cannot both give them that freedom and guarantee that they never do wrong. That would be logically impossible, and [omnipotence](omnipotence) is usually understood as the power to do anything logically possible.
 
@@ -117,7 +117,7 @@ The free will defence explains moral evil. Natural evil, such as disease and ear
 
 ## Where the debate stands
 
-The philosopher James Beebe reports that "all parties admit" Plantinga's defence rebuts the logical problem as atheists formulated it in the mid-twentieth century. Mackie himself later conceded that the problem does not show that theism's central claims are logically inconsistent, though he doubted the defence offered "a real solution". Critics have raised problems for parts of the defence. One is a dilemma about heaven, where the redeemed are thought to be unable to sin. If they lack morally significant freedom, yet their existence is of great value, why was such freedom worth the cost on Earth? If they do have it, then God *can* create free beings who never do wrong. The debate has largely moved to the evidential problem.
+James Beebe reports that "all parties admit" Plantinga's defence rebuts the logical problem as atheists formulated it in the mid-twentieth century. Mackie himself later conceded that the problem does not show that theism's central claims are logically inconsistent, though he doubted the defence offered "a real solution". Critics have raised problems for parts of the defence. One is a dilemma about heaven, where the redeemed are thought to be unable to sin. If they lack morally significant freedom, yet their existence is of great value, why was such freedom worth the cost on Earth? If they do have it, then God *can* create free beings who never do wrong. The debate has largely moved to the evidential problem.
 
 <!-- tab: Evaluating it -->
 ## How to evaluate it
@@ -137,7 +137,7 @@ Rowe focuses on particular cases of intense suffering that seem to serve no purp
 
 > In some distant forest lightning strikes a dead tree, resulting in a forest fire.
 >
-> — as quoted in N. Trakakis, "The Evidential Problem of Evil", *Internet Encyclopedia of Philosophy*, §2.c.i
+> — Rowe (1979), as quoted by Nick Trakakis, "The Evidential Problem of Evil", §2.c.i
 
 A fawn is trapped in the fire and suffers for several days before it dies. Rowe's second example is a girl who is murdered. Rowe asks what greater good could require suffering like this.
 
@@ -170,7 +170,7 @@ C. ~G
 C. Therefore, probably no good at all justifies God in permitting it.
 ```
 
-Wykstra calls this a **"noseeum" inference**: from "we can't see one" to "there isn't one".
+The philosopher Stephen Wykstra (1996) calls this a **"noseeum" inference**: from "we can't see one" to "there isn't one".
 
 ## Argument map
 
@@ -188,9 +188,9 @@ flowchart TD
 <!-- tab: Objections and replies -->
 ## Sceptical theism
 
-**Sceptical theists**, such as Stephen Wykstra (1984), reject the noseeum inference. If God exists, God's knowledge vastly exceeds ours. So we should *not* expect to see God's reasons for allowing a particular evil. Our failing to see them is then weak evidence that there are none. Plantinga makes a similar point: why suppose that the theist would be the first to know God's reasons?
+**Sceptical theists**, such as Wykstra (1984), reject the noseeum inference. If God exists, God's knowledge vastly exceeds ours. So we should *not* expect to see God's reasons for allowing a particular evil. Our failing to see them is then weak evidence that there are none. Plantinga makes a similar point: why suppose that the theist would be the first to know God's reasons?
 
-*Reply:* Rowe replies that the comparison with a parent whose reasons a small child cannot grasp has loopholes. A loving parent, and so a loving God, would have strong reason to help us understand, at least in part, the goods for which we suffer.
+*Reply:* Rowe replies that a loving parent, and so a loving God, would have strong reason to help us understand, at least in part, the goods for which we suffer. William Alston also conceded that the comparison with a parent whose reasons a small child cannot grasp has loopholes that can be exploited in this way.
 
 ## Theodicies
 
@@ -198,7 +198,7 @@ A theodicy offers reasons God might actually have.
 
 - **Soul-making.** John Hick (1922–2012), in *Evil and the God of Love* (1966), argued that humans are created unfinished. A world of suffering, trials and temptations is better suited to "soul-making" than a world of constant pleasure. Goodness built up through moral effort, Hick argued, is more valuable than goodness created ready-made. He called this an "Irenaean" theodicy.
 - **Free will.** Moral evil results from the misuse of libertarian freedom, which is valuable enough to be worth the risk.
-- **Natural laws.** Natural evils are unavoidable by-products of regular natural laws, and a world without such laws would be much worse (Bruce Reichenbach).
+- **Natural laws.** Natural evils are unavoidable by-products of regular natural laws, and a world without such laws would be much worse (Bruce Reichenbach, 1976).
 
 Augustine of Hippo (354–430) held that evil is not a thing God created but a lack of good; on this view and its critics, see [evil](evil).
 
@@ -206,7 +206,7 @@ Augustine of Hippo (354–430) held that evil is not a thing God created but a l
 
 ## Where the debate stands
 
-Nick Trakakis concludes that it may be premature to declare any side the winner, and that Rowe's argument is harder to refute than is often thought. The Explorer gives no verdict.
+Trakakis concludes that it may be premature to declare any side the winner, and that Rowe's argument is harder to refute than is often thought. The Explorer gives no verdict.
 
 <!-- tab: Evaluating it -->
 ## How to evaluate it

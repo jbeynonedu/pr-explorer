@@ -4,7 +4,7 @@ title: Ontological arguments
 type: argument
 units: [2]
 section: philosophy-of-religion
-status: drafted
+status: checked
 related: [god, omnipotence, cosmological-argument, teleological-argument, valid, sound, begging-the-question, hidden-premise, faulty-analogy, deductive-vs-inductive]
 sources: [anselm-gaunilo, descartes-meditation-v, kant-ontological, sep-ontological-arguments, aquinas-summa, thinker-dates]
 ---
@@ -66,7 +66,7 @@ C. R
 
 **Classification.** The argument is deductive and a priori. It is valid: from 3 and 2 by [modus tollens](modus-tollens), it is not the case that U is true and R is false; since U is true (premise 1), R must be true. A truth table confirms this. So anyone who rejects the conclusion must reject a premise.
 
-Premise 3 follows from the definition, provided the description is coherent. Most of the debate is about premises 1 and 2. Commentators note that it is unclear exactly how Anselm's conclusion follows from his own steps, so this is one reconstruction among several. Premise 2 rests on the claim that existing in reality is "greater" than existing only in the mind. That claim is the main target of the objections.
+Premise 3 follows from the definition, provided the description is coherent. Most of the debate is about premises 1 and 2. Anselm's text can be reconstructed in several ways, and it is debated how well each captures his reasoning. Premise 2 rests on the claim that existing in reality is "greater" than existing only in the mind. That claim is the main target of the objections.
 
 ## Argument map
 
@@ -95,7 +95,7 @@ Gaunilo's point is about the argument's *form*. An argument with exactly the sam
 
 *Reply:* Anselm answered that his reasoning applies only to "that than which a greater cannot be conceived", not to anything else. Much later, Alvin Plantinga (born 1932) developed the point. An island has no *intrinsic maximum*: however many palm trees it has, one more could always be added. Greatness for a being can have a maximum, for example knowing everything. So "the greatest conceivable island" may not name a coherent idea, while "the greatest conceivable being" does.
 
-*Response:* critics such as Graham Oppy (2024) reply that more palm trees do not always make an island greater, and that greatness in islands involves trade-offs. They add that the parody can be rebuilt with something that *does* have a maximum, such as a perfect test score.
+*Response:* critics such as Graham Oppy (2017) reply that more palm trees do not always make an island greater, and that greatness in islands involves trade-offs. They add that the parody can be rebuilt with something that *does* have a maximum, such as a perfect test score.
 
 ## Kant: existence is not a real predicate
 
@@ -111,7 +111,7 @@ In other words: the concept of a hundred dollars is the same whether or not you 
 
 ## Aquinas: knowing the meaning is not enough
 
-Aquinas set out an Anselm-style argument as an objection to his own view, and rejected it:
+Thomas Aquinas (c. 1225–1274) set out an Anselm-style argument as an objection to his own view, and rejected it:
 
 > Yet, granted that everyone understands that by this word "God" is signified something than which nothing greater can be thought, nevertheless, it does not therefore follow that he understands that what the word signifies exists actually, but only that it exists mentally.
 >
@@ -134,13 +134,13 @@ Some critics, such as William Rowe (1989), argue that ontological arguments [beg
    - Is "that than which nothing greater can be conceived" a coherent idea? (Gaunilo, Plantinga's reply.)
 4. **Check the reconstruction.** Anselm's text can be set out in more than one way. Ask whether a criticism targets Anselm or only one reconstruction of him.
 
-The Explorer gives no verdict. Oppy reports a "fairly widespread consensus, even amongst theists," that no known ontological argument gives reasonable non-theists reason to believe. He also notes that no one has shown that no ontological argument could succeed.
+The Explorer gives no verdict. Critics such as Oppy hold that no known ontological argument gives reasonable non-theists reason to believe; defenders such as Plantinga hold that some versions show belief in God to be rational, and no one has shown that no ontological argument could succeed.
 
 <!-- version: Descartes -->
 <!-- tab: The argument -->
 ## Context
 
-René Descartes (1596–1650) gave his version in the fifth of his *Meditations on First Philosophy* (1641). He starts from ideas with "true and immutable natures", such as the idea of a triangle. You can work out properties of a triangle, such as that its angles equal two right angles, whether or not any triangle exists. Descartes argues that the idea of God is like this, and that existence belongs to its nature:
+René Descartes (1596–1650) gave his version in the fifth of his *Meditations on the First Philosophy* (1641). He starts from ideas with "true and immutable natures", such as the idea of a triangle. You can work out properties of a triangle, such as that its angles equal two right angles, whether or not any triangle exists. Descartes argues that the idea of God is like this, and that existence belongs to its nature:
 
 > the existence can no more be separated from the essence of God, than the idea of a mountain from that of a valley, or the equality of its three angles to two right angles, from the essence of a [rectilinear] triangle; so that it is not less impossible to conceive a God, that is, a being supremely perfect, to whom existence is awanting, or who is devoid of a certain perfection, than to conceive a mountain without a valley.
 >
@@ -199,9 +199,9 @@ It is now quite common to claim that Descartes was not offering an argument in t
 <!-- tab: The argument -->
 ## Context
 
-In the twentieth century, several philosophers, including Alvin Plantinga in *The Nature of Necessity* (1974), gave **modal** ontological arguments. "Modal" refers to the modes of truth: what is *possibly* true and what is *necessarily* true. These versions do not rely on existence being a perfection. Plantinga's version does not rely on existence in general being a perfection. It uses the idea of a **maximally great being**: one that exists *necessarily* and is essentially omnipotent, omniscient and morally perfect.
+In the twentieth century, several philosophers, including Alvin Plantinga in *The Nature of Necessity* (1974), gave **modal** ontological arguments. "Modal" refers to the modes of truth: what is *possibly* true and what is *necessarily* true. Plantinga's version does not rely on existence in general being a perfection. It uses the idea of a **maximally great being**: one that exists *necessarily* and is essentially omnipotent, omniscient and morally perfect.
 
-The key idea is that a necessary being could not exist merely by chance. Given a widely used system of modal logic (S5), if it is even possible that such a being exists, then it exists necessarily. That system can itself be challenged.
+Given a widely used system of modal logic (S5), if it is even possible that such a being exists, then it exists necessarily. That system can itself be challenged.
 
 ## Standard form
 

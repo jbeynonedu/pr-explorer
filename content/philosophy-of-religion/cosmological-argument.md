@@ -4,7 +4,7 @@ title: Cosmological arguments
 type: argument
 units: [2]
 section: philosophy-of-religion
-status: drafted
+status: checked
 related: [god, ontological-argument, teleological-argument, composition-division, valid, sound, modus-ponens, hidden-premise, deductive-vs-inductive]
 sources: [aquinas-summa, hume-dialogues, sep-cosmological-argument, thinker-dates]
 ---
@@ -246,13 +246,13 @@ In Hume's *Dialogues Concerning Natural Religion* (published 1779), the characte
 5. As with every version: does a necessary being have to be God?
 
 <!-- versions-end -->
-The Explorer gives no verdict. Even if a cosmological argument succeeds, further argument is needed to show that the first cause or necessary being has the attributes of God (see the gap to God, in the Aquinas tab).
+The Explorer gives no verdict. Most discussions hold that, even if a cosmological argument succeeds, more must be said to show that the first cause or necessary being has the attributes of God; some defenders argue that those attributes follow (see the gap to God, in the Aquinas tab).
 
 ## Related concepts
-[God](god) · [Ontological arguments](ontological-argument) · [Teleological arguments](teleological-argument) · [Composition and division](composition-division) · [Valid and invalid](valid) · [Sound and unsound](sound) · [Modus tollens](modus-tollens) · [Hidden premise](hidden-premise) · [Deductive and inductive arguments](deductive-vs-inductive) · [Begging the question](begging-the-question)
+[God](god) · [Ontological arguments](ontological-argument) · [Teleological arguments](teleological-argument) · [Composition and division](composition-division) · [Valid and invalid](valid) · [Sound and unsound](sound) · [Modus ponens](modus-ponens) · [Hidden premise](hidden-premise) · [Deductive and inductive arguments](deductive-vs-inductive)
 
 ## Sources
 - Aquinas, T., *Summa Theologiae* I q. 2 a. 3, trans. Fathers of the English Dominican Province (2nd edn 1920). New Advent. Public domain.
 - Hume, D., *Dialogues Concerning Natural Religion* (1779), Part IX. Project Gutenberg. Public domain.
 - Reichenbach, B., "Cosmological Argument", *Stanford Encyclopedia of Philosophy* (rev. 1 Jul 2026), §§1–2, 4, 5.1–5.5, 8, 10, including Craig's formulation of the kalām argument (§8), Russell's words from the 1948 debate (§5.2) and Leibniz's *Monadology* §§32–38 (§1). https://plato.stanford.edu/entries/cosmological-argument/
-- Dates: *Stanford Encyclopedia of Philosophy* entries "Cosmological Argument" (Ibn Sina, al-Ghazālī, Bonaventure), "Thomas Aquinas", "Gottfried Wilhelm Leibniz" and "Bertrand Russell".
+- Dates: *Stanford Encyclopedia of Philosophy* entries "Cosmological Argument" (Ibn Sina, al-Ghāzāli, Bonaventure), "Thomas Aquinas", "Gottfried Wilhelm Leibniz" and "Bertrand Russell".
