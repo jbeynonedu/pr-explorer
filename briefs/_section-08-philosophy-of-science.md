@@ -136,9 +136,6 @@ Australian rule: public domain if the author (or translator) died before 1955. D
 12. **Drafting order.** Proposed: empiricism → hypothesis → proof → cause → fallibility → realism → falsification → induction-in-science → hypothetico-deductive → popper-demarcation → pseudoscience (the last draws on all the others).
 13. **"No verdict" wording in an approved entry.** `problem-of-induction` (GitHub copy) ends its evaluation with "The Explorer does not give a verdict.", which the new style-guide rule rules out. If the bundle has not already fixed it: fix it now (a one-line edit), or leave until a later pass?
 
-## Repo state at this briefing
-GitHub `main` is at `f6c5b5c` (27 Nov): the 30 Nov Section 7 commits, README item 11 and the new "no verdict" rule in `STYLE_GUIDE.md` are not on GitHub, and `section07-terms.bundle` was not in Downloads. This note was committed locally on top of `f6c5b5c` and will be rebased onto the bundle before pushing.
-
 ## Scope decisions (John, 30 Nov 2026)
 1. **Count**: 12 entries; the twelfth is `reasoning-in-science`, already in the tracker.
 2. **`reasoning-in-science`**: a short entry (300–450 words). It states once how analogy, generalisation and deduction work together in science, linking the science sections of `analogy` and `generalisation` (not restated) and `hypothetico-deductive` for the deductive step. `hypothetico-deductive` links to it rather than repeating it.
