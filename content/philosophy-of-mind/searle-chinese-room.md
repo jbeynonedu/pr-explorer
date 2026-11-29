@@ -128,7 +128,7 @@ Searle answered the main objections in the 1980 paper.
    - Axiom 3 (version 2): does it hold for symbols causally connected to the world, or only for syntax in isolation? The robot reply grants the second but not the first. Is Axiom 3 something the room shows, or something it assumes?
 4. **Separate what is claimed from what is not.** The argument concerns sufficiency. It leaves open whether some non-biological system could think, if it had the right causal powers.
 
-The Explorer does not give a verdict. Philosophers remain divided on whether the argument succeeds.
+Philosophers remain divided on whether the argument succeeds.
 
 ## The Chinese room and current AI
 

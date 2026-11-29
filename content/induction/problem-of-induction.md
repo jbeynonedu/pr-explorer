@@ -191,7 +191,7 @@ Bertrand Russell (1872–1970) gave a well-known illustration in *The Problems o
    - Premise 8: must justification come from a chain of reasoning at all? (Objections 2 and 3.)
 4. **Ask where the argument ends.** Is Hume concluding that induction is unjustified (C), or only that it is a habit of mind rather than a process of reasoning (IC4)?
 
-The Explorer does not give a verdict. Many solutions have been proposed, and many philosophers accept that the problem cannot be solved.
+Many solutions have been proposed, and many philosophers accept that the problem cannot be solved.
 
 ## Questions it raises
 

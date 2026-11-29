@@ -1,6 +1,6 @@
 # Section 8: Philosophy of science — section-wide brief notes
 
-Briefed stage, 30 Nov 2026. **Scope not yet approved.** Entry briefs are split out per entry once John has answered the questions below. Every name, date, edition and attribution here is a planning note, checked at Sourced; none goes into an entry unsourced.
+Briefed stage, 30 Nov 2026. **Scope approved by John, 30 Nov 2026** (decisions at the end). Entry briefs: `briefs/<id>.md`. Every name, date, edition and attribution here is a planning note, checked at Sourced; none goes into an entry unsourced.
 
 ## Syllabus dot points (verbatim, Unit 2 Topic 2, p. 15)
 Topic description: "In this topic, students will explore and demonstrate how the fundamentals of reason are used within science to create new knowledge. This includes the use of deduction through the hypothetico–deductive method (falsification) and the use of induction through the use of analogy and generalisation. Students will use this knowledge to assess the status of knowledge claims within science."
@@ -54,22 +54,23 @@ Bland's *Reason* (Project file) has little on this topic: §5.1 "Fallibility and
 6. **Minor (unit material only, not entries):** L13 labels appeal to nature "Naturalistic Fallacy" (the approved `appeal-to-nature` distinguishes them); L14 Argument 2 is called valid and then said to "affirm the consequent".
 7. **Sourcing needed for examples kept:** Semmelweis's figures and dates; 1919 eclipse; the Asimov quotation (source and page unknown; Q11). The 1697 black swans are already sourced (`sources/induction/black-swans.md`).
 
-## The tracker rows for Section 8 (as on GitHub)
-`tracker.csv` on GitHub has **11** rows for Section 8, not 12. If the 30 Nov commits added a twelfth, it is in the bundle (see the end of this note).
+## The tracker rows for Section 8
+12 rows. (The first version of this note said 11: a quoted title containing a comma hid `reasoning-in-science` from the count.)
 
 | # | Entry | Type now | Proposed words | Teaching week |
 | --- | --- | --- | --- | --- |
-| 1 | `falsification` Falsification | term | 450–650 | 3 |
+| 1 | `falsification` Falsification (falsifiability) | term | 450–650 | 3 |
 | 2 | `fallibility` Fallibility | term | 300–450 | 3 (Bland §5.1) |
-| 3 | `realism` Realism | term | 450–650, tabs if needed | 3 |
+| 3 | `realism` Realism | term | ~350 (John, 30 Nov) | 3 |
 | 4 | `empiricism` Empiricism | term | 350–500 | 1 |
 | 5 | `hypothesis` Hypothesis | term | 300–450 | 1 |
 | 6 | `proof` Proof | term | 300–450 | 1 |
 | 7 | `cause` Cause | term | 400–600 | 1 |
 | 8 | `pseudoscience` Pseudoscience | term | 500–800, tabs | 1, 6 |
+| 8a | `reasoning-in-science` The use of analogy, generalisation and deduction in science | term | 300–450 | 2–3 |
 | 9 | `induction-in-science` The problem of induction and scientific knowledge | argument | 800–1,200, tabs | 2 |
 | 10 | `popper-demarcation` Popper's demarcation problem | argument | 1,200–1,800, tabs | 3 |
-| 11 | `hypothetico-deductive` The hypothetico-deductive method | argument | 1,000–1,500, tabs | 3 |
+| 11 | `hypothetico-deductive` The hypothetico-deductive method | term (John, 30 Nov) | 1,000–1,500, tabs | 3 |
 
 - **Content dir**: `content/philosophy-of-science/`; `section: philosophy-of-science`; Philosophy branch (coral) by default in `build_preview.py`.
 - **Exemplars**: `problem-of-induction` (argument, tabs); Section 7 entries (version tabs; terms with tabs).
@@ -85,7 +86,7 @@ Bland's *Reason* (Project file) has little on this topic: §5.1 "Fallibility and
 8. **Pseudoscience.** Claims or practices presented as scientific that do not meet the standards of science; why the definition is contested (Popper's single criterion vs multi-criteria accounts vs Laudan's view that no demarcation criterion works). Features commonly cited, attributed. Examples per Q9. Tabs: *What it is* · *Drawing the line* · *Why it matters* (public funding; Australian context). Candidate "Questions to explore": public funding of pseudoscience.
 9. **The problem of induction and scientific knowledge.** Builds on `problem-of-induction` without repeating it (that entry's objection 4 gives Popper in two sentences and already links here). Scope: what Hume's problem means for scientific laws and theories specifically; responses aimed at science: Popper's falsificationism and corroboration (full treatment here), probabilistic (Bayesian) confirmation, inference to the best explanation; whether science needs induction after all. Tabs: *The problem for science* · *Responses* · *Evaluating it*. Candidate "Questions to explore": the nature of scientific knowledge.
 10. **Popper's demarcation problem.** Context: the logical positivists' verification criterion and Hume; Popper's falsifiability criterion; his examples (Einstein and the 1919 eclipse vs Freud, Adler, Marxism, astrology; sourced from Popper). Standard form and map; necessary vs sufficient (as in the OneNote, attributed). Objections and replies: Kuhn (normal science; astrology), Lakatos (research programmes), Duhem–Quine (referred to `falsification`), unfalsifiable claims in real science (existential and probabilistic statements), Laudan. Evaluating it.
-11. **The hypothetico-deductive method.** The method's steps; the deductive step and the two logical forms (links `modus-tollens`, `affirming-the-consequent`: not restated); confirmation (Hempel) vs corroboration (Popper); limits (auxiliary hypotheses, referred to `falsification`; underdetermination). Worked example: Semmelweis, as in Hempel (sourced). Also states once how analogy, generalisation and deduction work together in science (Q2).
+11. **The hypothetico-deductive method.** The method's steps; the deductive step and the two logical forms (links `modus-tollens`, `affirming-the-consequent`: not restated); confirmation (Hempel) vs corroboration (Popper); limits (auxiliary hypotheses, referred to `falsification`; underdetermination). Worked example: Semmelweis, as in Hempel (sourced). Links to `reasoning-in-science` for how analogy, generalisation and deduction work together (decision 2).
 
 ## Links to approved entries (consistency; do not repeat)
 - `analogy` ("In science": the meperidine/morphine example) and `generalisation` (medical trials): Section 8 links to these for the induction side of the "use of analogy, generalisation and deduction in science" dot point; it does not restate them.
@@ -137,3 +138,19 @@ Australian rule: public domain if the author (or translator) died before 1955. D
 
 ## Repo state at this briefing
 GitHub `main` is at `f6c5b5c` (27 Nov): the 30 Nov Section 7 commits, README item 11 and the new "no verdict" rule in `STYLE_GUIDE.md` are not on GitHub, and `section07-terms.bundle` was not in Downloads. This note was committed locally on top of `f6c5b5c` and will be rebased onto the bundle before pushing.
+
+## Scope decisions (John, 30 Nov 2026)
+1. **Count**: 12 entries; the twelfth is `reasoning-in-science`, already in the tracker.
+2. **`reasoning-in-science`**: a short entry (300–450 words). It states once how analogy, generalisation and deduction work together in science, linking the science sections of `analogy` and `generalisation` (not restated) and `hypothetico-deductive` for the deductive step. `hypothetico-deductive` links to it rather than repeating it.
+3. **`induction-in-science`**: separate entry, scope as proposed.
+4. **`hypothetico-deductive`**: type `term`, with tabs. `popper-demarcation` stays a separate argument entry.
+5. **`empiricism`**: units [2]; a later Unit 3 school-of-thought entry links back.
+6. **`falsification`**: titled "Falsification (falsifiability)", one entry for both.
+7. **`realism`**: short definitional entry (~350 words): scientific realism, with anti-realism in a sentence or two. No full no-miracles / pessimistic meta-induction treatment.
+8. **`cause`**: no Mill's methods.
+9. **Naming pseudosciences**: Popper's examples as Popper's; Australian official findings reported as findings (NHMRC homeopathy 2015; 2019 natural-therapies rebate decision and its review). John: "be reasonable rather than a stringent devil's advocate". So where scientific bodies broadly agree a practice is unsupported, the entries can say so plainly, attributed; contested demarcation questions (where the line falls; whether one criterion works) stay even-handed.
+10. **"Questions to explore"**: keep in `pseudoscience` (public funding), `fallibility` (public confidence), `induction-in-science` (nature of knowledge).
+11. **Asimov quotation**: keep. Located (via a quotation site, todayinsci.com): Isaac Asimov, *Past, Present, and Future* (1987), p. 65. That site's version has ellipses, so the OneNote wording may omit words; needs a scan of p. 65 (or another reliable full-text source) before it is quoted. In copyright: one short quotation.
+12. **Drafting order**: approved as proposed (with `reasoning-in-science` after `cause`, before `fallibility`; to confirm at drafting).
+13. **`problem-of-induction`**: "The Explorer does not give a verdict." removed (new style rule). The same sentence was also removed from `searle-chinese-room` (status checked, not yet approved).
+14. **Project `STYLE_GUIDE.md`**: update the Project copy to match the repo once the Section 7 bundle (which holds the new rule) is applied.
