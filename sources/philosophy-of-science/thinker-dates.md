@@ -14,5 +14,8 @@ EXACT = verbatim from the named source (search snippet). Copyright: Australian r
 - Charles Sanders Peirce: EXACT "Charles Sanders Peirce (1839–1914)". SEP "Charles Sanders Peirce", https://plato.stanford.edu/entries/peirce/ . Public domain.
 - Albert Einstein: EXACT "Albert Einstein (1879–1955)". SEP "Einstein's Philosophy of Science", https://plato.stanford.edu/entries/einstein-philscience/ .
 - Arthur Eddington: first name and title from Bland p. 24 box (EXACT "Sir Arthur Eddington"); cited as a researcher with the 1919 eclipse observations (year: Popper C&R p. 34).
-- Not yet sourced (only if named in drafts): W. V. O. Quine, Hilary Putnam, Bas van Fraassen, John Locke, Sigmund Freud, Alfred Adler, Karl Marx, Evangelista Torricelli, Blaise Pascal (Pascal is in the Project: *Pensées*).
+- Hilary Putnam: EXACT "Hilary Putnam (born July 31, 1926, Chicago, Illinois, U.S.—died March 13, 2016)" (Britannica, https://www.britannica.com/biography/Hilary-Putnam).
+- Willard Van Orman Quine: EXACT "Willard Van Orman Quine (1908–2000)". SEP "Willard Van Orman Quine".
+- Antony Flew (1923–2010): as sourced for `religion` (Britannica; `sources/philosophy-of-religion/thinker-dates.md`).
+- Not yet sourced (only if named in drafts): Bas van Fraassen, John Locke, Sigmund Freud, Alfred Adler, Karl Marx, Evangelista Torricelli, Blaise Pascal (Pascal is in the Project: *Pensées*).
 - Researchers cited for a study get the work's year only (style guide §4).

@@ -38,6 +38,7 @@ Fetched 30 Nov 2026 with WebSearch/WebFetch (no browser available). EXACT = verb
 - §2.1, EXACT (Duhem, as quoted by Stanford, citing Duhem [1914] 1954, 187): "In sum, the physicist can never subject an isolated hypothesis to experimental test, but only a whole group of hypotheses;"
 - §2.1, EXACT (Quine 1951, p. 42, as quoted): "The unit of empirical significance is the whole of science"
 - §1, EXACT: a correlation example: "A simple scientific example can be found in the rationale behind the important methodological adage that “correlation does not imply causation”." (useful for `cause`; the video-game/aggression example follows, SUMMARY).
+- §1, EXACT (2018 archive snippet; check current wording): "But contrastive underdetermination (Section 3 below) involves the quite different possibility that for any body of evidence confirming a theory, there might well be other theories that are also well confirmed by that very same body of evidence"
 - Duhem died 1916 (public domain in the original French); the English translation (Wiener 1954) is in copyright. Quote Duhem only via this entry, attributed "as quoted in".
 
 ## SEP, "Confirmation" (Vincenzo Crupi)
