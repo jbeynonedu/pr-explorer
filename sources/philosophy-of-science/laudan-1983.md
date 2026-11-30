@@ -5,6 +5,9 @@
 - Source file: PDF supplied by John (30 Nov 2026), text layer (OCR by the provider); running heads stripped. Check spacing artefacts (e.g. "ascertain ably", "pseudo-problem [OCR "pseUdo-problem" corrected]") against the page before quoting.
 - Use: the objection that falsifiability admits cranks and leaves existential statements unclear; and the view that the demarcation problem is a pseudo-problem. Laudan argues one side: present as his view.
 
+### p. 119: A criterion needs both necessary and sufficient conditions (EXACT)
+> Such a judgment, and we are apt to make parallel ones all the time, would not be warranted by any demarcation criterion which gave only necessary or only sufficient conditions for scientific status. Without conditions which are both necessary and sufficient, we are never in a position to say "this is scientific: but that is unscientific". A demarcation criterion which fails to provide both sorts of conditions simply will not perform the tasks expected of it.
+
 ### p. 120: Verificationism a disaster as demarcation (EXACT)
 > But as a would-be demarcation between the scientific and the non-scientific, it was a disaster.
 

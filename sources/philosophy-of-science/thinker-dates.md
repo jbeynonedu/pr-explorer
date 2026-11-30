@@ -17,5 +17,8 @@ EXACT = verbatim from the named source (search snippet). Copyright: Australian r
 - Hilary Putnam: EXACT "Hilary Putnam (born July 31, 1926, Chicago, Illinois, U.S.—died March 13, 2016)" (Britannica, https://www.britannica.com/biography/Hilary-Putnam).
 - Willard Van Orman Quine: EXACT "Willard Van Orman Quine (1908–2000)". SEP "Willard Van Orman Quine".
 - Antony Flew (1923–2010): as sourced for `religion` (Britannica; `sources/philosophy-of-religion/thinker-dates.md`).
-- Not yet sourced (only if named in drafts): Bas van Fraassen, John Locke, Sigmund Freud, Alfred Adler, Karl Marx, Evangelista Torricelli, Blaise Pascal (Pascal is in the Project: *Pensées*).
+- Sigmund Freud: EXACT "Sigmund Freud (1856–1939)". IEP "Sigmund Freud", https://iep.utm.edu/freud/ .
+- Alfred Adler: EXACT "Alfred Adler (born February 7, 1870, Penzing, Austria—died May 28, 1937, Aberdeen" (Britannica).
+- Karl Marx: EXACT "Karl Marx (1818–1883)". SEP "Karl Marx".
+- Not yet sourced (only if named in drafts): Bas van Fraassen, John Locke, Evangelista Torricelli, Blaise Pascal (Pascal is in the Project: *Pensées*).
 - Researchers cited for a study get the work's year only (style guide §4).

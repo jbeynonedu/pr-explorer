@@ -36,6 +36,21 @@
 ### 2.2, p. 8: Favourable tests give some support (EXACT; OCR, corrected; compare with page image before quoting)
 > For each of our tests might conceivably have had an unfavorable outcome and might have led to the rejection of the hypothesis. A set of favorable results obtained by testing different test implications, I₁, I₂, …, Iₙ of a hypothesis, shows that as far as these particular implications are concerned, the hypothesis has been borne out; and while this result does not afford a complete proof of the hypothesis, it provides at least some support, some partial corroboration or confirmation for it.
 
+### 2.2, p. 8: Extent of support (EXACT; OCR, corrected; compare with page image before quoting)
+> The extent of this support will depend on various aspects of the hypothesis and of the test data. These will be examined in Chapter 4.
+
+### 2.3, p. 11: Narrow inductivist conception: four stages (EXACT; OCR, corrected; compare with page image before quoting)
+> This passage distinguishes four stages in an ideal scientific inquiry: (1) observation and recording of all facts, (2) analysis and classification of these facts, (3) inductive derivation of generalizations from them, and (4) further testing of the generalizations.
+
+### 2.3, p. 11: Untenable (EXACT; OCR, corrected; compare with page image before quoting)
+> But the view expressed in the quoted passage—I will call it the narrow inductivist conception of scientific inquiry—is untenable,
+
+### 2.3, p. 12: Relevance depends on a hypothesis (EXACT; OCR, corrected; compare with page image before quoting)
+> what particular sorts of data it is reasonable to collect is not determined by the problem under study, but by a tentative answer to it that the investigator entertains in the form of a conjecture or hypothesis.
+
+### 2.3, p. 13: Hypotheses give direction (EXACT; OCR, corrected; compare with page image before quoting)
+> In sum, the maxim that data should be gathered without guidance by antecedent hypotheses about the connections among the facts under study is self-defeating, and it is certainly not followed in scientific inquiry. On the contrary, tentative hypotheses are needed to give direction to a scientific investigation. Such hypotheses determine, among other things, what data should be collected at a given point in a scientific investigation.
+
 ### 2.3, p. 15: No rules of induction; hypotheses invented (EXACT; OCR, corrected; compare with page image before quoting)
 > There are, then, no generally applicable “rules of induction”, by which hypotheses or theories can be mechanically derived or inferred from empirical data. The transition from data to theory requires creative imagination. Scientific hypotheses and theories are not derived from observed facts, but invented in order to account for them.
 
