@@ -12,7 +12,7 @@ Sourced 30 Nov 2026. Quotations in entries must be copied from these packs (or t
 | `lakatos-science-pseudoscience.md` | Lakatos, 1973 talk (LSE transcript) | popper-demarcation, pseudoscience |
 | `asimov-perennial-fringe.md` | Asimov, "The Perennial Fringe", *Past, Present & Future* (1987), p. 65 | pseudoscience or fallibility |
 | `hume-enquiry-vii.md` | Hume, *Enquiry* §VII Part II (public domain) | cause |
-| `bland-fallibility.md` | Bland, *Reason*, §5.1, p. 92 | fallibility |
+| `bland-reason-science.md` | Bland, *Reason*, pp. 23–24, 90–92 | fallibility, proof, popper-demarcation (Eddington box) |
 | `reference-works.md` | SEP: Science and Pseudo-Science; Scientific Realism; Underdetermination; Confirmation. IEP: Fallibilism | pseudoscience, realism, falsification (Duhem–Quine), hypothetico-deductive, fallibility, cause |
 | `australian-context.md` | NHMRC 2015; natural-therapies rebate 2019 and 2025; Evidence Act 1995 (Cth) ss 140–141 | pseudoscience (public funding), proof |
 | `thinker-dates.md` | SEP, Britannica, LSE, Daily Nous | first mentions |

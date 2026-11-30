@@ -11,6 +11,8 @@ EXACT = verbatim from the named source (search snippet). Copyright: Australian r
 - Pierre Duhem: EXACT "Pierre Duhem (1861–1916)". SEP "Pierre Duhem", https://plato.stanford.edu/entries/duhem/ . French original public domain; English translation (P. P. Wiener, 1954) in copyright.
 - Ignaz Semmelweis: EXACT "born July 1, 1818 ... died August 13, 1865" (Britannica, https://www.britannica.com/biography/Ignaz-Semmelweis); Science History Institute: EXACT "Ignaz Semmelweis (1818–1865)".
 - Isaac Asimov: EXACT "born January 2, 1920, Petrovichi, Russia—died April 6, 1992" (Britannica, https://www.britannica.com/biography/Isaac-asimov). Note: Wikipedia says his exact birth date is uncertain (between 4 Oct 1919 and 2 Jan 1920); give years only (1920–1992). In copyright.
-- Charles Sanders Peirce: dates not yet sourced; fetch (SEP "Charles Sanders Peirce") if named in `fallibility`. Public domain (died before 1955; to confirm).
-- Not yet sourced (only if named in drafts): W. V. O. Quine, Hilary Putnam, Bas van Fraassen, John Locke, Albert Einstein, Arthur Eddington, Sigmund Freud, Alfred Adler, Karl Marx, Evangelista Torricelli, Blaise Pascal (Pascal is in the Project: *Pensées*).
+- Charles Sanders Peirce: EXACT "Charles Sanders Peirce (1839–1914)". SEP "Charles Sanders Peirce", https://plato.stanford.edu/entries/peirce/ . Public domain.
+- Albert Einstein: EXACT "Albert Einstein (1879–1955)". SEP "Einstein's Philosophy of Science", https://plato.stanford.edu/entries/einstein-philscience/ .
+- Arthur Eddington: first name and title from Bland p. 24 box (EXACT "Sir Arthur Eddington"); cited as a researcher with the 1919 eclipse observations (year: Popper C&R p. 34).
+- Not yet sourced (only if named in drafts): W. V. O. Quine, Hilary Putnam, Bas van Fraassen, John Locke, Sigmund Freud, Alfred Adler, Karl Marx, Evangelista Torricelli, Blaise Pascal (Pascal is in the Project: *Pensées*).
 - Researchers cited for a study get the work's year only (style guide §4).
