@@ -4,7 +4,7 @@ title: Pseudoscience
 type: term
 units: [2]
 section: philosophy-of-science
-status: checked
+status: approved
 related: [popper-demarcation, falsification, fallibility, hypothetico-deductive, confirmation-bias, appeal-to-nature, credible, teleological-argument]
 sources: [sep-pseudo-science, popper-conjectures-refutations, kuhn-1970, lakatos-science-pseudoscience, laudan-1983, asimov-perennial-fringe, australian-context, thinker-dates]
 ---
@@ -82,7 +82,7 @@ His point is that pseudoscience offers certainty and comfort, while science's co
 
 ## Sources
 - Hansson, S. O., "Science and Pseudo-Science", *Stanford Encyclopedia of Philosophy* (first published 2008; rev. 28 Jul 2025), §§1, 3.2–3.3, 4.3–4.5, 5.1; abstract of the 2020 archived version ("much more agreement on particular cases"). Hansson defends a multicriterial view.
-- Popper, K. R., *Conjectures and Refutations* (Basic Books, © 1962), ch. 1, pp. 33–34, 38 n. 4. In copyright; short quotations.
+- Popper, K. R., *Conjectures and Refutations* (1963; Basic Books edition, © 1962), ch. 1, pp. 33–34, 38 n. 4. In copyright; short quotations.
 - Kuhn, T. S., "Logic of Discovery or Psychology of Research?" (1970), pp. 7–10; Lakatos, I., "Science and Pseudoscience" (1973); Laudan, L., "The Demise of the Demarcation Problem" (1983), p. 125. Kuhn, p. 7 (psychoanalysis and Marxist historiography), p. 8 ("nothing unscientific"). See [Popper's demarcation problem](popper-demarcation) for full references.
 - National Health and Medical Research Council, *NHMRC Statement: Statement on Homeopathy* (Canberra, March 2015), ref. CAM02, as reproduced by Analysis & Policy Observatory; NHMRC, "Homeopathy" (Ombudsman outcome, 4 Aug 2023).
 - Australian Government Department of Health, "Natural Therapies Review 2024" and PHI circulars 51/25 and 98/25; Explanatory Statement, *Private Health Insurance Legislation Amendment Rules (No. 5) 2025* (F2025L00707); NHMRC, "Natural therapies review".

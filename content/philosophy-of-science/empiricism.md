@@ -4,7 +4,7 @@ title: Empiricism
 type: term
 units: [2]
 section: philosophy-of-science
-status: checked
+status: approved
 related: [proposition, problem-of-induction, hypothetico-deductive, hypothesis, induction-in-science, falsification, reasoning-in-science, realism]
 sources: [sep-rationalism-empiricism, bland-reason-ch1-propositions, popper-conjectures-refutations, hume-enquiry]
 ---
@@ -28,7 +28,7 @@ Science is normally empirical in this sense: it settles questions about the worl
 
 > in science, only observation and experiment may decide upon the acceptance or rejection of scientific statements, including laws and theories.
 >
-> — Popper, *Conjectures and Refutations* (1962), ch. 1, p. 54
+> — Popper, *Conjectures and Refutations* (1963), ch. 1, p. 54
 
 So a scientific claim must, in some way, answer to observation. This is why a [hypothesis](hypothesis) is tested against what we can observe, and why a claim that no possible observation could conflict with raises doubts about whether it belongs to science (see [falsification](falsification)).
 
@@ -46,6 +46,6 @@ Empiricism also creates a difficulty. Hume argued that our inferences from obser
 ## Sources
 - "Rationalism vs. Empiricism", *Stanford Encyclopedia of Philosophy* (rev. 2 Sep 2021), introduction (the dispute; two kinds of experience; most rationalists; empiricists' accounts); Spring 2006 archived version (empiricism as "the ultimate source"). Used for definitions and structure.
 - Bland, *Reason* (Revised Edition), ch. 1, pp. 10–11 (synthetic/empirical and analytic/rational propositions; examples; *a priori* and *a posteriori*); p. 24 (scientific knowledge normally developed empirically). CC BY-NC 4.0.
-- Popper, K. R., *Conjectures and Refutations* (Basic Books, © 1962), ch. 1, p. 54. In copyright; short quotation.
+- Popper, K. R., *Conjectures and Refutations* (1963; Basic Books edition, © 1962), ch. 1, p. 54. In copyright; short quotation.
 - Hume, D., *An Enquiry Concerning Human Understanding* (1748), §IV (Standard Ebooks; Selby-Bigge text of 1777). Public domain.
 - Dates: *Stanford Encyclopedia of Philosophy*, "David Hume" and "Karl Popper".

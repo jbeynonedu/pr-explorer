@@ -4,7 +4,7 @@ title: The use of analogy, generalisation and deduction in science
 type: term
 units: [2]
 section: philosophy-of-science
-status: checked
+status: approved
 related: [analogy, generalisation, deduction, induction, hypothetico-deductive, modus-tollens, hypothesis, induction-in-science, affirming-the-consequent]
 sources: [hempel-pns, popper-conjectures-refutations, popper-lsd, sep-henderson]
 ---
@@ -55,7 +55,7 @@ Philosophers disagree about where induction fits. Carl G. Hempel (1905–1997) h
 [Analogy](analogy) · [Generalisation](generalisation) · [Deduction](deduction) · [Induction](induction) · [The hypothetico-deductive method](hypothetico-deductive) · [Modus tollens](modus-tollens) · [Hypothesis](hypothesis) · [The problem of induction and scientific knowledge](induction-in-science) · [Affirming the consequent](affirming-the-consequent)
 
 ## Sources
-- Popper, K. R., *Conjectures and Refutations* (Basic Books, © 1962), ch. 1, pp. 35–36 (Einstein and Eddington, 1919), p. 51 (role of deduction), p. 53 (induction a myth). In copyright; short quotation.
+- Popper, K. R., *Conjectures and Refutations* (1963; Basic Books edition, © 1962), ch. 1, pp. 35–36 (Einstein and Eddington, 1919), p. 51 (role of deduction), p. 53 (induction a myth). In copyright; short quotation.
 - Popper, K., *The Logic of Scientific Discovery* (first English edition 1959, of *Logik der Forschung*, 1935; Routledge Classics, 2002), §3, pp. 9–10 (deductive testing).
 - Hempel, C. G., *Philosophy of Natural Science* (Prentice-Hall, 1966), ch. 2, pp. 7–8, 15 (no mechanical rules of induction); ch. 3, p. 23 (auxiliary assumptions). In copyright; paraphrased.
 - Henderson, L., "The Problem of Induction", *Stanford Encyclopedia of Philosophy* (rev. 22 Nov 2022), §6 (criticism of Popper's deductivism).

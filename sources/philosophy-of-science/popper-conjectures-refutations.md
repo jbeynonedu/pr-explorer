@@ -2,6 +2,7 @@
 
 - Author: Karl R. Popper (1902–1994; see `thinker-dates.md`). In copyright: short quotations only, each discussed.
 - Work: *Conjectures and Refutations: The Growth of Scientific Knowledge*, Basic Books, New York (title page; "© Karl R. Popper 1962"). Year: entries use 1962, the copyright year of this edition (Hempel 1966, p. 15 n. 6, also cites 'Basic Books, 1962'); Kuhn 1970 cites it as Popper [1963]. Chapter 1 is a lecture; Popper's own notes date the ideas to 1919–20.
+- Year used in entries: 1963 (John, 1 Dec 2026; Kuhn 1970 cites it as [1963]). The supplied Basic Books edition is © 1962.
 - Source file: PDF supplied by John (30 Nov 2026), Acrobat Web Capture text with printed page markers ("-33-" etc.). Locator = printed page in this edition.
 - Extraction: copied programmatically from the PDF text layer; line-break hyphens joined; double hyphens "--" are the file's rendering of dashes.
 - Notes for drafting: Popper's examples (Einstein/Eddington 1919; Marx, Freud, Adler; astrology) are Popper's and should be attributed to him. He calls astrology "nowadays a typical pseudo-science" (p. 38 n. 4). The term "problem of demarcation" is his (p. 39). "Conventionalist twist/stratagem" is his term (pp. 37); the essay scaffold's "immunisation" is not in this chapter.

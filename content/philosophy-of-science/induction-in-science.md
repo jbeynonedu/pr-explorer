@@ -4,7 +4,7 @@ title: The problem of induction and scientific knowledge
 type: argument
 units: [2]
 section: philosophy-of-science
-status: checked
+status: approved
 related: [problem-of-induction, falsification, hypothetico-deductive, popper-demarcation, proof, fallibility, empiricism, reasoning-in-science, modus-tollens, sound]
 sources: [popper-conjectures-refutations, popper-lsd, hempel-pns, sep-confirmation, sep-underdetermination, sep-henderson]
 ---
@@ -18,7 +18,7 @@ sources: [popper-conjectures-refutations, popper-lsd, hempel-pns, sep-confirmati
 
 Karl Popper (1902–1994) called an inference *inductive* if it passes from singular statements, such as reports of observations, to universal statements, such as hypotheses or theories. His illustration: "no matter how many instances of white swans we may have observed, this does not justify the conclusion that all swans are white." (*The Logic of Scientific Discovery* (1959), §1, p. 4)
 
-Popper set out the problem for science as an apparent clash between three principles (*Conjectures and Refutations* (1962), ch. 1, p. 54):
+Popper set out the problem for science as an apparent clash between three principles (*Conjectures and Refutations* (1963), ch. 1, p. 54):
 
 - **(a)** Hume's discovery that a law cannot be justified by observation or experiment, because it goes beyond experience;
 - **(b)** the fact that science proposes and uses laws all the time;
@@ -108,7 +108,7 @@ A third response says that we are entitled to accept a theory because it is the 
 [Hume's problem of induction](problem-of-induction) · [Falsification (falsifiability)](falsification) · [The hypothetico-deductive method](hypothetico-deductive) · [Popper's demarcation problem](popper-demarcation) · [Proof](proof) · [Fallibility](fallibility) · [Empiricism](empiricism) · [The use of analogy, generalisation and deduction in science](reasoning-in-science) · [Modus tollens](modus-tollens)
 
 ## Sources
-- Popper, K. R., *Conjectures and Refutations* (Basic Books, © 1962), ch. 1, pp. 53–55. In copyright; short quotations.
+- Popper, K. R., *Conjectures and Refutations* (1963; Basic Books edition, © 1962), ch. 1, pp. 53–55. In copyright; short quotations.
 - Popper, K., *The Logic of Scientific Discovery* (first English edition 1959, of *Logik der Forschung*, 1935; Routledge Classics, 2002), §1, pp. 3–4 (inductive inference; white swans); §1, p. 6 (probability logic and the regress); §3, p. 10 ("proved its mettle"). In copyright; short quotations.
 - Hempel, C. G., *Philosophy of Natural Science* (Prentice-Hall, 1966), ch. 2, p. 8. In copyright; short quotation.
 - Henderson, L., "The Problem of Induction", *Stanford Encyclopedia of Philosophy* (rev. 22 Nov 2022), §6 (criticism of Popper's deductivism, crediting Salmon 1981 for part of it).

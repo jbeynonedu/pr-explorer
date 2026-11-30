@@ -4,9 +4,9 @@ title: Falsification (falsifiability)
 type: term
 units: [2]
 section: philosophy-of-science
-status: checked
+status: approved
 related: [modus-tollens, popper-demarcation, hypothetico-deductive, hypothesis, pseudoscience, proof, religion, induction-in-science, induction]
-sources: [popper-lsd, popper-conjectures-refutations, hempel-pns, sep-underdetermination]
+sources: [popper-lsd, popper-conjectures-refutations]
 ---
 
 # Falsification (falsifiability)
@@ -56,54 +56,10 @@ C. ~W
 
 Popper built his account of science on this asymmetry: theories cannot be verified, but they can be falsified. Science advances by testing theories severely, discarding those that fail and tentatively keeping ("corroborating") those that survive.
 
-## Is falsification ever conclusive?
-
-There is a complication. A hypothesis often yields a prediction only together with other assumptions. These **auxiliary assumptions** include background beliefs about the world, such as that the instruments work. Carl G. Hempel (1905–1997) used the case of Ignaz Semmelweis (1818–1865), who tested the hypothesis that childbed fever was caused by infectious matter (see [the hypothetico-deductive method](hypothetico-deductive)): the prediction that handwashing would cut deaths assumed that chlorinated lime destroys the infectious matter. If deaths had not fallen, the fault might have been in that assumption rather than in the hypothesis.
-
-So the reasoning is:
-
-```sf
-1. If both the hypothesis and the auxiliary assumption are true, then the prediction is observed.
-2. The prediction is not observed.
-C. Therefore, the hypothesis and the auxiliary assumption are not both true.
-```
-
-Dictionary:
-
-- `H = "The hypothesis is true."`
-- `A = "The auxiliary assumption is true."`
-- `I = "The prediction is observed."`
-
-```sf
-1. (H & A) ⊃ I
-2. ~I
-C. ~(H & A)
-```
-
-This is valid, but it does not say *which* of H and A is false. Pierre Duhem (1861–1916), writing about physics, put the point this way:
-
-> the physicist can never subject an isolated hypothesis to experimental test, but only a whole group of hypotheses
->
-> — Duhem, *The Aim and Structure of Physical Theory* ([1914] 1954, as cited), as quoted in Stanford, "Underdetermination of Scientific Theory", §2.1
-
-This is often called the **Duhem–Quine problem**, after Duhem and the later philosopher Willard Van Orman Quine (1908–2000), who extended it beyond physics: "The unit of empirical significance is the whole of science". It means a failed prediction can, in principle, be blamed on something other than the hypothesis.
-
-## Popper's reply: no ad hoc rescues
-
-Popper accepted that this is logically possible. His answer was a methodological decision:
-
-> We decide that if our system is threatened we will never save it by any kind of conventionalist stratagem.
->
-> — Popper, *The Logic of Scientific Discovery*, §20, p. 61
-
-An auxiliary hypothesis is acceptable, on his rule, only if it makes the theory *more* testable, not less. Hempel gives the usual definition of an **ad hoc** hypothesis: one introduced only to save a theory from a failed test, which leads to no new test implications. Whether this rule can be applied clearly is one of the questions taken up in [Popper's demarcation problem](popper-demarcation).
-
 ## Related concepts
 [Modus tollens](modus-tollens) · [Popper's demarcation problem](popper-demarcation) · [The hypothetico-deductive method](hypothetico-deductive) · [Hypothesis](hypothesis) · [Pseudoscience](pseudoscience) · [Proof](proof) · [Religion](religion) · [The problem of induction and scientific knowledge](induction-in-science) · [Induction](induction)
 
 ## Sources
-- Popper, K., *The Logic of Scientific Discovery* (first English edition 1959, of *Logik der Forschung*, 1935; Routledge Classics, 2002), §6, pp. 18–20; §20, pp. 61–62. In copyright; short quotations.
-- Popper, K. R., *Conjectures and Refutations* (Basic Books, © 1962), ch. 1, pp. 36–39.
-- Hempel, C. G., *Philosophy of Natural Science* (Prentice-Hall, 1966), ch. 3, pp. 22–23 (auxiliary hypotheses; schema 3b), pp. 28–29 (ad hoc hypotheses). In copyright; paraphrased.
-- Stanford, K., "Underdetermination of Scientific Theory", *Stanford Encyclopedia of Philosophy* (rev. 4 Apr 2023), §§1, 2.1 (Duhem, quoting Duhem [1914] 1954, p. 187; Quine 1951, p. 42, as quoted).
-- Dates: *Stanford Encyclopedia of Philosophy*, "Karl Popper", "Carl Hempel", "Pierre Duhem", "Willard Van Orman Quine"; *Encyclopaedia Britannica*, "Antony Flew" (as in `religion`).
+- Popper, K., *The Logic of Scientific Discovery* (first English edition 1959, of *Logik der Forschung*, 1935; Routledge Classics, 2002), §6, pp. 18–20. In copyright; short quotations.
+- Popper, K. R., *Conjectures and Refutations* (1963; Basic Books edition, © 1962), ch. 1, pp. 36–39.
+- Dates: *Stanford Encyclopedia of Philosophy*, "Karl Popper"; *Encyclopaedia Britannica*, "Antony Flew" (as in `religion`).

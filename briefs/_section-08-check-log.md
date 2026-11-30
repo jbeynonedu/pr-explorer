@@ -44,3 +44,6 @@ Modus tollens valid; affirming the consequent invalid. (H & A) ⊃ I, ~I ∴ ~(H
 - **Duhem:** year of first publication of *The Aim and Structure of Physical Theory* not sourced; cited as "[1914] 1954" from Stanford.
 - The SEP "Rationalism vs. Empiricism" byline was not confirmed, so the entry cites it without author names.
 - Questions to explore in `induction-in-science`, `fallibility` and `pseudoscience`, as approved.
+
+## Approval (1 Dec 2026)
+John reviewed the preview and approved all 12 after three removals: the auxiliary-assumption / Duhem–Quine material in `falsification` ("This entry should just explain falsifiability and show how falsification works - its fine if it is shorter"); the Limits tab in `hypothetico-deductive`; objection 3 (Duhem–Quine) in `popper-demarcation`. Decisions: C&R cited as 1963; Hansson quotation acceptable. Remaining open items above accepted as they stand.

@@ -4,7 +4,7 @@ title: Proof
 type: term
 units: [2]
 section: philosophy-of-science
-status: checked
+status: approved
 related: [deduction, sound, limits-of-deduction, affirming-the-consequent, problem-of-induction, hypothesis, fallibility, falsification, hypothetico-deductive]
 sources: [bland-reason-science, popper-conjectures-refutations, hempel-pns, australian-context]
 ---
@@ -27,11 +27,11 @@ Scientific laws and theories go beyond the evidence for them. However many obser
 
 > in fact nothing can be justified or proved (outside of mathematics and logic).
 >
-> — Popper, *Conjectures and Refutations* (1962), ch. 1, p. 51
+> — Popper, *Conjectures and Refutations* (1963), ch. 1, p. 51
 
 So scientific evidence does not prove a hypothesis. What it does instead is disputed: on Hempel's view it gives the hypothesis some support or confirmation, while Popper held that a hypothesis that survives testing is only *corroborated*, not made probable (see [the hypothetico-deductive method](hypothetico-deductive)). When people say that science has "proved" something, the claim is best read as: the evidence for it is very strong and it has survived serious testing, but it remains open to revision (see [fallibility](fallibility)).
 
-There is an asymmetry: a general claim cannot be proved by observations, but a single genuine counterexample can show it to be false (see [falsification](falsification), where the asymmetry and its limits are set out).
+There is an asymmetry: a general claim cannot be proved by observations, but a single genuine counterexample can show it to be false (see [falsification](falsification), where the asymmetry is set out).
 
 ## Example
 
@@ -52,6 +52,6 @@ The algebraic argument for Pythagoras' Theorem is different. Its premises are de
 ## Sources
 - Bland, *Reason* (Revised Edition), p. 23 n. 4 (disproof by a single contradiction), p. 24 (Pythagoras), pp. 90–91 (the sun will rise tomorrow). CC BY-NC 4.0.
 - Hempel, C. G., *Philosophy of Natural Science* (Prentice-Hall, 1966), ch. 2, p. 7. In copyright; short quotation.
-- Popper, K. R., *Conjectures and Refutations* (Basic Books, © 1962), ch. 1, p. 51. In copyright; short quotation.
+- Popper, K. R., *Conjectures and Refutations* (1963; Basic Books edition, © 1962), ch. 1, p. 51. In copyright; short quotation.
 - Supreme and District Courts of Queensland, *Criminal Directions Benchbook*, No 60, "Reasonable Doubt" (quoting *R v Dookhea* [2017] HCA 36). Pepper J, Land and Environment Court of NSW (2013), on the two common-law standards of proof.
 - Dates: *Stanford Encyclopedia of Philosophy*, "Carl Hempel" and "Karl Popper".

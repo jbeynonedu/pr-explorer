@@ -4,7 +4,7 @@ title: Popper's demarcation problem
 type: argument
 units: [2]
 section: philosophy-of-science
-status: checked
+status: approved
 related: [falsification, pseudoscience, hypothetico-deductive, modus-tollens, hypothetical-syllogism, necessary-sufficient, induction-in-science, empiricism, reasoning-in-science]
 sources: [popper-conjectures-refutations, popper-lsd, kuhn-1970, lakatos-science-pseudoscience, laudan-1983, sep-pseudo-science, thinker-dates]
 ---
@@ -20,7 +20,7 @@ Popper says the problem first troubled him in 1919:
 
 > My problem was different. I wished to distinguish between science and pseudo-science; knowing very well that science often errs, and that pseudo-science may happen to stumble on the truth.
 >
-> — Popper, *Conjectures and Refutations* (1962), ch. 1, p. 33
+> — Popper, *Conjectures and Refutations* (1963), ch. 1, p. 33
 
 So the question is not whether a theory is *true*. A scientific theory can be false and a pseudoscientific one can be right by luck. The question is what makes a theory *scientific* at all. Popper later called this the "problem of demarcation".
 
@@ -91,13 +91,12 @@ flowchart TD
   IC --> C["C. This theory is<br/>not scientific"]
   P3["3. No possible observation<br/>would conflict with<br/>this theory"] --> C
   L["Lakatos: scientists<br/>have thick skins"] -.->|rejects| P1
-  DQ["Duhem–Quine:<br/>no isolated tests"] -.->|challenges| P2
   LA2["Laudan: the problem is<br/>a pseudo-problem"] -.->|rejects| P1
   K["Kuhn: astrology was<br/>testable but not science"] -.->|not sufficient| SUF["Falsifiability is not<br/>enough for science"]
   LA["Laudan: cranks are<br/>falsifiable"] -.->|not sufficient| SUF
   SUF -.->|does not touch| P1
 ```
-*Text alternative:* Premises 1 and 2 give "if scientific, then some possible observation would conflict with it"; with premise 3, the conclusion follows. Lakatos and Laudan (demarcation as a pseudo-problem) reject premise 1; the Duhem–Quine problem challenges whether a single theory can conflict with an observation on its own. Kuhn's astrology case and Laudan's cranks show that falsifiability is not *sufficient* for science, which leaves premise 1 (a necessary condition) untouched.
+*Text alternative:* Premises 1 and 2 give "if scientific, then some possible observation would conflict with it"; with premise 3, the conclusion follows. Lakatos and Laudan (demarcation as a pseudo-problem) reject premise 1. Kuhn's astrology case and Laudan's cranks show that falsifiability is not *sufficient* for science, which leaves premise 1 (a necessary condition) untouched.
 
 <!-- tab: Objections and replies -->
 ## Objections and replies
@@ -106,14 +105,12 @@ flowchart TD
 *Reply:* Kuhn agreed with Popper's verdicts on astrology, psychoanalysis and Marxist historiography; he noted that their two lines of demarcation "so frequently coincide". A defender of Popper can take this agreement as support. But Kuhn added that the coincidence is "only in their outcome", and held that puzzle-solving is "the less equivocal and the more fundamental" criterion. Since Kuhn's astrology was testable, his case shows at most that falsifiability is not sufficient for science, not that it is unnecessary.
 
 **2. Lakatos: scientists do not abandon theories when facts contradict them.** Imre Lakatos (1922–1974) said Popper's criterion "ignores the remarkable tenacity of scientific theories". When a planet does not move as Newton's theory predicts, scientists do not reject the theory; they check their other assumptions for an error. Lakatos proposed judging *research programmes* over time instead: a programme is progressive if its theories predict new facts, and degenerating if its theories are "fabricated only in order to accommodate known facts".
-*Reply:* Popper allowed auxiliary hypotheses to be introduced, so long as they increase a theory's testability, and ruled out only conventionalist stratagems that save it from refutation (see [falsification](falsification)). He admitted that his criterion "does not lead to an unambiguous classification" of theories by their logical form alone, but answered that the question can be asked "only with reference to the methods applied" to a theory: whether its defenders expose it to refutation or protect it.
+*Reply:* Popper allowed auxiliary hypotheses to be introduced, so long as they increase a theory's testability, and ruled out only conventionalist stratagems that save it from refutation. He admitted that his criterion "does not lead to an unambiguous classification" of theories by their logical form alone, but answered that the question can be asked "only with reference to the methods applied" to a theory: whether its defenders expose it to refutation or protect it.
 
-**3. Duhem–Quine: no hypothesis is tested on its own.** Pierre Duhem (1861–1916) and Willard Van Orman Quine (1908–2000) argued that a prediction depends on auxiliary assumptions, so a failed test typically leaves open which part is false. This is set out in [falsification](falsification), with Popper's reply.
-
-**4. Laudan: falsifiability counts cranks as scientific.** Larry Laudan (1941–2022) argued that, read as a test of scientific status, Popper's criterion counts as scientific "every crank claim which makes ascertainably false assertions", from flat Earthers to astrologers, so long as they name an observation that would change their minds. He also noted that it leaves unclear the scientific status of claims that something exists, such as the claim that there are atoms.
+**3. Laudan: falsifiability counts cranks as scientific.** Larry Laudan (1941–2022) argued that, read as a test of scientific status, Popper's criterion counts as scientific "every crank claim which makes ascertainably false assertions", from flat Earthers to astrologers, so long as they name an observation that would change their minds. He also noted that it leaves unclear the scientific status of claims that something exists, such as the claim that there are atoms.
 *Reply:* this objection treats falsifiability as a sufficient condition. Popper presents it as what a theory *must* have to be ranked as scientific, and he locates the fault of pseudosciences partly in how their defenders respond to refutations: Marxism, on his account, made falsifiable predictions, and lost its scientific status by re-interpreting them away. Laudan replies that a criterion giving only necessary conditions cannot do the job asked of it: "Without conditions which are both necessary and sufficient, we are never in a position to say "this is scientific: but that is unscientific"."
 
-**5. Laudan: demarcation is a pseudo-problem.** Laudan concluded that no single criterion has worked, because the things we call science have no common set of epistemic features. The real question, he argued, is not "is this scientific?" but "is this belief well founded?", and terms like "pseudo-science" should be dropped.
+**4. Laudan: demarcation is a pseudo-problem.** Laudan concluded that no single criterion has worked, because the things we call science have no common set of epistemic features. The real question, he argued, is not "is this scientific?" but "is this belief well founded?", and terms like "pseudo-science" should be dropped.
 *Reply:* others argue that the concept still marks a real difference, and that several criteria used together can do what no single criterion does. This reply, and Sven Ove Hansson's account of pseudoscience, are set out in [pseudoscience](pseudoscience).
 
 <!-- tab: Evaluating it -->
@@ -122,7 +119,7 @@ flowchart TD
 1. **Classify it.** The standard form is deductive and valid, so the questions are about the premises.
 2. **Premise 1: is falsifiability necessary for science?** Consider Lakatos's objection. Are there genuine sciences, or parts of sciences, that are not falsifiable in Popper's sense? Kuhn's astrology case and Laudan's cranks bear on a different question: whether falsifiability is *enough* (point 4).
 3. **Premise 3: is the particular theory really unfalsifiable?** Look at what its supporters actually say would count against it. Is the claim untestable, or testable but protected from tests?
-4. **Necessary or sufficient?** Does the criterion need to say what *is* science, or only what is not? (Objections 1 and 4.)
+4. **Necessary or sufficient?** Does the criterion need to say what *is* science, or only what is not? (Objections 1 and 3.)
 5. **The purpose.** What is a demarcation criterion for: teaching, funding, law, public health? Does that purpose require a sharp line (Laudan), or is a looser line enough (Kuhn: "we must not, I think, seek a sharp or decisive one"), or a set of criteria (Hansson)?
 
 <!-- tabs-end -->
@@ -130,10 +127,10 @@ flowchart TD
 [Falsification (falsifiability)](falsification) · [Pseudoscience](pseudoscience) · [The hypothetico-deductive method](hypothetico-deductive) · [Modus tollens](modus-tollens) · [Hypothetical syllogism](hypothetical-syllogism) · [Necessary and sufficient conditions](necessary-sufficient) · [The problem of induction and scientific knowledge](induction-in-science) · [Empiricism](empiricism)
 
 ## Sources
-- Popper, K. R., *Conjectures and Refutations* (Basic Books, © 1962), ch. 1, pp. 33–40. In copyright; short quotations.
+- Popper, K. R., *Conjectures and Refutations* (1963; Basic Books edition, © 1962), ch. 1, pp. 33–40. In copyright; short quotations.
 - Popper, K., *The Logic of Scientific Discovery* (first English edition 1959, of *Logik der Forschung*, 1935; Routledge Classics, 2002), §6, p. 18 (falsifiability as a criterion of demarcation, not of meaning); §20, pp. 61–62 (no unambiguous classification; methods applied).
 - Kuhn, T. S., "Logic of Discovery or Psychology of Research?", in I. Lakatos and A. Musgrave (eds), *Criticism and the Growth of Knowledge* (Cambridge University Press, 1970), pp. 6–10. In copyright; short quotations.
 - Lakatos, I., "Science and Pseudoscience" (1973), LSE transcript; published in G. Vesey (ed.), *Philosophy in the Open* (Open University Press, 1974). In copyright; short quotations.
 - Laudan, L., "The Demise of the Demarcation Problem", in R. S. Cohen and L. Laudan (eds), *Physics, Philosophy and Psychoanalysis* (Reidel, 1983), pp. 111–127 (pp. 119–125). In copyright; short quotations.
 - Hansson, S. O., "Science and Pseudo-Science", *Stanford Encyclopedia of Philosophy* (first published 2008; rev. 28 Jul 2025). Hansson defends a multicriterial view; cited via [pseudoscience](pseudoscience).
-- Dates: *Stanford Encyclopedia of Philosophy* (Popper, Kuhn, Lakatos, Einstein, Marx, Duhem, Quine, Wittgenstein); *Internet Encyclopedia of Philosophy* (Freud); *Encyclopaedia Britannica* (Adler); Daily Nous (Laudan).
+- Dates: *Stanford Encyclopedia of Philosophy* (Popper, Kuhn, Lakatos, Einstein, Marx, Wittgenstein); *Internet Encyclopedia of Philosophy* (Freud); *Encyclopaedia Britannica* (Adler); Daily Nous (Laudan).

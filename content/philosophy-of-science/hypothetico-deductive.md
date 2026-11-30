@@ -4,7 +4,7 @@ title: The hypothetico-deductive method
 type: term
 units: [2]
 section: philosophy-of-science
-status: checked
+status: approved
 related: [hypothesis, falsification, modus-tollens, affirming-the-consequent, reasoning-in-science, induction-in-science, popper-demarcation, cause, fallibility]
 sources: [hempel-pns, popper-lsd, popper-conjectures-refutations, sep-confirmation]
 ---
@@ -55,7 +55,7 @@ Dictionary (H and I are Hempel's letters):
 C. ~H
 ```
 
-In practice the prediction usually depends on auxiliary assumptions as well, so a failed prediction shows only that the hypothesis *or* an assumption is false. This complication, the Duhem–Quine problem, is explained in [falsification](falsification).
+In practice the prediction usually depends on auxiliary assumptions as well, so a failed prediction shows only that the hypothesis *or* an assumption is false.
 
 ## When the prediction succeeds
 
@@ -91,13 +91,6 @@ Here the main accounts of the method part company.
 
 Critics doubt that Popper's account can do without some notion of support; see [the problem of induction and scientific knowledge](induction-in-science).
 
-<!-- tab: Limits -->
-## What the method cannot settle
-
-- **Auxiliary assumptions.** A failed prediction can be blamed on an assumption instead of the hypothesis. Popper's answer is a rule that an auxiliary hypothesis is acceptable only if it makes the theory more testable, not less. Hempel calls a change made only to save a hypothesis, with no new test implications, *ad hoc*. See [falsification](falsification).
-- **Rival hypotheses.** A successful prediction may be predicted equally well by other hypotheses, some not yet thought of. Passing a test does not single out one hypothesis as true.
-- **Untestable ideas.** The method applies only to claims that yield testable predictions. A claim compatible with every possible observation cannot be tested this way at all (see [Popper's demarcation problem](popper-demarcation)).
-
 <!-- tab: Worked example -->
 ## Semmelweis and childbed fever
 
@@ -118,9 +111,8 @@ The physician Ignaz Semmelweis (1818–1865) worked in the First Maternity Divis
 [Hypothesis](hypothesis) · [Falsification (falsifiability)](falsification) · [Modus tollens](modus-tollens) · [Affirming the consequent](affirming-the-consequent) · [The use of analogy, generalisation and deduction in science](reasoning-in-science) · [The problem of induction and scientific knowledge](induction-in-science) · [Popper's demarcation problem](popper-demarcation) · [Cause](cause) · [Fallibility](fallibility)
 
 ## Sources
-- Hempel, C. G., *Philosophy of Natural Science* (Prentice-Hall, 1966), ch. 2, pp. 3–8 (Semmelweis; test implications; modus tollens and affirming the consequent), pp. 11–13 (the narrow inductivist conception), p. 15 (hypotheses invented); ch. 3, pp. 22–23, 28–29. In copyright; short quotations. Hempel's sources for Semmelweis: W. J. Sinclair (1909) and P. de Kruif (1932).
+- Hempel, C. G., *Philosophy of Natural Science* (Prentice-Hall, 1966), ch. 2, pp. 3–8 (Semmelweis; test implications; modus tollens and affirming the consequent), pp. 11–13 (the narrow inductivist conception), p. 15 (hypotheses invented); ch. 3, pp. 22–23. In copyright; short quotations. Hempel's sources for Semmelweis: W. J. Sinclair (1909) and P. de Kruif (1932).
 - Popper, K., *The Logic of Scientific Discovery* (first English edition 1959, of *Logik der Forschung*, 1935; Routledge Classics, 2002), §2, pp. 7–8 (no logical method of having new ideas); §3, pp. 9–10 (deductive testing; corroboration). In copyright; short quotations.
-- Popper, K., *The Logic of Scientific Discovery*, §20, pp. 61–62 (auxiliary hypotheses).
 - Henderson, L., "The Problem of Induction", *Stanford Encyclopedia of Philosophy* (rev. 22 Nov 2022), §6 (doubts about pure deductivism).
 - Crupi, V., "Confirmation", *Stanford Encyclopedia of Philosophy* (rev. 4 Aug 2025), §2 (hypothetico-deductive confirmation).
 - Dates: *Stanford Encyclopedia of Philosophy*, "Karl Popper" and "Carl Hempel"; *Encyclopaedia Britannica*, "Ignaz Semmelweis".

@@ -4,7 +4,7 @@ title: Cause
 type: term
 units: [2]
 section: philosophy-of-science
-status: checked
+status: approved
 related: [post-hoc, necessary-sufficient, fallibility, induction, problem-of-induction, hypothesis, hypothetico-deductive]
 sources: [hume-enquiry-vii, hempel-pns, sep-underdetermination]
 ---

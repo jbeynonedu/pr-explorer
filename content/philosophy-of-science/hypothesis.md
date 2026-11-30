@@ -4,7 +4,7 @@ title: Hypothesis
 type: term
 units: [2]
 section: philosophy-of-science
-status: checked
+status: approved
 related: [hypothetico-deductive, falsification, proof, reasoning-in-science, empiricism, modus-tollens, affirming-the-consequent, teleological-argument, popper-demarcation]
 sources: [hempel-pns, popper-lsd, popper-conjectures-refutations]
 ---
@@ -61,5 +61,5 @@ You notice that the basil on the classroom windowsill grows faster than the basi
 ## Sources
 - Hempel, C. G., *Philosophy of Natural Science* (Prentice-Hall, 1966), ch. 2, pp. 6–8 (test implications; some support, p. 8), p. 12 (hypothesis as tentative answer), p. 15 (hypotheses invented). In copyright; short quotations.
 - Popper, K., *The Logic of Scientific Discovery* (first English edition 1959, of *Logik der Forschung*, 1935; Routledge Classics, 2002), p. 3; §3, p. 10 ("corroborated"; not made "probable"). In copyright; short quotation.
-- Popper, K. R., *Conjectures and Refutations* (Basic Books, © 1962), ch. 1, p. 39 (the criterion); pp. 51, 53–54 (conjectures). In copyright; paraphrased.
+- Popper, K. R., *Conjectures and Refutations* (1963; Basic Books edition, © 1962), ch. 1, p. 39 (the criterion); pp. 51, 53–54 (conjectures). In copyright; paraphrased.
 - Dates: *Stanford Encyclopedia of Philosophy*, "Karl Popper" and "Carl Hempel".

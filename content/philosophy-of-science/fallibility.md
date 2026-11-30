@@ -4,7 +4,7 @@ title: Fallibility
 type: term
 units: [2]
 section: philosophy-of-science
-status: checked
+status: approved
 related: [induction, problem-of-induction, proof, falsification, realism, pseudoscience, hypothesis, hypothetico-deductive, credible, popper-demarcation]
 sources: [iep-fallibilism, bland-reason-science, popper-conjectures-refutations, hempel-pns]
 ---
@@ -23,7 +23,7 @@ Karl Popper (1902–1994) put the point about scientific theories strongly:
 
 > all laws, all theories, remain essentially tentative, or conjectural, or hypothetical, even when we feel unable to doubt them any longer.
 >
-> — Popper, *Conjectures and Refutations* (1962), ch. 1, p. 51
+> — Popper, *Conjectures and Refutations* (1963), ch. 1, p. 51
 
 Popper's point is that feeling certain is not the same as being justified conclusively. However confident we are in a theory, that confidence does not remove its tentative status.
 
@@ -49,6 +49,6 @@ In the 1840s Ignaz Semmelweis (1818–1865), a physician on the staff of a mater
 ## Sources
 - Hetherington, S., "Fallibilism", *Internet Encyclopedia of Philosophy* (2005), §§1–2 and summary (the term from Peirce; fallibilism and scepticism).
 - Bland, *Reason* (Revised Edition), §5.1, pp. 90–92 (fallibility and inductive uncertainty). CC BY-NC 4.0.
-- Popper, K. R., *Conjectures and Refutations* (Basic Books, © 1962), ch. 1, p. 51. In copyright; short quotation.
+- Popper, K. R., *Conjectures and Refutations* (1963; Basic Books edition, © 1962), ch. 1, p. 51. In copyright; short quotation.
 - Hempel, C. G., *Philosophy of Natural Science* (Prentice-Hall, 1966), ch. 2, pp. 3–8 (Semmelweis's first hypothesis). In copyright; paraphrased.
 - Dates: *Stanford Encyclopedia of Philosophy*, "Charles Sanders Peirce" and "Karl Popper"; *Encyclopaedia Britannica*, "Ignaz Semmelweis".
