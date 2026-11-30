@@ -19,3 +19,4 @@
 - EXACT: "In Laplace’s story, a sufficiently bright demon who knew how things stood in the world 100 years before my birth could predict every action, every emotion, every belief in the course of my life."
 - EXACT: "There has also been a tendency, however, to confuse determinism proper with two related notions: predictability and fate."
 - SUMMARY: 19th–20th-century results and chaos theory show no embedded finite intelligence could actually predict the future; prediction and determinism are separable.
+- Year of first French edition of the *Essai philosophique* not sourced (SEP Hoefer's bibliography cites an 1820 edition). Entries give the 1902 translation only until it is sourced.
