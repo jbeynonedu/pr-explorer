@@ -25,3 +25,9 @@
 
 ### p. 125: "Hollow phrases" (EXACT)
 > If we would stand up and be counted on the side of reason, we ought to drop terms like 'pseudo-science' and 'unscientific' from our vocabulary; they are just hollow phrases which do only emotive work for us.
+
+
+### p. 112: No common epistemic features (EXACT; raw text line 122)
+> Alternatively, it may just be that there are no epistemic features which all and only the diSCiplines [sic OCR: disciplines] we accept as 'scientific' share in common.
+### p. 121–122: Cranks (EXACT; raw text lines 489–499; "ascertain ably" is an OCR line-break artefact for "ascertainably")
+> it has the untoward consequence of countenancing as 'scientific' every crank claim which makes ascertainably false assertions. [...] all turn out to be scientific on Popper's criterion - just so long as they are prepared to indicate some observation, however improbable, which (if it came to pass) would cause them to change their minds.

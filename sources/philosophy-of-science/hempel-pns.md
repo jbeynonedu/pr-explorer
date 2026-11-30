@@ -12,6 +12,24 @@
 ### 2.1, p. 3: The Vienna figures (EXACT; OCR, corrected; compare with page image before quoting)
 > In 1844, as many as 260 out of 3,157 mothers in the First Division, or 8.2 per cent, died of the disease; for 1845, the death rate was 6.8 per cent, and for 1846, it was 11.4 per cent. These figures were all the more alarming because in the adjacent Second Maternity Division of the same hospital, which accommodated almost as many women as the First, the death toll from childbed fever was much lower: 2.3, 2.0, and 2.7 per cent for the same years.
 
+### 2.1, p. 3: Who Semmelweis was (EXACT; OCR, compare with page image)
+> Semmelweis, a physician of Hungarian birth, did this work during the years from 1844 to 1848 at the Vienna General Hospital. As a member of the medical staff of the First Maternity Division in the hospital,
+
+### 2.1, p. 3: How he began (EXACT; OCR)
+> He began by considering various explanations that were current at the time; some of these he rejected out of hand as incompatible with well-established facts; others he subjected to specific tests.
+
+### 2.1, pp. 4–5: The priest (EXACT; OCR)
+> One of them noted that the First Division was so arranged that a priest bearing the last sacrament to a dying woman had to pass through five wards before reaching the sickroom beyond: the appearance of the priest, preceded by an attendant ringing a bell, was held to have a terrifying and debilitating effect upon the patients in the wards and thus to make them more likely victims of childbed fever. [...] He persuaded the priest to [p. 5] come by a roundabout route and without ringing of the bell, in order to reach the sick chamber silently and unobserved. But the mortality in the First Division did not decrease.
+
+### 2.1, p. 5: Putrid matter from living organisms (EXACT; OCR)
+> Semmelweis concluded that childbed fever can be caused not only by cadaveric material, but also by “putrid matter derived from living organisms.”
+
+### 2.2, p. 6: Direct tests (EXACT; OCR)
+> Sometimes, the procedure is quite direct. Consider the conjectures that differences in crowding, or in diet, or in general care account for the difference in mortality between the two divisions. As Semmelweis points out, these conflict with readily observable facts.
+
+### 2.2, pp. 7–8: The first version (EXACT; OCR)
+> The initial version of his account of childbed fever as a form of blood poisoning presented infection with cadaveric matter essentially as the one and only source of the disease;
+
 ### 2.1, p. 5: The decisive clue (1847) (EXACT; OCR, corrected; compare with page image before quoting)
 > At last, early in 1847, an accident gave Semmelweis the decisive clue for his solution of the problem. A colleague of his, Kolletschka, received a puncture wound
 
@@ -68,3 +86,18 @@
 
 ### 3.4, p. 29: Ad hoc defined (EXACT; OCR, corrected; compare with page image before quoting)
 > For it would be introduced ad hoc—i.e., for the sole purpose of saving a hypothesis seriously threatened by adverse evidence; it would not be called for by other findings and, roughly speaking, it leads to no additional test implications.
+
+
+## Added at Checked (30 Nov 2026): further Semmelweis details (EXACT; OCR from `/tmp/s8/hempel_pages.txt`; compare with page images before quoting)
+### p. 4: Crowding
+> But Semmelweis points out that in fact the crowding was heavier in the Second Division, partly as a result of the desperate efforts of patients to avoid assignment to the notorious First Division.
+### p. 5: Lateral position
+> He introduced the use of the lateral position in the First Division, but again, the mortality remained unaffected.
+### p. 5: Kolletschka
+> A colleague of his, Kolletschka, received a puncture wound in the finger, from the scalpel of a student with whom he was performing an autopsy, and died after an agonizing illness during which he displayed the same symptoms that Semmelweis had observed in the victims of childbed fever.
+### p. 5: Carriers from the autopsy room
+> he, his colleagues, and the medical students had been the carriers of the infectious material, for he and his associates used to come to the wards directly from performing dissections in the autopsy room,
+### p. 5: Midwives
+> the patients there were attended by midwives, whose training did not include anatomical instruction by dissection of cadavers.
+### p. 11: Could never get off the ground
+> First, a scientific investigation as here envisaged could never get off the ground.

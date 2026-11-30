@@ -22,3 +22,7 @@ EXACT = verbatim from the named source (search snippet). Copyright: Australian r
 - Karl Marx: EXACT "Karl Marx (1818–1883)". SEP "Karl Marx".
 - Not yet sourced (only if named in drafts): Bas van Fraassen, John Locke, Evangelista Torricelli, Blaise Pascal (Pascal is in the Project: *Pensées*).
 - Researchers cited for a study get the work's year only (style guide §4).
+
+- Peter Lipton: "Professor Peter Lipton (9 October 1954 – 25 November 2007)", Department of History and Philosophy of Science, University of Cambridge, https://www.hps.cam.ac.uk/node/1442 ; *Inference to the Best Explanation* (1991, 2nd edn 2004).
+- Bas van Fraassen: born 5 April 1941 (Wikipedia, "Bas van Fraassen"; secondary). *The Scientific Image* (1980) per SEP "Constructive Empiricism".
+- Ludwig Wittgenstein (1889–1951): SEP "Ludwig Wittgenstein", https://plato.stanford.edu/entries/wittgenstein/ : EXACT "Wittgenstein was born on April 26, 1889 in Vienna"; archived version (Win 2004) EXACT "at his death in 1951". Died before 1955: public domain under Australian rules (original German; translations may be in copyright).

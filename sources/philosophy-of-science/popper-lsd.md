@@ -78,3 +78,15 @@
 
 ### §82, p. 264: Corroborated so long as it stands up to tests (EXACT)
 > We say that a theory is ‘corroborated’ so long as it stands up to these tests.
+
+
+### §1, p. 6: Probability does not escape the regress (EXACT; raw text lines 785–795, ligatures normalised; p. 6 per running head)
+> For if a certain degree of probability is to be assigned to statements based on inductive inference, then this will have to be justified by invoking a new principle of induction, appropriately modified. And this new principle in its turn will have to be justified, and so on. Nothing is gained, moreover, if the principle of induction, in its turn, is taken not as ‘true’ but only as ‘probable’. In short, like every other form of inductive logic, the logic of probable inference, or ‘probability logic’, leads either to an infinite regress, or to the doctrine of apriorism.
+- Popper's target here is the "probability logic" of Reichenbach (cited, p. 6).
+
+### §20, p. 61: Classification only by methods applied (EXACT; raw lines 2851–2862)
+> Indeed, it is impossible to decide, by analysing its logical form, whether a system of statements is a conventional system of irrefutable implicit definitions, or whether it is a system which is empirical in my sense; that is, a refutable system. [...] Only with reference to the methods applied to a theoretical system is it at all possible to ask whether we are dealing with a conventionalist or an empirical theory.
+
+### §3, p. 9: Four lines of testing (EXACT; raw lines 896–913, ligatures normalised)
+> these conclusions are then compared with one another and with other relevant statements, so as to find what logical relations (such as equivalence, derivability, compatiblity, or incompatibility) exist between them.
+> We may if we like distinguish four different lines along which the testing of a theory could be carried out. First there is the logical comparison of the conclusions among themselves, [...] And finally, there is the testing of the theory by way of empirical applications of the conclusions which can be derived from it.

@@ -25,6 +25,13 @@
 ### p. 35: Apparent strength was weakness (EXACT)
 > It was precisely this fact--that they always fitted, that they were always confirmed--which in the eyes of their admirers constituted the strongest argument in favour of these theories. It began to dawn on me that this apparent strength was in fact their weakness.
 
+### pp. 35–36: Einstein's prediction and Eddington (EXACT; raw text lines 1498–1506; p. 36 begins at "typical instance")
+> Einstein's gravitational theory had led to the result that light must be attracted by heavy bodies (such as the sun), precisely as material bodies were attracted. As a consequence it could be calculated that light from a distant fixed star whose apparent position was close to the sun would reach the earth from such a direction that the star would seem to be slightly shifted away from the sun; [...] during an eclipse it is possible to take photographs of them. If the same constellation is photographed at night one can measure the distances on the two photographs, and check the predicted effect.
+
+### p. 34: 1919 (EXACT)
+> students to which I belonged--were thrilled with the result of Eddington's eclipse observations which in 1919 brought
+> the first important confirmation of Einstein's theory of gravitation.
+
 ### p. 36: Einstein: risk of the prediction (EXACT)
 > Now the impressive thing about this case is the risk involved in a prediction of this kind. If observation shows that the predicted effect is definitely absent, then the theory is simply refuted.
 
@@ -87,3 +94,17 @@
 
 ### p. 54–55: Only falsity can be inferred (EXACT)
 > So long as a theory stands up to the severest tests we can design, it is accepted; if it does not, it is rejected. But it is never inferred, in any sense, from the empirical evidence. There is neither a psychological nor [p. 55] a logical induction. Only the falsity of the theory can be inferred from empirical evidence, and this inference is a purely deductive one.
+
+
+## Added at Checked (30 Nov 2026), EXACT from raw text `/tmp/s8/Popper-Conjectures-Rw.txt`
+### p. 34: Setting (lines 1422–1427)
+> After the collapse of the Austrian Empire there had been a revolution in Austria: the air was full of revolutionary slogans and ideas, and new and often wild theories. Among the theories which interested me Einstein's theory of relativity was no doubt by far the most important. Three others were Marx's theory of history, Freud's psycho-analysis, and Alfred Adler's so-called 'individual psychology'.
+### p. 35: Adler (lines 1474–1476)
+> Once, in 1919, I reported to him a case which to me did not seem particularly Adlerian, but which he found no difficulty in analysing in terms of his theory of inferiority feelings, although he had not even seen the child.
+### p. 36 n. 1: Oversimplification (line 1529)
+> This is a slight oversimplification, for about half of the Einstein effect may be derived from the classical theory, provided we assume a ballistic theory of light.
+### p. 38: Not in a testable form (line 1576)
+> They contain most interesting psychological suggestions, but not in a testable form.
+### p. 40: Wittgenstein's verifiability criterion (lines 1677–1683)
+> It was just this interest which made me see at once that Wittgenstein's verifiability criterion of meaning was intended to play the part of a criterion of demarcation as well; [...] For Wittgenstein's criterion of demarcation--to use my own terminology in this context--is verifiability, or deducibility from observation statements. But this criterion is too narrow (and too wide): it excludes from science practically everything that is, in fact, characteristic of it (while failing in effect to exclude astrology).
+> All this I pointed out on various occasions to Wittgensteinians and members of the Vienna Circle.

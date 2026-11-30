@@ -31,3 +31,10 @@ Fetched 30 Nov 2026 (WebSearch/WebFetch; no browser). EXACT = verbatim snippet; 
 - Hospital + Healthcare (12 Mar 2015), EXACT snippet: "He drew particular attention to the NHMRC Statement on Homeopathy’s advice that homeopathy should not be used to treat conditions that are chronic, serious, or could become serious".
 - NICM (Western Sydney University) news, EXACT: "following a controversial 2015 Federal Government review that found there was insufficient evidence to support their use."
 - RACGP position statement (Oct 2025), EXACT: "Private health insurers should not offer rebates for, or support homeopathic services or products."
+
+
+## Queensland standard of proof (added at Checked, 30 Nov 2026)
+- Supreme and District Courts (Qld) Criminal Directions Benchbook, No 60 "Reasonable Doubt", https://www.courts.qld.gov.au/__data/assets/pdf_file/0020/86060/sd-bb-60-Reasonable-Doubt.pdf . Search snippet, EXACT fragments:
+  - "highest known to the law: proof beyond reasonable doubt."
+  - (quoting the High Court, R v Dookhea [2017] HCA 36, [41]) "trial judges should be encouraged to contrast the standard of proof beyond reasonable doubt with the lower civil standard of proof on the balance of probabilities."
+- s 141 (Cth) wording not yet checked against AustLII; the entry no longer relies on it.
