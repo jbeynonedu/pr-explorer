@@ -28,3 +28,7 @@
 
 ## Jackson's later view
 See `reference-works.md` (SEP Knowledge Argument §5; SEP Functionalism §5.5.3; SEP Dualism §3.2): Jackson 1995 ("Postscript on 'What Mary Didn't Know'"), 1998 ("Postscript on Qualia", in *Mind, Methods and Conditionals*), 2003, 2007. A primary statement in Jackson's own words is still wanted (e.g. 1998 postscript or the 2011 Garvey interview, https://philarchive.org/archive/GARFJI-2).
+
+## Second copy (Checked stage, 1 Dec 2026)
+- Jackson, "The Qualia Problem" (1982 excerpt), https://rintintin.colorado.edu/~vancecd/phil201/Jackson.pdf (WebFetch; US spelling, so a reprinted excerpt). EXACT: "Mary is a brilliant scientist who is, for whatever reason, forced to investigate the world from a black and white room" / "Will she learn anything or not?" / "It seems just obvious that she will learn something about the world and our visual experience of it." / "It follows that Physicalism leaves something out." / "Ergo there is more to have than that, and Physicalism is false." / "Hence Physicalism is incomplete." Confirms the OCR corrections "will learn" and "leaves". Fred: "Suppose that in an experiment to catalog this variation Fred is discovered." Fred "sees two colors where we see one"; "Fred can see, really see, at least one more color than we can."
+- Search-result snippet of the same excerpt, EXACT: "There are many qualia freaks, and some of them say that their rejection of Physicalism is an unargued intuition. I think that they are being unfair to themselves."

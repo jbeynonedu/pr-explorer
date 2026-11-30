@@ -5,7 +5,7 @@ type: argument
 units: [2]
 section: philosophy-of-mind
 status: drafted
-related: [dualism, mind, physicalism, chalmers-zombie, ontological-argument, valid, sound, hidden-premise, begging-the-question]
+related: [dualism, mind, physicalism, chalmers-zombie, ontological-argument, modus-ponens, valid, sound, hidden-premise, begging-the-question]
 sources: [descartes-meditations-discourse, elisabeth-bohemia, sep-dualism, sep-qualia-knowledge, thinker-dates]
 ---
 
@@ -19,7 +19,7 @@ Two terms are needed throughout. For Descartes, a **substance** is something tha
 <!-- tab: The argument -->
 ## Context
 
-The *Meditations on the First Philosophy* (1641) is Descartes's main work. In Meditation VI, having argued earlier that God exists and is no deceiver, he uses God's power to move from what he can *conceive* to what is *possible*.
+In Meditation VI of his *Meditations on the First Philosophy* (1641), having argued earlier that God exists (see [the ontological argument](ontological-argument)), Descartes uses God's power to move from what he can *conceive* to what is *possible*.
 
 ## In Descartes's words
 
@@ -33,23 +33,34 @@ In other words: whatever I can clearly and distinctly conceive apart, God could 
 ## Standard form
 
 ```sf
-1. Whatever I clearly and distinctly conceive can be produced by God exactly as I conceive it.
-2. I clearly and distinctly conceive my mind as a thinking, unextended thing, apart from my body.
-3. I clearly and distinctly conceive my body as an extended, unthinking thing, apart from my mind.
-4. (HP) If two things can be made to exist apart, they are really distinct.
-C. My mind is really distinct from my body, and could exist without it.
+1. If I clearly and distinctly conceive my mind apart from my body, then God can make my mind exist apart from my body.
+2. I clearly and distinctly conceive my mind (a thinking, unextended thing) apart from my body (an extended, unthinking thing).
+3. (HP) If God can make my mind exist apart from my body, then my mind is really distinct from my body.
+C. Therefore, my mind is really distinct from my body.
 ```
 
-From 1–3, God could make mind and body exist separately; with the hidden premise 4, the conclusion follows. The argument is valid. Note what the conclusion does *not* say: not that the mind ever does exist without the body, only that it *could*.
+Premise 1 applies Descartes's general principle (whatever I clearly and distinctly conceive, God can produce exactly as I conceive it) to this case.
+
+Dictionary:
+
+- `K = "I clearly and distinctly conceive my mind apart from my body."`
+- `G = "God can make my mind exist apart from my body."`
+- `D = "My mind is really distinct from my body."`
+
+```sf
+K ⊃ G, K, G ⊃ D ∴ D
+```
+
+The argument is [modus ponens](modus-ponens) twice, so it is valid. Note what it does *not* conclude: not that the mind ever does exist without the body, only that it is distinct and could.
 
 ## Argument map
 
+<!-- diagram: argument-map, branch: philosophy -->
 ```mermaid
 flowchart TD
-  P1["1. Whatever I clearly and<br/>distinctly conceive, God<br/>can produce as I conceive it"] --> C["C. My mind is really distinct<br/>from my body"]
+  P1["1. If I clearly conceive mind<br/>apart from body, God can<br/>make it exist apart"] --> C["C. My mind is really distinct<br/>from my body"]
   P2["2. I clearly and distinctly<br/>conceive mind apart<br/>from body"] --> C
-  P3["3. I clearly and distinctly<br/>conceive body apart<br/>from mind"] --> C
-  P4["4. (HP) What can exist<br/>apart is distinct"] --> C
+  P3["3. (HP) If God can make it<br/>exist apart, it is<br/>really distinct"] --> C
   O1["Conceivability may not<br/>show possibility"] -.->|rejects| P1
   O2["Is the idea of mind<br/>really complete?"] -.->|questions| P2
 ```
@@ -57,7 +68,7 @@ flowchart TD
 <!-- tab: Objections and replies -->
 ## Does conceivability show possibility?
 
-Premise 1 is Descartes's version of a principle that also drives the [zombie argument](chalmers-zombie): if something is conceivable (in a demanding sense), it is possible. That entry sets out the main objection, that some things seem conceivable but are not possible, and the replies to it. Descartes's version adds a further dependence: it rests on his earlier arguments that God exists and does not deceive us (compare the [ontological argument](ontological-argument)). A critic who rejects those arguments loses Descartes's guarantee for premise 1.
+Premise 1 is Descartes's version of a principle that also drives the [zombie argument](chalmers-zombie): if something is conceivable (in a demanding sense), it is possible. That entry sets out the main objection, that some things seem conceivable but are not possible, and the replies to it. Descartes's version adds a further dependence: it rests on his earlier arguments that God exists (see the [ontological argument](ontological-argument)). A critic who rejects those arguments loses Descartes's guarantee for premise 1.
 
 ## Is my idea of mind complete?
 
@@ -69,13 +80,13 @@ Premise 2 says Descartes conceives his mind *only* as a thinking, unextended thi
 1. **Classify it:** deductive.
 2. **Check validity:** valid once the hidden premise is added.
 3. **Test each premise:** premise 1 depends on God's guarantee and on the step from conceivability to possibility; premise 2 depends on whether Descartes's idea of mind is really complete. Most of the debate is here.
-4. **Separate what is claimed from what is not:** the conclusion is a claim about possibility (the mind *could* exist without the body), which is all that real distinctness requires.
+4. **Separate what is claimed from what is not:** the conclusion is that mind and body are distinct things. For Descartes, showing that they *could* exist apart is enough to show this; that the mind ever *does* exist without the body is not claimed.
 
 <!-- version: Doubt -->
 <!-- tab: The argument -->
 ## Context
 
-In Part IV of the *Discourse on the Method* (1637), Descartes describes resolving to doubt everything he could. He found that he could doubt the existence of his body and of the world, but not his own existence while he was thinking.
+In Part IV of the *Discourse on the Method* (1637), Descartes describes deciding to reject as false every opinion he could find the least ground to doubt. He found that he could suppose he had no body and that there was no world, but not that he did not exist while he was thinking.
 
 ## In Descartes's words
 
@@ -90,13 +101,14 @@ In Part IV of the *Discourse on the Method* (1637), Descartes describes resolvin
 1. I can doubt that my body exists.
 2. I cannot doubt that I exist (while I am thinking).
 3. (HP) If one thing has a property that another lacks, they are not the same thing.
-C. I (my mind) am not the same thing as my body.
+C. Therefore, I (my mind) am not the same thing as my body.
 ```
 
 The reasoning: my body has the property *being something I can doubt exists*; I lack it. By premise 3, I am not my body. The argument is valid.
 
 ## Argument map
 
+<!-- diagram: argument-map, branch: philosophy -->
 ```mermaid
 flowchart TD
   P1["1. I can doubt that<br/>my body exists"] --> C["C. I am not the same<br/>thing as my body"]
@@ -108,14 +120,14 @@ flowchart TD
 <!-- tab: Objections and replies -->
 ## Is *being doubted* a real property?
 
-Premise 3 is a sound principle for real properties, such as size or shape. The objection is that *being something I can doubt exists* is not a property of the thing itself but of my state of knowledge about it. An astronomer in ancient times could doubt that the evening star is a planet while having no doubt that the morning star is one, yet both are the planet Venus. What a person can or cannot doubt about a thing can differ even when the thing is one and the same. If so, premises 1 and 2 show something about Descartes's knowledge, not about the nature of mind and body, and the argument fails to support its conclusion.
+Premise 3 is a true principle for real properties, such as size or shape. The objection is that *being something I can doubt exists* is not a property of the thing itself but of my state of knowledge about it. Compare: a person may know that the morning star is a planet without knowing that the evening star is a planet, yet both are the planet Venus. What a person can or cannot doubt about a thing can differ even when the thing is one and the same. If so, premises 1 and 2 show something about Descartes's knowledge, not about the nature of mind and body, and the argument fails to support its conclusion.
 
-A defender may reply that Descartes's argument is better read as resting on clear and distinct conception, as in the Conceivability version, rather than on doubt alone.
+A defender may reply that what Descartes's doubt really shows is that he can *conceive* of himself existing without a body. Read that way, the argument becomes the Conceivability version.
 
 <!-- tab: Evaluating it -->
 ## How to evaluate it
 
-The form is valid, and premises 1 and 2 are widely granted. The dispute is whether premise 3 can be applied to a property like *being doubted*. If it cannot, the argument equivocates between a real difference in things and a difference in what someone knows.
+The form is valid. The dispute is whether premise 3 can be applied to a property like *being doubted*. If it cannot, the argument equivocates between a real difference in things and a difference in what someone knows.
 
 <!-- version: Divisibility -->
 <!-- tab: The argument -->
@@ -135,19 +147,18 @@ He adds that willing, perceiving and conceiving are not *parts* of the mind: it 
 ```sf
 1. Every body is divisible.
 2. The mind is not divisible.
-3. (HP) If one thing has a property that another lacks, they are not the same thing.
-C. The mind is not a body.
+C. Therefore, the mind is not a body.
 ```
 
-The argument is valid.
+The argument is valid as it stands: if every body were divisible and the mind were a body, the mind would be divisible.
 
 ## Argument map
 
+<!-- diagram: argument-map, branch: philosophy -->
 ```mermaid
 flowchart TD
   P1["1. Every body is<br/>divisible"] --> C["C. The mind is<br/>not a body"]
   P2["2. The mind is<br/>not divisible"] --> C
-  P3["3. (HP) Different properties,<br/>different things"] --> C
   O["Finding no parts may not<br/>show there are none"] -.->|questions| P2
 ```
 
@@ -170,7 +181,7 @@ All three arguments conclude that mind and body are distinct substances. Descart
 >
 > — Descartes, *Meditations*, VI, trans. John Veitch
 
-That raises the **interaction problem**, which is the strongest objection to Descartes's dualism.
+That raises the **interaction problem**, which became the leading objection to dualism.
 
 ### Elisabeth's objection
 
@@ -180,17 +191,17 @@ In 1643 Princess Elisabeth of Bohemia (1618–1680) wrote to Descartes with a qu
 >
 > — Elisabeth to Descartes, 6 May 1643, in Jonathan Bennett's version (earlymoderntexts.com)
 
-(On the physiology of the time, the "bodily spirits" were components of the body that passed the soul's thoughts on and caused bodily movements.) Her reason: as far as anyone understood, one thing moves another only by pushing it, which requires contact, and contact requires extension. Descartes's mind has no extension. In a later letter she said she would find it easier to concede matter and extension to the soul than to concede that an immaterial thing could move and be moved by a body.
+(On the physiology of the time, the "bodily spirits" were components of the body that passed the soul's thoughts on and caused bodily movements.) Her reason: it seems that a thing is moved only by being pushed, and the ways of pushing require either contact or an extended thing doing the pushing. Descartes's mind has no extension. In a later letter she wrote that she "would find it easier to concede matter and extension to the soul than to concede that an immaterial thing could move and be moved by a body" (10 June 1643, Bennett's version).
 
-Descartes replied that the union of mind and body is a basic notion of its own, understood through the senses and everyday life rather than by the intellect. He invited her to attribute "matter and extension to the soul" as a way of conceiving the union, while still holding that mind and body are distinct. Some scholars, such as Lisa Shapiro, have called his response evasive.
+Descartes replied that the union of mind and body is a basic notion of its own, understood through the senses and everyday life rather than by the intellect. He invited her to attribute "matter and extension to the soul" as a way of conceiving the union, while still holding that mind and body are distinct. Lisa Shapiro describes his response as evasive, and as opening up further problems.
 
 ### Later forms of the objection
 
 - **Causal closure and conservation:** if the mind moves the body, energy or causal power seems to enter the physical world from outside it, in apparent conflict with physical laws such as the conservation of energy. Some dualists reply that conservation applies only to closed systems, and the body, on their view, is not closed. Whether the physical world is closed is discussed under [physicalism](physicalism).
-- **A category mistake:** Gilbert Ryle (1900–1976) called Descartes's picture the dogma of "the ghost in the machine". He argued that it treats the mind as a thing of the same logical type as the body, only invisible: a category mistake.
+- **A category mistake:** Gilbert Ryle (1900–1976) called Descartes's picture "the dogma of the Ghost in the Machine" and argued that it rests on "a category-mistake": it treats talk about minds as if it were talk about a special, hidden kind of thing (see [physicalism](physicalism)).
 
 ## Related concepts
-[Dualism](dualism) · [Mind, brain and consciousness](mind) · [Physicalism](physicalism) · [Chalmers's philosophical zombie](chalmers-zombie) · [The ontological argument](ontological-argument) · [Valid and invalid](valid) · [Sound and unsound](sound) · [Hidden premise](hidden-premise) · [Begging the question](begging-the-question)
+[Dualism](dualism) · [Mind, brain and consciousness](mind) · [Physicalism](physicalism) · [Chalmers's philosophical zombie](chalmers-zombie) · [The ontological argument](ontological-argument) · [Modus ponens](modus-ponens) · [Valid and invalid](valid) · [Sound and unsound](sound) · [Hidden premise](hidden-premise) · [Begging the question](begging-the-question)
 
 ## Sources
 - Descartes, R., *Meditations on the First Philosophy* (1641), Meditation VI, and *Discourse on the Method* (1637), Part IV, trans. John Veitch. Standard Ebooks, *Philosophical Works*. Public domain. (Date of the *Discourse*: Descartes's preface to the *Meditations*.)
@@ -198,5 +209,5 @@ Descartes replied that the union of mind and body is a basic notion of its own, 
 - Shapiro, L., "Elisabeth, Princess of Bohemia", *Stanford Encyclopedia of Philosophy* (rev. 17 Aug 2021), §4.2.
 - Robinson, H. and Weir, R., "Dualism", *Stanford Encyclopedia of Philosophy* (rev. 17 Oct 2025), §§2.4, 3.1, 3.3, 4.2 (substance; the interaction problem; conservation and closure; Ryle's "official doctrine"; the disembodiment argument).
 - Nida-Rümelin, M. and O Conaill, D., "Qualia: The Knowledge Argument", *Stanford Encyclopedia of Philosophy* (rev. 1 Mar 2024), §4.8 (the morning star and evening star).
-- Ryle, G., *The Concept of Mind* (1949), ch. 1.
-- Dates: *Stanford Encyclopedia of Philosophy* ("René Descartes"; "Elisabeth, Princess of Bohemia"); Wikipedia (Ryle).
+- Ryle, G., *The Concept of Mind* (1949), ch. 1, "Descartes' Myth" (MIT 24.09x excerpt). In copyright; short quotations.
+- Dates: *Stanford Encyclopedia of Philosophy* ("René Descartes"; "Elisabeth, Princess of Bohemia"); Wikipedia (Ryle; a second source still to be found).

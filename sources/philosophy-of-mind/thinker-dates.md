@@ -23,3 +23,5 @@ Researchers cited for a study (style guide §4: names and study year, no life da
 Australian connections (sourced): Jackson Australian, b. Melbourne (Wikipedia; ANU portal: Melbourne and La Trobe, ANU from 1986); Chalmers Australian, b. Sydney, grew up in Adelaide (Springer; Wikipedia); the identity theory developed at the University of Adelaide by Place and Smart, "known internationally as ‘The Identity Theory of Mind’ or ‘Australian Materialism’" (University of Adelaide page, EXACT in search result).
 
 Identity theory analogy (search result, Wikipedia "J. J. C. Smart", 1 Dec 2026): Smart compared the mind–brain identity thesis "to other identity theses well known from science, such as the thesis that lightning is an electrical discharge". Verify in Smart's SEP entry at Checked.
+
+- David Lewis (1941–2001): Obituaries Australia (ANU), obituary by Frank Jackson, "David Lewis (1941–2001)" (search result, 1 Dec 2026).

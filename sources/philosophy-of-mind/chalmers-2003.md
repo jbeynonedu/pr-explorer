@@ -24,3 +24,8 @@
 > —
 
 > (4) Consciousness is nonphysical.
+
+## Further EXACT lines (Checked stage)
+- §3 (same section): "If God could have created a zombie world, then (as Kripke puts it) after creating the physical processes in our world, he had to do more work to ensure that it contained consciousness."
+- Earlier in §3: "Type-A materialism sometimes takes the form of eliminativism, holding that consciousness does not exist, and that there are no phenomenal truths."
+- Header, EXACT: "(S. Stich and F. Warfield, eds) Blackwell Guide to the Philosophy of Mind (Blackwell, 2003)".

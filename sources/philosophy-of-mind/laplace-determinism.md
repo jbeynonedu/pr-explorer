@@ -20,3 +20,4 @@
 - EXACT: "There has also been a tendency, however, to confuse determinism proper with two related notions: predictability and fate."
 - SUMMARY: 19th–20th-century results and chaos theory show no embedded finite intelligence could actually predict the future; prediction and determinism are separable.
 - Year of first French edition of the *Essai philosophique* not sourced (SEP Hoefer's bibliography cites an 1820 edition). Entries give the 1902 translation only until it is sourced.
+- Checked stage (determinism checker, live fetch of SEP Causal Determinism, 1 Dec 2026), EXACT as reported: quantum mechanics is "widely thought to be a strongly non-deterministic theory"; Bohmian mechanics and many-worlds interpretations are deterministic. The checker also confirmed the Laplace quotation ("present to its eyes") against Gutenberg #58881.
