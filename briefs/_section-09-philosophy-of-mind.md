@@ -1,6 +1,6 @@
 # Section 9: Philosophy of mind — section-wide brief notes
 
-Briefed stage, 1 Dec 2026. **Scope awaiting John's approval.** Entry briefs (`briefs/<id>.md`) are written after approval; `searle-chinese-room` already has one. Every name, date, edition and attribution here is a planning note, checked at Sourced; none goes into an entry unsourced.
+Briefed stage, 1 Dec 2026. **Scope approved by John, 1 Dec 2026** (decisions at the end; where they differ from the proposal below, the decisions win). Entry briefs: `briefs/<id>.md`. Every name, date, edition and attribution here is a planning note, checked at Sourced; none goes into an entry unsourced.
 
 ## Syllabus dot points (verbatim, Unit 2 Topic 3, p. 16)
 Topic description: "In this topic, students explore and demonstrate how the fundamentals of reason are used within the philosophical inquiry into the nature of mind."
@@ -137,3 +137,17 @@ Australian rule: public domain if the author (or translator) died before 1955. D
 10. **Pitch.** You deferred Searle's approval as possibly too high. Proposed: draft the terms first at the Section 8 level, then propose specific cuts to Searle (e.g. shorter replies, fewer later responses) for your approval. Alternative: leave Searle unchanged.
 11. **Australian legal and animal examples.** Proposed: Criminal Code (Qld) on voluntariness and mental impairment in `determinism`; animal-sentience legislation in `consciousness`; each reported neutrally from official sources. Keep, cut or change?
 12. **Drafting order.** Proposed: mind → brain → consciousness → dualism → physicalism → determinism → free-will → artificial-intelligence → descartes-dualism → jackson-qualia → chalmers-zombie; then Searle review.
+
+## Scope decisions (John, 1 Dec 2026)
+1. **All four arguments** in.
+2. **`mind`, `brain`, `consciousness` merged** into one term entry, `mind`, titled "Mind, brain and consciousness", contrasting the three, the length of three terms (900–1,400 words, tabs Mind · Brain · Consciousness). The `brain` and `consciousness` tracker rows were removed; Searle's links updated to `mind`. Section 9 now has 10 entries. The mind–body problem, qualia and the hard problem are all stated in `mind`; Questions to explore on human and non-human consciousness go there.
+3. **Free will / determinism**: as proposed (three positions in `free-will`; legal and ethical ramifications and Questions to explore in `determinism`).
+4. **Functionalism**: one paragraph in `physicalism`.
+5. **Descartes**: John left it to Claude. Three version tabs (conceivability fullest; doubt and divisibility short).
+6. **Elisabeth's letter**: John will find a translation, or Claude finds one via Chrome.
+7. **Jackson's change of mind**: stated plainly, sourced.
+8. **Questions to explore**: `mind` (relative value of human and non-human consciousness) and `determinism` only.
+9. **Turing test**: stated once in `artificial-intelligence`; Searle's version cut to a sentence and a link (at the Searle review).
+10. **Pitch**: terms drafted first; then Claude proposes specific cuts to Searle for John's approval.
+11. **Australian examples**: Criminal Code (Qld) ss 23, 27 in `determinism`; animal-sentience legislation in `mind`; reported neutrally.
+12. **Drafting order**: mind → dualism → physicalism → determinism → free-will → artificial-intelligence → descartes-dualism → jackson-qualia → chalmers-zombie; then the Searle review.

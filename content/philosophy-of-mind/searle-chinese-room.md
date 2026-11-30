@@ -5,7 +5,7 @@ type: argument
 units: [2]
 section: philosophy-of-mind
 status: checked
-related: [artificial-intelligence, mind, consciousness, physicalism, dualism, modus-tollens, necessary-sufficient, begging-the-question, jackson-qualia, chalmers-zombie, descartes-dualism]
+related: [artificial-intelligence, mind, physicalism, dualism, modus-tollens, necessary-sufficient, begging-the-question, jackson-qualia, chalmers-zombie, descartes-dualism]
 sources: [searle-1980, searle-1990, sep-chinese-room, sep-turing, bender-koller-2020]
 ---
 
@@ -140,7 +140,7 @@ Searle's target was a program built around hand-written "scripts" for short stor
 Each side has to say what understanding is, and that question is exactly what the Chinese room puts in dispute.
 
 ## Related concepts
-[Artificial intelligence](artificial-intelligence) · [Mind](mind) · [Consciousness](consciousness) · [Physicalism](physicalism) · [Modus tollens](modus-tollens) · [Necessary and sufficient conditions](necessary-sufficient) · [Begging the question](begging-the-question) · [Dualism](dualism) · [Descartes's mind–body dualism](descartes-dualism) · [Jackson's epiphenomenal qualia](jackson-qualia) · [Chalmers's philosophical zombie](chalmers-zombie)
+[Artificial intelligence](artificial-intelligence) · [Mind, brain and consciousness](mind) · [Physicalism](physicalism) · [Modus tollens](modus-tollens) · [Necessary and sufficient conditions](necessary-sufficient) · [Begging the question](begging-the-question) · [Dualism](dualism) · [Descartes's mind–body dualism](descartes-dualism) · [Jackson's epiphenomenal qualia](jackson-qualia) · [Chalmers's philosophical zombie](chalmers-zombie)
 
 ## Sources
 - Searle, J. R. (1980), "Minds, brains, and programs", *Behavioral and Brain Sciences* 3(3): 417–457. Quotations from pp. 417–421.

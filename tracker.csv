@@ -75,17 +75,15 @@ reasoning-in-science,"The use of analogy, generalisation and deduction in scienc
 induction-in-science,The problem of induction and scientific knowledge,argument,2,8,Philosophy of science,approved,,Builds on problem-of-induction; avoid repetition
 popper-demarcation,Popper's demarcation problem,argument,2,8,Philosophy of science,approved,,
 hypothetico-deductive,The hypothetico-deductive method,term,2,8,Philosophy of science,approved,,Type term with tabs (John, 30 Nov 2026)
-consciousness,Consciousness,term,2,9,Philosophy of mind,not-started,,
-mind,Mind,term,2,9,Philosophy of mind,not-started,,
-brain,Brain,term,2,9,Philosophy of mind,not-started,,
-free-will,Free will,term,2,9,Philosophy of mind,not-started,,
-dualism,Dualism,term,2,9,Philosophy of mind,not-started,,
-physicalism,Physicalism,term,2,9,Philosophy of mind,not-started,,
-determinism,Determinism,term,2,9,Philosophy of mind,not-started,,
-artificial-intelligence,Artificial intelligence (AI),term,2,9,Philosophy of mind,not-started,,
-descartes-dualism,Descartes's mind-body dualism,argument,2,9,Philosophy of mind,not-started,,
-jackson-qualia,Jackson's epiphenomenal qualia,argument,2,9,Philosophy of mind,not-started,,
-chalmers-zombie,Chalmers's philosophical zombie,argument,2,9,Philosophy of mind,not-started,,
+mind,"Mind, brain and consciousness",term,2,9,Philosophy of mind,briefed,,"Merges the consciousness, mind and brain terms (John, 1 Dec 2026)."
+free-will,Free will,term,2,9,Philosophy of mind,briefed,,
+dualism,Dualism,term,2,9,Philosophy of mind,briefed,,
+physicalism,Physicalism,term,2,9,Philosophy of mind,briefed,,
+determinism,Determinism,term,2,9,Philosophy of mind,briefed,,
+artificial-intelligence,Artificial intelligence (AI),term,2,9,Philosophy of mind,briefed,,
+descartes-dualism,Descartes's mind-body dualism,argument,2,9,Philosophy of mind,briefed,,
+jackson-qualia,Jackson's epiphenomenal qualia,argument,2,9,Philosophy of mind,briefed,,
+chalmers-zombie,Chalmers's philosophical zombie,argument,2,9,Philosophy of mind,briefed,,
 searle-chinese-room,Searle's Chinese room argument,argument,2,9,Philosophy of mind,checked,yes,Approval deferred by John until more Unit 2 sections exist (may be pitched slightly high).
 morality,Morality,term,3,10,Moral philosophy,not-started,,
 ethics,Ethics,term,3,10,Moral philosophy,not-started,,

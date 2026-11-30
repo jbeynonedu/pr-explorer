@@ -48,3 +48,8 @@ Argument map; optional illustration of the room. Text alternatives supplied.
 
 ## Scope decision (John, 25 Nov 2026)
 Approved. Both standard forms (the 1980 thought experiment and the later syntax/semantics version). Objections: the key ones only, at Claude's judgement (John has not taught it yet). Include a short, neutral paragraph on current AI (LLMs).
+
+## Section 9 decisions affecting this entry (John, 1 Dec 2026)
+- The Turing test is stated once in `artificial-intelligence`; cut this entry's account to a sentence and a link at the Searle review.
+- Pitch: after the terms are drafted, propose specific cuts here for John's approval.
+- Links to `consciousness` now point to `mind` ("Mind, brain and consciousness"); done 1 Dec 2026.
