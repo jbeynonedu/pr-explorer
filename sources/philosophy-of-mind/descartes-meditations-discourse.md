@@ -3,7 +3,7 @@
 - René Descartes, *Meditations on the First Philosophy* and *Discourse on the Method*, trans. John Veitch. Standard Ebooks *Philosophical Works*, https://github.com/standardebooks/rene-descartes_philosophical-works_john-veitch (files `meditations-on-the-first-philosophy.xhtml`, `discourse-on-the-method.xhtml`; section id and paragraph number in the file in brackets).
 - Public domain: Veitch 1829–1894 (see `sources/philosophy-of-religion/descartes-meditation-v.md`).
 - Fetched by script (git clone), 1 Dec 2026. Whole paragraphs; EXACT. Square brackets inside quotations are Veitch's.
-- Dates: Descartes (1596–1650), *Meditations* 1641: `sources/philosophy-of-religion/thinker-dates.md`. *Discourse* (1637): date to confirm in `thinker-dates.md`.
+- Dates: Descartes (1596–1650), *Meditations* 1641: `sources/philosophy-of-religion/thinker-dates.md`. *Discourse* (1637): Descartes's preface to the *Meditations* (same file), EXACT: "in the “Discourse on the Method of rightly conducting the Reason, and seeking Truth in the Sciences,” published in French in the year 1637".
 
 ## Conceivability argument (Meditation VI)
 [meditations-on-the-first-philosophy-6 ¶136]
