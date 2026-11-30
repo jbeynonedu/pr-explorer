@@ -7,7 +7,10 @@
 - Notes: §3 is Popper's account of deductive testing (the closest thing in Popper to "the hypothetico-deductive method"; he does not use that name in these sections). §2: conceiving a theory is not a matter for logic (relevant to the OneNote's "hypothesis is formed inductively"). Corroboration chapter is ch. 10.
 
 
-### §1, p. 3: Inductive inference defined (EXACT)
+### Part I ch. 1, opening, p. 3: The scientist's task (EXACT)
+> A scientist, whether theorist or experimenter, puts forward statements, or systems of statements, and tests them step by step. In the field of the empirical sciences, more particularly, he constructs hypotheses, or systems of theories, and tests them against experience by observation and experiment.
+
+### §1, pp. 3–4: Inductive inference defined (EXACT)
 > It is usual to call an inference ‘inductive’ if it passes from singular [p. 4] statements (sometimes also called ‘particular’ statements), such as accounts of the results of observations or experiments, to universal statements, such as hypotheses or theories.
 
 ### §1, p. 4: White swans (EXACT)
@@ -66,6 +69,9 @@
 
 ### ch. 10, p. 248: Theories are not verifiable but corroborated (EXACT)
 > Theories are not verifiable, but they can be ‘corroborated’.
+
+### ch. 10, p. 248: Probability logic and the principle of induction (EXACT)
+> According to those who believe in probability logic, induction should determine the degree of probability of a statement. And a principle of induction should either make it sure that the induced statement is ‘probably valid’ or else it should make it probable, in its turn—for the principle of induction might itself be only ‘probably valid’. Yet in my view, the whole problem of the probability of hypotheses is misconceived.
 
 ### ch. 10, p. 248: Assess tests withstood, not probability (EXACT)
 > Instead of discussing the ‘probability’ of a hypothesis we should try to assess what tests, what trials, it has withstood; that is, we should try to assess how far it has been able to prove its fitness to survive by standing up to tests. In brief, we should try to assess how far it has been ‘corroborated’.

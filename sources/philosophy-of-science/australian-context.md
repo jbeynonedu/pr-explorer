@@ -25,3 +25,9 @@ Fetched 30 Nov 2026 (WebSearch/WebFetch; no browser). EXACT = verbatim snippet; 
 - Civil, EXACT (Evidence Act 1995 (Cth) s 140(1), AustLII, https://www.austlii.edu.au/au/legis/cth/consol_act/ea199580/s140.html): "In a civil proceeding, the court must find the case of a party proved if it is satisfied that the case has been proved on the balance of probabilities."
 - Criminal, EXACT as quoted by Sydney Criminal Lawyers (s 141(1)): "In a criminal proceeding, the court is not to find the case of the prosecution proved unless it has been proved beyond a reasonable doubt." Check against AustLII s 141 before quoting.
 - Queensland is not a Uniform Evidence Act jurisdiction; the same two standards apply at common law (EXACT, Land and Environment Court of NSW paper (Pepper J, 2013): "The common law recognises two standards of proof, first, the civil – the balance of probabilities, and second, the criminal – beyond reasonable doubt."). For a Queensland-specific statement, fetch a Queensland source at drafting.
+
+## Psychoanalysis's scientific status (for `pseudoscience`)
+- EXACT (IEP "Sigmund Freud", https://iep.utm.edu/freud/): "However, Freud’s most important and frequently re-iterated claim, that with psychoanalysis he had invented a successful science of the mind, remains the subject of much critical debate and controversy."
+- Hospital + Healthcare (12 Mar 2015), EXACT snippet: "He drew particular attention to the NHMRC Statement on Homeopathy’s advice that homeopathy should not be used to treat conditions that are chronic, serious, or could become serious".
+- NICM (Western Sydney University) news, EXACT: "following a controversial 2015 Federal Government review that found there was insufficient evidence to support their use."
+- RACGP position statement (Oct 2025), EXACT: "Private health insurers should not offer rebates for, or support homeopathic services or products."
