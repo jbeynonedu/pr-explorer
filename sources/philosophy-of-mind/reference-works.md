@@ -27,7 +27,7 @@ Fetched 1 Dec 2026 via Claude in Chrome (get_page_text, full text; long entries 
 - https://plato.stanford.edu/entries/physicalism/ . EXACT: "First published Tue Feb 13, 2001; substantive revision Wed Sep 16, 2026". Copyright line: "Copyright © 2026 by Daniel Stoljar".
 - Opening, EXACT: "Physicalism is, in slogan form, the thesis that everything is physical."
 - §1.1, EXACT: "Physicalism is sometimes known as ‘materialism’. Indeed, on one strand to contemporary usage, the terms ‘physicalism’ and ‘materialism’ are interchangeable."
-- SUMMARY of structure: supervenience physicalism; token and type identity; realization physicalism; reductive vs non-reductive; §5 the case against (qualia and consciousness: knowledge argument, conceivability). Stoljar is an Australian physicalist-leaning author on some questions: structure only.
+- SUMMARY of structure: supervenience physicalism; token and type identity; realization physicalism; reductive vs non-reductive; §5 the case against (qualia and consciousness: knowledge argument, conceivability). Structure only.
 
 ## SEP, "Functionalism" (Janet Levin)
 - https://plato.stanford.edu/entries/functionalism/ . EXACT: "First published Tue Aug 24, 2004; substantive revision Tue Apr 4, 2023". Copyright line: "Copyright © 2023 by Janet Levin".
