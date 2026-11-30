@@ -56,7 +56,7 @@ flowchart TD
   P2["2. On release, Mary<br/>learns something new"] --> C
   P3["3. (HP) Learning something new<br/>means learning a new fact"] --> C
   P4["4. (HP) Physicalism: every<br/>fact is physical"] --> C
-  D["Dennett: Mary would<br/>not be surprised"] -.->|rejects| P2
+  D["Dennett: the blue<br/>banana trick"] -.->|questions| P2
   AH["Ability hypothesis"] -.->|rejects| P3
   AC["Acquaintance hypothesis"] -.->|rejects| P3
   OF["Old fact, new way<br/>of knowing it"] -.->|rejects| P3
@@ -67,9 +67,9 @@ Many replies accept that something happens to Mary on her release. They dispute 
 
 ## Doubts about the thought experiment (premise 2)
 
-Daniel Dennett (1942–2024) argued that if Mary truly knew all the physical facts, she would not be surprised on her release. Shown a blue banana, she would know at once that it was the wrong colour. On this view, Mary learns nothing, and premise 2 is false.
+Daniel Dennett (1942–2024) argued that if Mary truly knew all the physical facts, she could not be fooled by what he called the "blue banana trick": shown a blue banana on her release, she would know at once that it was the wrong colour. If so, her release may teach her much less than premise 2 assumes.
 
-*Reply:* probably the most common response is simply to doubt Dennett's claims. Even if they were correct, it is not clear that they would undermine the knowledge argument: the critic would have to show that complete physical knowledge includes the capacity to imagine colours.
+*Reply:* a common response is simply to doubt Dennett's claims: it is hard to see how physical information alone would let Mary recognise a colour she has never seen.
 
 ## The ability hypothesis (premise 3)
 
@@ -111,7 +111,7 @@ A deeper problem is knowledge. If qualia have no effects, they cannot cause Mary
 2. **Check validity:** valid as set out.
 3. **Test each premise:**
    - Premise 1: can we coherently imagine *complete* physical knowledge?
-   - Premise 2: does Mary learn anything? Dennett denies it; most replies grant it.
+   - Premise 2: does Mary learn anything? Dennett's objection suggests less than it seems; most replies grant that she learns something.
    - Premise 3: is what she learns a *fact*? This is where most replies aim: abilities, acquaintance, or an old fact known in a new way.
    - Premise 4: this is close to a definition of physicalism.
 4. **Relate it to other arguments:** the knowledge argument and the [zombie argument](chalmers-zombie) both try to show that consciousness is not physical. The [hard problem](mind) is the question behind both.

@@ -21,12 +21,12 @@ The picture mixes two ideas that need to be kept apart. Determinism is a claim a
 
 ## What determinism is not
 
-- **Fatalism** is the thesis that some or all events are destined to occur *no matter what we do*. It is separable from determinism: the fatalist's guarantee comes from fate, the will of gods or foreknowledge, not from natural laws operating on earlier events. Religious doctrines on which events are fixed in advance by God's will are likewise distinct from causal determinism.
+- **Fatalism** is the thesis that some or all events are destined to occur *no matter what we do*. It is separable from determinism: the fatalist's guarantee comes from fate, the will of gods or foreknowledge, not from natural laws operating on earlier events.
 - **Divine foreknowledge** is the claim that God knows in advance what will happen. Whether that leaves room for free choice is a separate question; see [omniscience](omniscience).
 
 ## Is determinism true?
 
-There is no agreement on whether determinism is true. Quantum mechanics is widely thought to be indeterministic, fixing only the probabilities of outcomes, though some interpretations of it are deterministic. Even if it is indeterministic, it is disputed whether such indeterminism makes any difference at the scale of brains and actions. Whether randomness would help free will if it did is itself disputed (see [free will](free-will), where the main positions are set out).
+There is no agreement on whether determinism is true. Quantum mechanics is widely thought to be indeterministic, fixing only the probabilities of outcomes, though some interpretations of it are deterministic. Even if it is indeterministic, it is disputed whether such indeterminism makes any difference at the scale of brains and actions. Whether randomness would help free will if it did is itself disputed: critics argue that libertarian free will requires more than the mere absence of determinism (see [free will](free-will), where the main positions are set out).
 
 ## Legal and ethical ramifications
 

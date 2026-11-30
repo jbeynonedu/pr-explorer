@@ -71,3 +71,8 @@ Fetched 1 Dec 2026 via Claude in Chrome (get_page_text, full text; long entries 
 - SEP Dualism §2.4: "It is also in the context of mechanistic science that the problem of mind-body interaction gains its status as the leading objection to dualism."
 - SEP Functionalism §1 (via checker): "functionalism is officially neutral between materialism and dualism".
 - SEP Causal Determinism (search result, EXACT): "Determinism: Determinism is true of the world if and only if, given a specified way things are at a time t, the way things go thereafter is fixed as a matter of natural law." / "In both of these general areas there is no agreement over whether determinism is true (or even whether it can be known true or false)".
+- SEP Elisabeth §4.2 (Shapiro), EXACT from the full fetch: "Descartes’s response is not only evasive but opens up further issues, in particular about whether the mind-body union is a third substance".
+- SEP Knowledge Argument §4.1, EXACT (saved text): Dennett's 'blue banana trick' claim; "A possible and common response is to simply doubt these claims."
+- *Encyclopaedia Britannica*, "The Concept of Mind" (search result, EXACT): "Ryle argued that the traditional conception of the human mind—that it is an invisible ghostlike entity occupying a physical body—is based on what he called a “category mistake.”"
+- University of Adelaide, connect.adelaide.edu.au/nodes/view/25979, page title "The Brain of Ullin T Place" (search result).
+- Britannica summary (search result, EXACT): "artificial intelligence (AI), Ability of a machine to perform tasks thought to require human intelligence."

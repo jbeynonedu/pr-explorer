@@ -19,7 +19,7 @@ Dualism has a long history. Plato (429?–347 BCE) distinguished an invisible so
 
 Dualisms differ in *what* they say is non-physical.
 
-- **Substance dualism:** minds and bodies are different kinds of *substance*. "Substance" is defined in more than one way; the most common sense is a thing that could exist by itself, and another is a single thing that persists through time. On this view the mind is a non-physical thing, which might in principle exist without a body. This is Descartes's view (see [Descartes's mind–body dualism](descartes-dualism)).
+- **Substance dualism:** minds and bodies are different kinds of *substance*. "Substance" has two traditional senses: a thing that could exist by itself, and a single thing that persists through time. On this view the mind is a non-physical thing, which might in principle exist without a body. This is Descartes's view (see [Descartes's mind–body dualism](descartes-dualism)).
 - **Property dualism:** there are two fundamentally different kinds of *property* in the world, physical and non-physical, without any commitment to non-physical substances. A brain might have both physical properties and conscious, experiential ones that are not physical. Frank Jackson's (born 1943) [knowledge argument](jackson-qualia) and David Chalmers's (born 1966) [zombie argument](chalmers-zombie) were classic defences of property dualism. Jackson has since abandoned it for physicalism, and Chalmers has since said he prefers substance dualism.
 
 Dualisms also differ over how mind and body are related causally.
@@ -38,7 +38,7 @@ The main objections:
 - **Causal closure:** if everything that happens physically follows from, and accords with, the laws of physics, there seems to be no room for a non-physical mind to make a difference. *Replies:* some dualists argue that conservation laws apply only to closed systems, and the body is not closed; others that behaviour could have both a physical and a mental cause; others that quantum indeterminacy leaves room for the mind to act. See also [physicalism](physicalism).
 - **Problems for epiphenomenalism:** it is hard to believe that your pain plays no part in making you cry out; if conscious states do nothing, it is unclear why they would have evolved; and if my mental states do not explain my behaviour, my reason for thinking others have minds is weakened. *Reply:* Jackson argued that what evolved is the brain state, with the conscious state a by-product (see [Jackson's epiphenomenal qualia](jackson-qualia)).
 
-The interaction problem, with Descartes's reply, is discussed in [Descartes's mind–body dualism](descartes-dualism).
+Descartes's own reply to the interaction problem is discussed in [Descartes's mind–body dualism](descartes-dualism).
 
 ## Related concepts
 [Mind, brain and consciousness](mind) · [Physicalism](physicalism) · [Descartes's mind–body dualism](descartes-dualism) · [Jackson's epiphenomenal qualia](jackson-qualia) · [Chalmers's philosophical zombie](chalmers-zombie) · [Searle's Chinese room argument](searle-chinese-room)

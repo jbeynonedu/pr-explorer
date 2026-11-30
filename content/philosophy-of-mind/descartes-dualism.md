@@ -193,12 +193,12 @@ In 1643 Princess Elisabeth of Bohemia (1618–1680) wrote to Descartes with a qu
 
 (On the physiology of the time, the "bodily spirits" were components of the body that passed the soul's thoughts on and caused bodily movements.) Her reason: it seems that a thing is moved only by being pushed, and the ways of pushing require either contact or an extended thing doing the pushing. Descartes's mind has no extension. In a later letter she wrote that she "would find it easier to concede matter and extension to the soul than to concede that an immaterial thing could move and be moved by a body" (10 June 1643, Bennett's version).
 
-Descartes replied that the union of mind and body is a basic notion of its own, understood through the senses and everyday life rather than by the intellect. He invited her to attribute "matter and extension to the soul" as a way of conceiving the union, while still holding that mind and body are distinct. Lisa Shapiro describes his response as evasive, and as opening up further problems.
+Descartes replied that the union of mind and body is a basic notion of its own, understood through the senses and everyday life rather than by the intellect. He invited her to attribute "matter and extension to the soul" as a way of conceiving the union, while still holding that mind and body are distinct. Lisa Shapiro (2021) argues that his response "is not only evasive but opens up further issues", such as whether the union of mind and body is a third substance.
 
 ### Later forms of the objection
 
-- **Causal closure and conservation:** if the mind moves the body, energy or causal power seems to enter the physical world from outside it, in apparent conflict with physical laws such as the conservation of energy. Some dualists reply that conservation applies only to closed systems, and the body, on their view, is not closed. Whether the physical world is closed is discussed under [physicalism](physicalism).
-- **A category mistake:** Gilbert Ryle (1900–1976) called Descartes's picture "the dogma of the Ghost in the Machine" and argued that it rests on "a category-mistake": it treats talk about minds as if it were talk about a special, hidden kind of thing (see [physicalism](physicalism)).
+- **Causal closure and conservation:** if the mind moves the body, energy or causal power seems to enter the physical world from outside it, in apparent conflict with physical laws such as the conservation of energy. Dualists' replies are set out in [dualism](dualism); the argument from closure is discussed under [physicalism](physicalism).
+- **A category mistake:** Gilbert Ryle (1900–1976) called Descartes's picture "the dogma of the Ghost in the Machine" and argued that it rests on "a category-mistake": the picture of the mind as an invisible, ghostlike thing inside the body rests on treating mind as belonging to the wrong logical category (see [physicalism](physicalism)).
 
 ## Related concepts
 [Dualism](dualism) · [Mind, brain and consciousness](mind) · [Physicalism](physicalism) · [Chalmers's philosophical zombie](chalmers-zombie) · [The ontological argument](ontological-argument) · [Modus ponens](modus-ponens) · [Valid and invalid](valid) · [Sound and unsound](sound) · [Hidden premise](hidden-premise) · [Begging the question](begging-the-question)
@@ -209,5 +209,5 @@ Descartes replied that the union of mind and body is a basic notion of its own, 
 - Shapiro, L., "Elisabeth, Princess of Bohemia", *Stanford Encyclopedia of Philosophy* (rev. 17 Aug 2021), §4.2.
 - Robinson, H. and Weir, R., "Dualism", *Stanford Encyclopedia of Philosophy* (rev. 17 Oct 2025), §§2.4, 3.1, 3.3, 4.2 (substance; the interaction problem; conservation and closure; Ryle's "official doctrine"; the disembodiment argument).
 - Nida-Rümelin, M. and O Conaill, D., "Qualia: The Knowledge Argument", *Stanford Encyclopedia of Philosophy* (rev. 1 Mar 2024), §4.8 (the morning star and evening star).
-- Ryle, G., *The Concept of Mind* (1949), ch. 1, "Descartes' Myth" (MIT 24.09x excerpt). In copyright; short quotations.
+- Ryle, G., *The Concept of Mind* (1949), ch. 1, "Descartes' Myth" (MIT 24.09x excerpt). In copyright; short quotations. *Encyclopaedia Britannica*, "The Concept of Mind" (summary of Ryle's argument).
 - Dates: *Stanford Encyclopedia of Philosophy* ("René Descartes"; "Elisabeth, Princess of Bohemia"); Wikipedia (Ryle; a second source still to be found).

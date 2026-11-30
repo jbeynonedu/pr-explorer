@@ -11,14 +11,14 @@ sources: [britannica-ai, turing-1950, sep-turing-test, sep-functionalism, thinke
 
 # Artificial intelligence (AI)
 
-**Artificial intelligence (AI) is the capacity of computers and robots to carry out tasks that would normally call for human intelligence.** The term also names the field that tries to build such systems. For the philosophy of mind, the central question is not what AI can *do*, but whether a machine that does these things could have a [mind](mind): whether it could understand, think or be conscious.
+**Artificial intelligence (AI) is the ability of a machine to perform tasks thought to require human intelligence.** The term also names the field that tries to build such systems. For the philosophy of mind, the central question is not what AI can *do*, but whether a machine that does these things could have a [mind](mind): whether it could understand, think or be conscious.
 
 ## Kinds of AI
 
-- **Applied (or narrow) AI** performs particular tasks, sometimes at the level of human experts, for example in medical diagnosis.
-- **Artificial general intelligence (AGI)** would match the broad, flexible intelligence humans show across many domains, including tasks that need a great deal of everyday knowledge. Whether any existing system has reached this is disputed. It is sometimes called "strong AI". This is *not* what John Searle (1932–2025) meant by "strong AI": for Searle, strong AI is the claim that a suitably programmed computer literally has a mind (see [Searle's Chinese room argument](searle-chinese-room), which also explains his "weak AI").
+- **Applied AI** performs particular tasks, sometimes at the level of human experts, for example in medical diagnosis.
+- **Artificial general intelligence (AGI)** would match the broad, flexible intelligence humans show across many domains, including tasks that need a great deal of everyday knowledge. It is sometimes called "strong AI". This is *not* what John Searle (1932–2025) meant by "strong AI": for Searle, strong AI is the claim that a suitably programmed computer literally has a mind (see [Searle's Chinese room argument](searle-chinese-room), which also explains his "weak AI").
 
-AI systems are built in different ways. **Machine learning** is the branch of AI that develops programs able to learn for themselves, commonly using artificial neural networks. Today's large language models are trained on vast amounts of text, whereas the programs Searle had in mind in 1980 worked from hand-written "scripts". Whether that difference matters philosophically is discussed in the Chinese room entry.
+AI systems are built in different ways. **Machine learning** is a branch of AI that develops programs able to learn for themselves, commonly using artificial neural networks. Today's large language models are trained on vast amounts of text, whereas the programs Searle had in mind in 1980 worked from hand-written "scripts". Whether that difference matters philosophically is discussed in the Chinese room entry.
 
 ## The Turing test
 

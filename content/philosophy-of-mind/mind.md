@@ -51,7 +51,7 @@ Neuroscientists study the brain activity that accompanies conscious states, some
 
 ## Dependence is not identity
 
-It is widely agreed that experience arises from a physical basis. What follows from that is disputed.
+That experience depends in some way on physical processes is widely accepted. What follows from that is disputed.
 
 - Identity theorists, one kind of physicalist, read the evidence as showing that mental states *are* brain states.
 - A dualist can accept every correlation and still deny the identity. Correlation between two things does not show that they are one thing (compare [cause](cause), on correlation and causation).
@@ -77,7 +77,7 @@ This is a necessary and sufficient condition (see [necessary and sufficient cond
 
 ## The hard problem
 
-David Chalmers (born 1966), an Australian philosopher, distinguished the "easy" problems of consciousness from the hard one. The easy problems include explaining how we discriminate and react to stimuli, report our mental states and focus attention, and explaining the difference between wakefulness and sleep. They are easy in the sense that we know what kind of explanation would solve them: an account of the mechanism that performs the function. That does not mean they are easy to solve.
+Chalmers, an Australian philosopher, distinguished the "easy" problems of consciousness from the hard one. The easy problems include explaining how we discriminate and react to stimuli, report our mental states and focus attention, and explaining the difference between wakefulness and sleep. They are easy in the sense that we know what kind of explanation would solve them: an account of the mechanism that performs the function. That does not mean they are easy to solve.
 
 > The really hard problem of consciousness is the problem of experience.
 >
@@ -89,7 +89,7 @@ In other words, even after every function is explained, it seems we can still as
 
 Which beings are conscious? In each case we can observe only behaviour and the brain, not the experience itself.
 
-- **Animals:** in 2012 an international group of neuroscientists meeting at the University of Cambridge issued the Cambridge Declaration on Consciousness, which stated that "the weight of evidence indicates that humans are not unique in possessing the neurological substrates that generate consciousness". The New York Declaration on Animal Consciousness, issued in 2024 by a group of about 40 researchers at New York University, states that there is "strong scientific support" for conscious experience in other mammals and in birds, and "at least a realistic possibility" of it in all vertebrates and many invertebrates, including insects. In 2019 the ACT became the first Australian jurisdiction to recognise in law that "animals are sentient beings that are able to subjectively feel and perceive the world around them" (*Animal Welfare Act 1992* (ACT), s 4A).
+- **Animals:** in 2012 an international group of neuroscientists meeting at the University of Cambridge issued the Cambridge Declaration on Consciousness, which stated that "the weight of evidence indicates that humans are not unique in possessing the neurological substrates that generate consciousness". The New York Declaration on Animal Consciousness, launched at New York University in 2024 with about 40 signatories, states that there is "strong scientific support" for conscious experience in other mammals and in birds, and "at least a realistic possibility" of it in all vertebrates and many invertebrates, including insects. In 2019 the ACT became the first Australian jurisdiction to recognise in law that "animals are sentient beings that are able to subjectively feel and perceive the world around them" (*Animal Welfare Act 1992* (ACT), s 4A).
 - **Machines:** whether an [artificial intelligence](artificial-intelligence) could be conscious is disputed. [Searle's Chinese room argument](searle-chinese-room) argues that running a program is not enough for a mind.
 
 ## Questions to explore

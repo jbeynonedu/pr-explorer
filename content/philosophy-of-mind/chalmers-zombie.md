@@ -36,13 +36,11 @@ Chalmers does not claim that zombies exist, or even that they could exist given 
 Chalmers gives the argument "in its simplest form" in his own words:
 
 ```sf
-1. It is conceivable that there be zombies
+1. It is conceivable that there be zombies.
 2. If it is conceivable that there be zombies, it is metaphysically possible that there be zombies.
 3. If it is metaphysically possible that there be zombies, then consciousness is nonphysical.
 C. Consciousness is nonphysical.
 ```
-
-(The wording is Chalmers's; his premise 1 has no full stop.)
 
 Dictionary:
 
@@ -56,9 +54,9 @@ K, K ⊃ M, M ⊃ N ∴ N
 
 The argument uses [modus ponens](modus-ponens) twice, so it is [valid](valid). The debate is over premises 1 and 2.
 
-**Why premise 3?** If a world could be physically identical to ours and yet contain no consciousness, then fixing all the physical facts does not fix the facts about consciousness. Consciousness must be something further. Chalmers puts it this way, borrowing another philosopher's image: if God could have created a zombie world, then after creating the physical processes in our world, he had to do more work to ensure that it contained consciousness. The conclusion is usually developed as a form of property dualism (see [dualism](dualism)).
+**Why premise 3?** If a world could be physically identical to ours and yet contain no consciousness, then fixing all the physical facts does not fix the facts about consciousness. Consciousness must be something further. Chalmers puts it this way, borrowing another philosopher's image: if God could have created a zombie world, then "after creating the physical processes in our world, he had to do more work to ensure that it contained consciousness" (§3). The conclusion is usually developed as a form of property dualism (see [dualism](dualism)).
 
-**Conceivability and possibility.** Premise 2 states a principle used by several arguments in this section: if something is conceivable (in a demanding sense: coherently imaginable, with no contradiction appearing even on reflection), then it is possible. [Descartes's conceivability argument](descartes-dualism) relies on a version of it. This entry is where the principle is discussed.
+**Conceivability and possibility.** Premise 2 states a principle used by several arguments in this section: if something is conceivable (in a demanding sense: coherently imaginable, with no contradiction appearing even on reflection), then it is possible. The conceivability argument of René Descartes (1596–1650) relies on a version of it (see [Descartes's mind–body dualism](descartes-dualism)). This entry is where the principle is discussed.
 
 ## Argument map
 
@@ -78,7 +76,7 @@ flowchart TD
 
 It is easy to *say* *physical duplicate with no experience*. The question is whether we can really conceive of it coherently. Daniel Dennett (1942–2024) argued that zombies are not really conceivable: if we paid full attention to everything a physical duplicate of a person would involve, including all its functions, it would no longer seem that it could lack experience. On this view, zombies seem possible only because we imagine something far simpler than a real duplicate.
 
-*Reply:* Chalmers holds that zombies are conceivable in a strong, "positive" sense: we can coherently imagine them, and no contradiction appears even on careful reflection. He also accepts that the intuition alone cannot be relied on, so those who claim zombies are conceivable must give reasons, and the claim could turn out to be mistaken.
+*Reply:* Chalmers holds that zombies are conceivable in a strong, "positive" sense: we can coherently imagine them, and no contradiction appears even on careful reflection. He also recognises that this intuition cannot simply be relied on. Kirk adds that those who claim zombies are conceivable must give reasons, since the claim could turn out to be mistaken.
 
 ## Does conceivability show possibility? (premise 2)
 
@@ -88,7 +86,7 @@ Many identities are discovered by investigation, not by reflection: that water i
 
 ## Phenomenal concepts (premise 2)
 
-A related physicalist reply says that we think about our experiences using special **phenomenal concepts**, first-person ways of picking out experiences that are quite unlike the third-person concepts of science. Because the two kinds of concept are so different, zombies *seem* possible even if conscious states just are physical states. The same strategy is used against [Jackson's knowledge argument](jackson-qualia).
+A related physicalist reply says that we think about our experiences using special **phenomenal concepts**, first-person ways of picking out experiences that are quite unlike the third-person concepts of science. Because the two kinds of concept are so different, zombies *seem* possible even if conscious states just are physical states. The same strategy is used against the knowledge argument of Frank Jackson (born 1943) (see [Jackson's epiphenomenal qualia](jackson-qualia)).
 
 *Reply:* Chalmers argues that the strategy faces a dilemma. Either the special features of phenomenal concepts can themselves be explained physically, in which case a zombie would have them too and they cannot explain the difference between us and zombies; or they cannot be explained physically, in which case something nonphysical has come back in.
 
@@ -104,7 +102,7 @@ If consciousness is something further than the physical, and the physical world 
 3. **Test each premise:**
    - Premise 1: are zombies conceivable, or does the appearance come from not imagining a full physical duplicate?
    - Premise 2: does conceivability entail possibility? Much of the debate is here.
-   - Premise 3: physicalists generally accept it; Russellian monists contest it.
+   - Premise 3: Chalmers treats the corresponding step as close to a definition of materialism; the Russellian-monist response comes in at premise 2.
 4. **Watch for question-begging:** each side can be accused of [begging the question](begging-the-question). A physicalist who simply denies premise 1 because physicalism is true assumes the conclusion in dispute; so does a dualist who accepts it only because they already think consciousness is nonphysical.
 5. **Relate it to other arguments:** compare Descartes's argument that mind could exist without body, the reverse case (body without mind), and Jackson's knowledge argument. All three try to show that the physical facts leave something out. A related question is whether an [AI](artificial-intelligence) that functioned exactly like us could lack experience.
 
