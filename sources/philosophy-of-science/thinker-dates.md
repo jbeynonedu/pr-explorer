@@ -1,0 +1,16 @@
+# Thinkers' dates for Section 8 (first mentions)
+
+EXACT = verbatim from the named source (search snippet). Copyright: Australian rule, author died before 1955 = public domain.
+
+- Karl Popper (1902–1994): `sources/induction/thinker-dates.md` (SEP). In copyright.
+- David Hume (1711–1776): `sources/induction/thinker-dates.md`. Public domain.
+- Carl G. Hempel: EXACT "Carl G. Hempel (1905–1997)". SEP "Carl Hempel", https://plato.stanford.edu/entries/hempel/ . In copyright.
+- Thomas Kuhn: EXACT "Thomas Samuel Kuhn (1922–1996)". SEP "Thomas Kuhn", https://plato.stanford.edu/entries/thomas-kuhn/ . In copyright.
+- Imre Lakatos: EXACT "Imre Lakatos (1922–1974)". SEP "Imre Lakatos", https://plato.stanford.edu/entries/lakatos/ ; also LSE: EXACT "Imre Lakatos (1922-74)". In copyright.
+- Larry Laudan: 1941–2022. EXACT "Larry Laudan (1941-2022)" and "died on August 23rd, 2022" (Daily Nous obituary, https://dailynous.com/2022/08/31/larry-laudan-1941-2022/); birth date 16 Oct 1941 per Wikipedia/Store norske leksikon. In copyright.
+- Pierre Duhem: EXACT "Pierre Duhem (1861–1916)". SEP "Pierre Duhem", https://plato.stanford.edu/entries/duhem/ . French original public domain; English translation (P. P. Wiener, 1954) in copyright.
+- Ignaz Semmelweis: EXACT "born July 1, 1818 ... died August 13, 1865" (Britannica, https://www.britannica.com/biography/Ignaz-Semmelweis); Science History Institute: EXACT "Ignaz Semmelweis (1818–1865)".
+- Isaac Asimov: EXACT "born January 2, 1920, Petrovichi, Russia—died April 6, 1992" (Britannica, https://www.britannica.com/biography/Isaac-asimov). Note: Wikipedia says his exact birth date is uncertain (between 4 Oct 1919 and 2 Jan 1920); give years only (1920–1992). In copyright.
+- Charles Sanders Peirce: dates not yet sourced; fetch (SEP "Charles Sanders Peirce") if named in `fallibility`. Public domain (died before 1955; to confirm).
+- Not yet sourced (only if named in drafts): W. V. O. Quine, Hilary Putnam, Bas van Fraassen, John Locke, Albert Einstein, Arthur Eddington, Sigmund Freud, Alfred Adler, Karl Marx, Evangelista Torricelli, Blaise Pascal (Pascal is in the Project: *Pensées*).
+- Researchers cited for a study get the work's year only (style guide §4).
