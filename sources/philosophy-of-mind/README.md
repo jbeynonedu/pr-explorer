@@ -28,3 +28,8 @@ Sourced 1 Dec 2026 (all nine new entries at `sourced`; open flags below are for 
 - **Jackson's own words** on abandoning the argument (1998 postscript or the 2011 Garvey interview): optional; the SEP accounts suffice for a sourced statement.
 - **Not sourced, so leave out unless sourced at drafting**: Arnauld's objection (Fourth Objections); Dennett's and Kirk's objections in their own words (paraphrase via SEP Zombies, Functionalism and Knowledge Argument instead); David Lewis's dates.
 - **Official pages to fetch at Checked**: New York Declaration (official site), ACT s 4A as currently in force, Criminal Code in-force date.
+
+## Decisions (John, 1 Dec 2026)
+- **Laplace**: one short quotation (credited to Truscott and Emory, 1902) or paraphrase, until Truscott's death date is found.
+- **Page numbers**: where a page cannot be confirmed (e.g. Nagel), cite the article and its page range (Nagel, *Philosophical Review* 83 (1974): 435–450) rather than a single page. The wording of every quotation is still checked word for word at Checked.
+- **Arnauld, Dennett, Kirk**: paraphrase from the SEP entries (attributed); no direct quotation.
