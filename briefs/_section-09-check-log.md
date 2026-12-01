@@ -17,3 +17,8 @@ Checked stage, 1 Dec 2026. One independent checker per entry (shared prompt `bri
 - Unconfirmed official pages: current ACT s 4A; New York Declaration official text (quoted from repost and news reports, which agree).
 - Second sources still wanted: Jackson's birth year; Ryle's dates (Wikipedia only).
 - Naming convention: Conee (1994) and Block (1995) given as names with the year of the work, no life dates.
+
+## John's decisions (1 Dec 2026, 07:14)
+- Doubt argument from *Discourse* IV (1637): keep.
+- descartes-dualism length (~1,900 words): fine.
+- Jackson's Mary passage cut to one sentence plus paraphrase: fine.

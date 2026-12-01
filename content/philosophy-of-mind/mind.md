@@ -38,7 +38,7 @@ There are three classic answers:
 - **Materialism, or [physicalism](physicalism):** the mind, insofar as it exists, is fundamentally physical.
 - **Idealism:** matter, insofar as it exists, is fundamentally mental.
 
-A fourth option, **panpsychism**, says that the things physics describes are, at bottom, partly or wholly mental. In a 2020 survey of professional philosophers, 51 per cent accepted or leaned towards materialism, 22 per cent towards dualism and 8 per cent towards panpsychism (idealism was not offered as an answer to that question). A survey shows what philosophers believe, not which view is true.
+A fourth option, **panpsychism**, says that the things physics describes are, at bottom, partly or wholly mental. In a 2020 survey of professional philosophers, 51 per cent accepted or leaned towards materialism, 22 per cent towards dualism and 8 per cent towards panpsychism (idealism was not offered as an answer to that question).
 
 <!-- tab: Brain -->
 ## Why the brain matters
