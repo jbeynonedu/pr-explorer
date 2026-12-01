@@ -158,3 +158,8 @@ Fetched 2 Dec 2026 via Claude in Chrome (page script; paragraph index in bracket
 - Singer, *Conversations with Tyler* (7 June 2023): "for quite a long time, I was a preference utilitarian"; "Anyway, I'm now a hedonistic utilitarian, so on that view, no."
 - IEP "John Stuart Mill: Ethics": *Utilitarianism* "first appeared in 1861 as a series of three articles for Fraser's Magazine"; section "5. Rule or Act Utilitarianism?". SEP Brink: "*Utilitarianism* (1861, cited as *U*)"; §§2.7–2.10 act, rule and sanction readings.
 - "Felicific calculus": only Wikipedia found so far ("an algorithm formulated by utilitarian philosopher Jeremy Bentham"). Flag: find a stronger source.
+
+### Virtue ethics check additions (2 Dec 2026)
+- SEP "Virtue Ethics" (rev. 3 May 2026), via checker WebFetch: accounts of right action differ (Hursthouse; Zagzebski, what "a virtuously motivated agent would perform"; target-centred "overall virtuous"); "some virtue ethicists reject the project of giving an account of right action altogether"; conflicts of virtues often "merely apparent", resolution needs practical wisdom; whether this covers all cases "depends on whether there are any irresolvable dilemmas"; cultural variation in virtues "is no greater—indeed markedly less—than the cultural variation in rules of conduct". The v-rule example ("Do what is honest/charitable...") is the SEP authors' illustration, not a quotation from Hursthouse.
+- Harman dates: Princeton University obituary (17 Nov 2021): "Harman was born in 1938"; died Nov. 13 [2021].
+- Chase, NE Book II, l. 2369–2373: "to what point or degree a man must err in order to incur blame, it is not easy to determine exactly in words [...] the decision of them rests with the Moral Sense."
