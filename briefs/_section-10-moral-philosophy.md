@@ -1,6 +1,6 @@
 # Section 10: Moral philosophy — section-wide brief notes
 
-Briefed stage, 1 Dec 2026. **Awaiting John's scope approval.** Every name, date, edition and attribution here is a planning note, checked at Sourced; none goes into an entry unsourced.
+Briefed stage, 1 Dec 2026. **Scope approved by John, 1 Dec 2026** (decisions at the end; where they differ from the proposal below, the decisions win). Entry briefs: `briefs/<id>.md`. Every name, date, edition and attribution here is a planning note, checked at Sourced; none goes into an entry unsourced.
 
 ## Syllabus dot points (verbatim, Unit 3 Topic 1, p. 18)
 Full text, with the IA1 specification (p. 25) and the Unit 4 lists that repeat `duty`: `sources/syllabus/dot-points.md`, "Unit 3, Topic 1". Checked against the syllabus PDF (v1.3, January 2026), 1 Dec 2026.
@@ -153,3 +153,17 @@ Australian rule: public domain if the author (or translator) died before 1955.
 8. **Common mistakes from your mock feedback.** Proposed: a short "Common mistakes" note in `utilitarianism` (straw-manning the application premise) and `kantian-ethics` (failing the test yields a duty, not just "impermissible"), as the style guide allows. Also: your unit uses the categorical syllogism, which has no Explorer entry. Add a `categorical-syllogism` logic-form entry (a scope change to Section 3), or set the form out in the theory entries only?
 9. **Translations.** Abbott for Kant and Chase for Aristotle, as in your unit (both PD; Ross's Aristotle is in copyright). OK?
 10. **Drafting order.** Proposed: ethics → morality → value → happiness → suffering → flourishing → right → duty → virtue → absolutism → relativism → utilitarianism → kantian-ethics → virtue-ethics.
+
+## Scope decisions (John, 1 Dec 2026)
+1. **Theories**: one entry each, with tabs (Core idea · Versions/Formulations · Applying it · Objections and replies · Evaluating it). Tracker note "split into sub-entries" replaced.
+2. **Section 11 boundary**: `utilitarianism` covers utility in depth (Bentham, Mill, preference; act/rule; integrity). Section 11 (consequentialism school) refers back and builds on it with other variations of consequentialism.
+3. **Objections**: judged on quality; an extra beyond the unit's three is added only where there is good reason (e.g. the maxim-description problem, which the model essay uses as the objection that bears on the Kantian framework premise; the measurement/foreseeability problem for utilitarianism).
+4. **Shared contemporary case: facial recognition** (John's 2025 IA1 issue: use by businesses and government to protect or better serve people; his IA1 essay scaffold, uploaded to chat 1 Dec 2026, not committed). All three theory entries apply to it in their Applying tab, alongside each theory's classic case. Facts about the technology and its use come from fetched sources (no stimulus sources were supplied); Australian regulatory findings reported neutrally if used. No student work from the scaffold is reproduced.
+5. **`morality` and `ethics` merged** into one term entry, `morality`, titled "Morality and ethics" (300–500 words). `ethics` tracker row removed. Links in approved `good` and `evil` changed from `ethics` to `morality` ("morality and ethics"); no other wording changed.
+6. **`duty`: Unit 3 entry only** (`units: [3]`). Unit 4's duty is scoped at Section 13.
+7. **Questions to explore**: `morality` and `suffering` only.
+8. **No "Common mistakes" notes; no categorical-syllogism entry.** Worked arguments use forms that have entries (hypothetical syllogism, modus ponens, modus tollens, disjunctive syllogism, constructive dilemma).
+9. **Translations**: Abbott (Kant), Chase (Aristotle), or another PD translation if it works better for a passage.
+10. **Drafting order**: morality → value → happiness → suffering → flourishing → right → duty → virtue → absolutism → relativism → utilitarianism → kantian-ethics → virtue-ethics.
+
+John's IA1 essay scaffold (key ideas bank, objection bank, model essay on self-driving cars) agrees with the scope above. Labels it uses that the entries won't adopt as standard terms: "intentionalist", "egalitarian" (the entries say "impartial"); Mill as "not egalitarian in weighting" (Mill's impartiality is between persons; quality weighting is between pleasures: the entry keeps the two apart).

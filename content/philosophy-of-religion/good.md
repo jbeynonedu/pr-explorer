@@ -5,7 +5,7 @@ type: term
 units: [2, 3]
 section: philosophy-of-religion
 status: approved
-related: [evil, benevolence, god, descriptive-normative, is-ought, appeal-to-nature, constructive-dilemma, value, morality, ethics]
+related: [evil, benevolence, god, descriptive-normative, is-ought, appeal-to-nature, constructive-dilemma, value, morality]
 sources: [sep-intrinsic-value, plato-euthyphro-jowett, sep-theological-voluntarism]
 ---
 
@@ -67,7 +67,7 @@ Critics answer that the theory still implies that torture *would* be obligatory 
 
 ## Good in ethics
 
-Moral theories disagree about what makes things good and actions right. See [value](value), [morality](morality) and [ethics](ethics). [Evil](evil) is the corresponding term on the negative side.
+Moral theories disagree about what makes things good and actions right. See [value](value) and [morality and ethics](morality). [Evil](evil) is the corresponding term on the negative side.
 
 ## Questions to explore
 
@@ -75,7 +75,7 @@ Moral theories disagree about what makes things good and actions right. See [val
 - If an action is wrong, is it wrong because of something about the action itself, or because of what someone commands?
 
 ## Related concepts
-[Evil](evil) · [Benevolence](benevolence) · [God (god, gods)](god) · [Descriptive and normative claims](descriptive-normative) · [Is–ought](is-ought) · [Appeal to nature](appeal-to-nature) · [Constructive dilemma](constructive-dilemma) · [Value](value) · [Morality](morality) · [Ethics](ethics)
+[Evil](evil) · [Benevolence](benevolence) · [God (god, gods)](god) · [Descriptive and normative claims](descriptive-normative) · [Is–ought](is-ought) · [Appeal to nature](appeal-to-nature) · [Constructive dilemma](constructive-dilemma) · [Value](value) · [Morality and ethics](morality)
 
 ## Sources
 - Plato, *Euthyphro* 10a, trans. Benjamin Jowett (1892). Standard Ebooks edition of *Dialogues*. Public domain. https://standardebooks.org/ebooks/plato/dialogues/benjamin-jowett . Stephanus number from the Perseus Digital Library (Fowler trans.).

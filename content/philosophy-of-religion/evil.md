@@ -5,7 +5,7 @@ type: term
 units: [2, 3]
 section: philosophy-of-religion
 status: approved
-related: [good, benevolence, god, problem-of-evil, suffering, morality, ethics]
+related: [good, benevolence, god, problem-of-evil, suffering, morality]
 sources: [sep-concept-of-evil, augustine-city-of-god-dods, sep-problem-of-evil]
 ---
 
@@ -38,10 +38,10 @@ Critics raise two objections. First, even if God creates no evil, we must still 
 
 ## Evil in ethics
 
-In the narrow sense, evil applies only to moral agents and their actions. Philosophers disagree about whether the word should be used at all. They also disagree about whether an evil act is simply a very wrong act or something different in kind; most who defend the concept hold that it differs in kind. See [suffering](suffering), [morality](morality) and [ethics](ethics); [good](good) is the corresponding positive term.
+In the narrow sense, evil applies only to moral agents and their actions. Philosophers disagree about whether the word should be used at all. They also disagree about whether an evil act is simply a very wrong act or something different in kind; most who defend the concept hold that it differs in kind. See [suffering](suffering) and [morality and ethics](morality); [good](good) is the corresponding positive term.
 
 ## Related concepts
-[Good](good) · [Benevolence](benevolence) · [God (god, gods)](god) · [The problem of evil/suffering](problem-of-evil) · [Suffering](suffering) · [Morality](morality) · [Ethics](ethics)
+[Good](good) · [Benevolence](benevolence) · [God (god, gods)](god) · [The problem of evil/suffering](problem-of-evil) · [Suffering](suffering) · [Morality and ethics](morality)
 
 ## Sources
 - Augustine, *The City of God* (413–427), XI.9, trans. Marcus Dods (1871). Standard Ebooks edition. Public domain. https://github.com/standardebooks/augustine-of-hippo_the-city-of-god_marcus-dods_george-wilson_j-j-smith

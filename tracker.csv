@@ -74,7 +74,7 @@ pseudoscience,Pseudoscience,term,2,8,Philosophy of science,approved,,
 reasoning-in-science,"The use of analogy, generalisation and deduction in science",term,2,8,Philosophy of science,approved,,
 induction-in-science,The problem of induction and scientific knowledge,argument,2,8,Philosophy of science,approved,,Builds on problem-of-induction; avoid repetition
 popper-demarcation,Popper's demarcation problem,argument,2,8,Philosophy of science,approved,,
-hypothetico-deductive,The hypothetico-deductive method,term,2,8,Philosophy of science,approved,,Type term with tabs (John, 30 Nov 2026)
+hypothetico-deductive,The hypothetico-deductive method,term,2,8,Philosophy of science,approved,,"Type term with tabs (John, 30 Nov 2026)"
 mind,"Mind, brain and consciousness",term,2,9,Philosophy of mind,approved,,"Merges the consciousness, mind and brain terms (John, 1 Dec 2026)."
 free-will,Free will,term,2,9,Philosophy of mind,approved,,
 dualism,Dualism,term,2,9,Philosophy of mind,approved,,
@@ -85,20 +85,19 @@ descartes-dualism,Descartes's mind-body dualism,argument,2,9,Philosophy of mind,
 jackson-qualia,Jackson's epiphenomenal qualia,argument,2,9,Philosophy of mind,approved,,
 chalmers-zombie,Chalmers's philosophical zombie,argument,2,9,Philosophy of mind,approved,,
 searle-chinese-room,Searle's Chinese room argument,argument,2,9,Philosophy of mind,checked,yes,Approval deferred by John until more Unit 2 sections exist (may be pitched slightly high).
-morality,Morality,term,3,10,Moral philosophy,not-started,,
-ethics,Ethics,term,3,10,Moral philosophy,not-started,,
-happiness,Happiness,term,3,10,Moral philosophy,not-started,,
-suffering,Suffering,term,3,10,Moral philosophy,not-started,,
-flourishing,Flourishing,term,3,10,Moral philosophy,not-started,,
-duty,Duty,term,3;4,10,Moral philosophy,not-started,,Also a Unit 4 term (rights; political); one shared entry (confirm)
-right,Right (moral rightness),term,3,10,Moral philosophy,not-started,,Distinct from 'rights' (Unit 4)
-virtue,Virtue,term,3,10,Moral philosophy,not-started,,
-value,Value,term,3,10,Moral philosophy,not-started,,
-absolutism,Absolutism,term,3,10,Moral philosophy,not-started,,
-relativism,Relativism,term,3,10,Moral philosophy,not-started,,
-utilitarianism,Utilitarianism,theory,3,10,Moral philosophy,not-started,,Split into sub-entries
-kantian-ethics,Kantian ethics,theory,3,10,Moral philosophy,not-started,,Split into sub-entries
-virtue-ethics,Virtue ethics,theory,3,10,Moral philosophy,not-started,,Split into sub-entries
+morality,Morality and ethics,term,3,10,Moral philosophy,briefed,,"Merges the morality and ethics terms (John, 1 Dec 2026)."
+happiness,Happiness,term,3,10,Moral philosophy,briefed,,
+suffering,Suffering,term,3,10,Moral philosophy,briefed,,
+flourishing,Flourishing,term,3,10,Moral philosophy,briefed,,
+duty,Duty,term,3,10,Moral philosophy,briefed,,"Unit 3 entry only (John, 1 Dec 2026); Unit 4 duty to be scoped at Section 13."
+right,Right (moral rightness),term,3,10,Moral philosophy,briefed,,Distinct from 'rights' (Unit 4)
+virtue,Virtue,term,3,10,Moral philosophy,briefed,,
+value,Value,term,3,10,Moral philosophy,briefed,,
+absolutism,Absolutism,term,3,10,Moral philosophy,briefed,,
+relativism,Relativism,term,3,10,Moral philosophy,briefed,,
+utilitarianism,Utilitarianism,theory,3,10,Moral philosophy,briefed,,"One tabbed entry (John, 1 Dec 2026). Covers utility in depth; Section 11 refers back and builds on it."
+kantian-ethics,Kantian ethics,theory,3,10,Moral philosophy,briefed,,"One tabbed entry (John, 1 Dec 2026)."
+virtue-ethics,Virtue ethics,theory,3,10,Moral philosophy,briefed,,"One tabbed entry (John, 1 Dec 2026)."
 consequentialism,Consequentialism: core claims,theory,3,11,Consequentialism (school),not-started,,Builds on utilitarianism; avoid repetition
 hedonism-preference,Hedonistic and preference consequentialism,term,3,11,Consequentialism (school),not-started,,
 act-rule,Act and rule consequentialism,term,3,11,Consequentialism (school),not-started,,
