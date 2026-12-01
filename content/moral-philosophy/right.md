@@ -4,7 +4,7 @@ title: Right (moral rightness)
 type: term
 units: [3]
 section: moral-philosophy
-status: drafted
+status: checked
 related: [good, duty, morality, utilitarianism, kantian-ethics, virtue-ethics, absolutism, moral-right]
 sources: [sep-supererogation, sep-deontological-ethics, sep-consequentialism, sep-virtue-ethics]
 ---

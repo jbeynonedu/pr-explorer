@@ -4,7 +4,7 @@ title: Duty
 type: term
 units: [3]
 section: moral-philosophy
-status: drafted
+status: checked
 related: [right, morality, kantian-ethics, absolutism, utilitarianism, virtue-ethics, value]
 sources: [sep-kant-moral, sep-ross, sep-deontological-ethics, sep-supererogation, thinker-dates]
 ---

@@ -4,7 +4,7 @@ title: Absolutism
 type: term
 units: [3]
 section: moral-philosophy
-status: drafted
+status: checked
 related: [relativism, duty, right, kantian-ethics, virtue-ethics, utilitarianism, morality, constructive-dilemma]
 sources: [sep-deontological-ethics, sep-ross, sep-moral-relativism, aristotle-ne-chase, thinker-dates]
 ---

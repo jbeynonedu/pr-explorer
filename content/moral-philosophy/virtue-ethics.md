@@ -4,7 +4,7 @@ title: Virtue ethics
 type: theory
 units: [3]
 section: moral-philosophy
-status: drafted
+status: checked
 related: [virtue, flourishing, happiness, absolutism, relativism, utilitarianism, kantian-ethics, disjunctive-syllogism, constructive-dilemma, hypothetical-syllogism, valid, sound, plausible, credible]
 sources: [aristotle-ne-chase, sep-virtue-ethics, sep-aristotle-ethics, sep-moral-character, darley-batson-1973, harman-1999, doris-2002, louden-1984, hursthouse-1999, facial-recognition, thinker-dates]
 ---
@@ -18,7 +18,7 @@ Suppose someone in need should be helped. A utilitarian will point to the good c
 <!-- tab: Core idea -->
 ## The highest good
 
-Every action aims at some good, and most goods are sought for the sake of something further. Aristotle argues that there must be a highest good, sought for its own sake, and that there is general agreement on its name, *eudaimonia*: living well and doing well (see [flourishing](flourishing)). He calls it "something final and self-sufficient". The question is what it consists in.
+Every action aims at some good, and most goods are sought for the sake of something further. Aristotle argues that there must be a highest good, sought for its own sake, and that there is general agreement on its name, *eudaimonia*: living well and doing well (see [flourishing](flourishing)). The question is what it consists in.
 
 ## The function argument
 

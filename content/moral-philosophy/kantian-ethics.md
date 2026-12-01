@@ -4,7 +4,7 @@ title: Kantian ethics
 type: theory
 units: [3]
 section: moral-philosophy
-status: drafted
+status: checked
 related: [duty, right, absolutism, suffering, value, virtue, utilitarianism, virtue-ethics, constructive-dilemma, hypothetical-syllogism, modus-tollens, valid, sound, plausible]
 sources: [kant-groundwork-abbott, kant-constant-1797, sep-kant-moral, korsgaard-1986, varden-2010, oneill-relevant-descriptions, sep-moral-animal, sep-deontological-ethics, facial-recognition, thinker-dates]
 ---

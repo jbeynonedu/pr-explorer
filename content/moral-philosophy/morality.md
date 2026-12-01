@@ -4,7 +4,7 @@ title: Morality and ethics
 type: term
 units: [3]
 section: moral-philosophy
-status: drafted
+status: checked
 related: [good, evil, value, right, duty, descriptive-normative, is-ought, relativism, absolutism, utilitarianism, kantian-ethics, virtue-ethics]
 sources: [sep-definition-of-morality, britannica-ethics, iep-applied-ethics, wikipedia-ethics]
 ---
@@ -17,7 +17,7 @@ sources: [sep-definition-of-morality, britannica-ethics, iep-applied-ethics, wik
 
 "Morality" itself has two broad senses:
 
-- **Descriptive:** the code of conduct a particular society or group actually endorses. Societies distinguish this from their law and their religion, so not every rule a society holds counts as part of its morality.
+- **Descriptive:** the code of conduct a particular society or group (or an individual, for their own behaviour) actually endorses. Societies distinguish this from their law and their religion, so not every rule a society holds counts as part of its morality.
 - **Normative:** the code that anyone meeting certain conditions, usually including being rational, would endorse. In this sense one can say a society's morality is mistaken.
 
 Moral codes in the descriptive sense differ widely, which raises the question of [relativism](relativism). Many who use "morality" in the normative sense hold that moral requirements override other kinds of reason, such as self-interest, though not everyone treats this as part of what "morality" means. Impartiality is another feature often proposed.
@@ -26,11 +26,11 @@ Moral codes in the descriptive sense differ widely, which raises the question of
 
 Ethics is traditionally divided into three branches:
 
-- **Metaethics** asks what moral claims are. Can they be true or false? Are they objective, or [relative](relativism) to a culture? (See [descriptive and normative claims](descriptive-normative).)
-- **Normative ethics** asks what makes actions right and lives good. Its main theories are [utilitarianism](utilitarianism), [Kantian ethics](kantian-ethics) and [virtue ethics](virtue-ethics).
+- **Metaethics** asks what moral claims are. Can they be true or false? Are they objective, or [relative](relativism) to a culture? (See [descriptive and normative claims](descriptive-normative) and [absolutism](absolutism).)
+- **Normative ethics** asks what makes actions right and lives good. Three major approaches are consequentialism (for example, [utilitarianism](utilitarianism)), deontology (for example, [Kantian ethics](kantian-ethics)) and [virtue ethics](virtue-ethics).
 - **Applied ethics** applies normative theories to particular issues, such as the use of facial recognition technology or our treatment of animals.
 
-Example: "Is it wrong to lie to protect a friend?" is a question in normative ethics. "What does it mean to call lying 'wrong'?" is a question in metaethics.
+Example: "What makes an action right or wrong?" is a question in normative ethics. "What does it mean to call lying 'wrong'?" is a question in metaethics.
 
 ## Morality and religion
 
@@ -49,4 +49,4 @@ Many people hold that morality depends on God or religion. One classic challenge
 - Gert, B. and Gert, J., "The Definition of Morality", *Stanford Encyclopedia of Philosophy* (first published 2002; rev. 28 Jan 2025), opening and §§1–2 (descriptive and normative senses; overridingness; impartiality).
 - *Encyclopaedia Britannica*, "ethics" (summary): the traditional subdivision into normative ethics, metaethics and applied ethics.
 - "Applied Ethics", *Internet Encyclopedia of Philosophy*, §1 (the three branches).
-- Wikipedia, "Ethics" ("ethics" and "morality" usually used interchangeably; second source to be added).
+- Wikipedia, "Ethics", and *Encyclopaedia Britannica*, "What's the difference between morality and ethics?" ("ethics" and "morality" generally used interchangeably).

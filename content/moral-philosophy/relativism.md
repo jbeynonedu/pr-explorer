@@ -4,7 +4,7 @@ title: Relativism
 type: term
 units: [3]
 section: moral-philosophy
-status: drafted
+status: checked
 related: [absolutism, morality, descriptive-normative, is-ought, true-false, hidden-premise, valid, strong-weak, virtue-ethics]
 sources: [sep-moral-relativism, sep-virtue-ethics, thinker-dates]
 ---

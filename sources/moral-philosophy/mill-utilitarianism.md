@@ -5,7 +5,7 @@
 - Public domain: Mill died 1873.
 - Locators: chapter and paragraph, paragraphs counted in this file, excluding the chapter title (corrected at the Checked stage: /tmp/src/mill_paras.txt counts the title as paragraph 1, so subtract 1 from its numbers). Cite as *Utilitarianism* ch. II, para. 3 (paragraph count to be noted as this edition's).
 
-## Ch. II.3: The principle of utility; happiness defined; hedonism (EXACT)
+## Ch. II.2: The principle of utility; happiness defined; hedonism (EXACT)
 > The creed which accepts as the foundation of morals, Utility, or the Greatest Happiness Principle, holds that actions are right in proportion as they tend to promote happiness, wrong as they tend to produce the reverse of happiness. By happiness is intended pleasure, and the absence of pain; by unhappiness, pain, and the privation of pleasure. To give a clear view of the moral standard set up by the theory, much more requires to be said; in particular, what things it includes in the ideas of pain and pleasure; and to what extent this is left an open question. But these supplementary explanations do not affect the theory of life on which this theory of morality is grounded--namely, that pleasure, and freedom from pain, are the only things desirable as ends; and that all desirable things (which are as numerous in the utilitarian as in any other scheme) are desirable either for the pleasure inherent in themselves, or as means to the promotion of pleasure and the prevention of pain.
 
 ## Ch. II.4: The "doctrine worthy only of swine" objection (EXACT)
