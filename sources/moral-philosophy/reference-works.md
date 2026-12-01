@@ -152,3 +152,9 @@ Fetched 2 Dec 2026 via Claude in Chrome (page script; paragraph index in bracket
 
 ### Kant, *Metaphysics of Morals*: date
 - Wood, A. W., "The metaphysics of morals (1797)", in Kant, *Practical Philosophy* (Cambridge University Press), "The edition": "the Doctrine of Right probably in January 1797 and the Doctrine of Virtue in August of that year." Fetched via WebSearch, 2 Dec 2026.
+
+### Utilitarianism check additions (WebFetch/WebSearch, 2 Dec 2026)
+- Hooker, B., "Rule Consequentialism", SEP (rev. 15 Jan 2023), §8 "Must Rule-consequentialism Be Guilty of Collapse, Incoherence, or Rule-worship?": "It is incoherent to have this overriding commitment and then to oppose an act required by the commitment."; "rule-consequentialists need not have maximizing the good as their ultimate and overriding moral goal"; "rule-consequentialism endorses a rule requiring one to prevent disaster, even if doing so requires breaking other rules." Closes the "rule worship" flag.
+- Singer, *Conversations with Tyler* (7 June 2023): "for quite a long time, I was a preference utilitarian"; "Anyway, I'm now a hedonistic utilitarian, so on that view, no."
+- IEP "John Stuart Mill: Ethics": *Utilitarianism* "first appeared in 1861 as a series of three articles for Fraser's Magazine"; section "5. Rule or Act Utilitarianism?". SEP Brink: "*Utilitarianism* (1861, cited as *U*)"; §§2.7–2.10 act, rule and sanction readings.
+- "Felicific calculus": only Wikipedia found so far ("an algorithm formulated by utilitarian philosopher Jeremy Bentham"). Flag: find a stronger source.

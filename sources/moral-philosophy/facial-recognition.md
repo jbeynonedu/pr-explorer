@@ -20,3 +20,8 @@ Sourced 2 Dec 2026 by WebSearch (search-result text; EXACT where quoted). John's
 ## Use in the entries
 - The shared case can be stated generically ("a hardware chain scans every customer's face to identify a small number of people banned for violence or theft") with the Bunnings history as the real-world source, reported neutrally: the Commissioner's view (all customers' privacy interfered with; consent required) and the Tribunal's (permitted to identify high-risk individuals; transparency failures upheld).
 - Contested facts are presented as findings of named bodies, not as the Explorer's view.
+
+## Additions from the Checked stage (2 Dec 2026, via the utilitarianism checker)
+- Clayton Utz (Feb 2026): the Commissioner's determination is dated 29 October 2024 (settles the October/November flag). The Tribunal "affirmed the Commissioner's findings that Bunnings contravened APP 1 and APP 5. However, it set aside the finding that Bunnings breached APP 3 by collecting sensitive information without consent".
+- Privacy Commissioner's statement (oaic.gov.au): "I have not filed an appeal of this decision"; the Tribunal found "a significant privacy intrusion" and permitted the use only "for the limited purpose of combatting very significant retail crime".
+- Store count (62 vs 63) still unresolved: entries say "more than 60".

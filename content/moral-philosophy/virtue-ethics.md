@@ -205,7 +205,7 @@ Different cultures prize different traits, and Aristotle's own list (for example
 Take the facial recognition argument above.
 
 1. **Classify it:** deductive.
-2. **Check validity:** it is a valid hypothetical syllogism (`H ⊃ N, N ⊃ W ∴ H ⊃ W`), so it is [sound](sound) if and only if both premises are true. Judge each premise on the scale from false through [plausible](plausible) and credible to true.
+2. **Check validity:** it is a valid hypothetical syllogism (`H ⊃ N, N ⊃ W ∴ H ⊃ W`), so it is [sound](sound) if and only if both premises are true. Judge whether each premise is [plausible](plausible), [credible](credible) and true.
 3. **Test the framework premise (premise 2):** is what a just and honest person would not do always wrong? Consider whether virtues can clash (objection 3), and whether "what a virtuous person would do" gives enough guidance (objection 2).
 4. **Test the application premise (premise 1):** would a just and honest person never scan customers without telling them? Name the virtues and their vices, say where the mean lies, and consider what a practically wise person who also cared about staff safety might do. Situationism (objection 1) bears on whether such people exist, but less on what they would do.
 5. **Apply further criteria** where relevant: practicality (does the theory guide action here?), consistency with considered judgements, and whether the act contributes to the flourishing of those affected.

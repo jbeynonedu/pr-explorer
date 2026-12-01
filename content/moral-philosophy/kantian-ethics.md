@@ -216,7 +216,7 @@ The universal law test seems to depend on how the maxim is described. "I will li
 Take the facial recognition argument above.
 
 1. **Classify it:** deductive.
-2. **Check validity:** it is a valid hypothetical syllogism (`S ⊃ M, M ⊃ D ∴ S ⊃ D`), so it is [sound](sound) if and only if both premises are true. Judge each premise on the scale from false through [plausible](plausible) and credible to true.
+2. **Check validity:** it is a valid hypothetical syllogism (`S ⊃ M, M ⊃ D ∴ S ⊃ D`), so it is [sound](sound) if and only if both premises are true. Judge whether each premise is [plausible](plausible), [credible](credible) and true.
 3. **Test the framework premise (premise 2):** does treating people merely as means always generate a perfect duty? The murderer-at-the-door objection bears on whether a perfect duty holds even when acting otherwise would prevent serious harm (here, violence against staff). Objection 2 bears on whether hidden scanning counts as treating people merely as means.
 4. **Test the application premise (premise 1):** is scanning without knowledge really treating customers *merely* as means? A defender points to the lack of any possible assent; a critic may reply that customers would agree to being protected. State the maxim precisely, and check that it is not described to pass or fail the test unfairly (objection 4).
 5. **Use precise terms:** say which formulation the maxim fails and which kind of duty results, rather than only "impermissible".
