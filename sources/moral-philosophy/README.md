@@ -36,3 +36,11 @@ Also reused from earlier sections: `sources/philosophy-of-religion/sep-intrinsic
 - **Dates not sourced**: Korsgaard, Hursthouse (cite for a view without dates, or source).
 - **Williams and Jim**: whether Williams thought utilitarianism gets the answer right in Jim's case: check UFA or SEP §4 before saying.
 - **Kmart determination**: fetch the OAIC release before using.
+
+## Flags raised at Drafted (2 Dec 2026), for Checked
+- **Rule utilitarianism critique** ("gives up the utilitarian reason for the rule", the "rule worship" objection) in `utilitarianism`: not yet sourced. Source (e.g. SEP "Rule Consequentialism") or cut.
+- **Kantian reply on "merely as a means"** ("unclear cases are a feature of all theories") in `kantian-ethics`: argumentative gloss, unsourced; source or cut.
+- **Happiness table challenges** (desire theories: wanting what is bad for you; objective list: who decides the list) in `happiness`: check against SEP "Well-Being".
+- **Relativism**: the gloss on why tolerance does not follow, and the relativists' reply defending premises 1–2, are paraphrases going slightly beyond the SEP fragments: check.
+- **Theory entry lengths** exceed the 1,800–2,500 brief (utilitarianism ~3,150 words, kantian-ethics ~2,750, virtue-ethics ~2,700, quotations included): ask John whether to trim.
+- **SEP "Virtue Ethics" archive passages** (honest person; multi-track): confirm in the 2026 revision.
