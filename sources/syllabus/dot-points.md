@@ -69,14 +69,56 @@ Topic description: "In this topic, students explore and demonstrate how the fund
 
 **Evaluate** the role of reason in discourse about the existence and nature of a god or gods.
 
-## Unit 3, Topic 1: Moral philosophy (p. 18), for `good` and `evil`
+## Unit 3, Topic 1: Moral philosophy (p. 18)
+
+Copied in full for Section 10 (1 Dec 2026); earlier used in extract for `good` and `evil`. PDF text-extraction gaps ("responsib ility") corrected against the page.
+
+Topic description: "In this topic, students study philosophical theories in an attempt to understand and discuss how we should live our lives. Analysis of philosophical concepts such as rightness, duty, freedom and virtue is vital if such a discussion is to be informed, rational and convincing."
 
 **Define and use terminology relating to**
 - moral philosophy, including morality, ethics, good, evil, happiness, suffering, flourishing, duty, right, virtue, value, absolutism, relativism
+- the composition, structure, quality and purpose of argument, as listed in Unit 1.
 
-**Generate questions and theses regarding issues such as** (extract)
+**Explain** concepts, methods, principles and theories within moral philosophy, including
+- utilitarianism
+- Kantian ethics
+- virtue ethics.
+
+**Interpret and analyse** philosophical arguments, ideas and information about the individual’s obligations towards self and others in order to
+- identify the components of arguments, including premises and conclusions
+- identify any hidden premises or assumptions
+- identify and distinguish between any necessary and sufficient conditions
+- translate and symbolise propositions using logical operators
+- classify arguments, e.g. inductive/deductive, argument type
+- identify any formal or informal fallacies
+- determine relationships within and between ideas and arguments.
+
+**Generate questions and theses regarding issues such as**
 - the nature of morality
+- the relationship between individual morality and social responsibility
 - the relationship between morality and religion
+- the practical consequences of adopting a particular ethical position
+- ethical obligations towards non-humans
+- the practical application of ethical theories to contemporary issues.
+
+**Organise information in order to**
+- arrange premises and conclusions into standard argument form
+- produce a written argument.
+
+**Synthesise** information, ideas and arguments related to moral philosophy, including criticisms and counterarguments.
+
+**Evaluate** claims and arguments inherent in philosophical theories and views about the individual’s obligations towards self and others, using appropriate criteria such as truth, validity, soundness and/or strength.
+
+**Evaluate** the role of reason in discourse about the individual’s obligations towards self and others.
+
+**Create** responses that communicate ideas and arguments relating to moral philosophy.
+
+### IA1 specification (p. 25), context for the theory entries
+"The teacher provides an examination that: focuses on subject matter related to Unit 3 Topic 1; includes two of the following ethical theories: utilitarianism, Kantian ethics, or virtue ethics; asks students to – respond to stimulus material containing an unseen contemporary ethical problem or dilemma by interpreting and applying two ethical theories – analyse and evaluate the application of the selected ethical theories in determining an outcome or resolution to the problem or dilemma – respond in the form of an analytical essay."
+
+### Same terms in Unit 4 (pp. 22, 23)
+- Topic 1 (Rights): "human nature, moral right, legal right, positive right, negative right, duty, obligation, civil disobedience, authority, property"
+- Topic 2 (Political philosophy): "human nature, fairness, formal equality, substantive equality, equity, justice, positive freedom, negative freedom, rights, duty, obligation, distributive justice, democracy, authority"
 
 ## Unit 2, Topic 2: Philosophy of science (p. 15)
 
