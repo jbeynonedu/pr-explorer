@@ -52,6 +52,7 @@ Fetched 2 Dec 2026 via Claude in Chrome (page script; paragraph index in bracket
 - [60] SUMMARY: objection from moral progress (abolition of slavery in the US); relativist replies follow (truncated: complete at Drafted).
 - [0] EXACT: defenders include "Gilbert Harman, Jesse J. Prinz, J. David Velleman and David B. Wong".
 - [8] SUMMARY: metaethical relativists generally suppose many fundamental moral disagreements cannot be rationally resolved.
+- Added at Drafted (WebFetch, 2 Dec 2026; fragments EXACT via WebFetch): §6 moral progress: MMR "conflicts with widely accepted views about moral progress" (abolition of slavery); reply: "On behalf of relativism, it might be pointed out that in this case there were arguments against slavery" (the change drew out implications of values already held); but "it is not obvious that a similar claim could be made for all purported instances of moral progress." §2 tolerance: "Despite the popularity of this thought, most philosophers believe it is mistaken." §6 dissenters: "suppose a dissident challenges some of the fundamental standards of his or her society"; reply: the authoritative standards are those "that reasonable and well-informed members" of the society would accept; counter: why stop at the society's members rather than all reasonable, well-informed persons? Within-society and over-time variation complicates what counts as a society's code. §§4–5: even if DMR held, "it would not directly follow that MMR is true"; disagreement does not show it cannot be rationally resolved; non-moral sources: "moral disagreements may be explained by religious disagreements", and shared values applied to different factual circumstances; such explanations must be shown to be the best explanation.
 
 ## SEP, "Kant's Moral Philosophy" (Robert Johnson and Adam Cureton) — for `kantian-ethics`, `duty`
 - https://plato.stanford.edu/entries/kant-moral/ . "First published Mon Feb 23, 2004; substantive revision Thu Oct 2, 2025". [0] EXACT: "Immanuel Kant (1724–1804)".
@@ -112,6 +113,18 @@ Fetched 2 Dec 2026 via Claude in Chrome (page script; paragraph index in bracket
 - [0] SUMMARY: G. E. M. Anscombe's "Modern Moral Philosophy" (1958) argued that Kantianism and utilitarianism mistakenly based morality on legalistic notions of duty and obligation and that ethics should start from what it is for a human being to flourish: the modern revival.
 - [94] SUMMARY: situationists deny that traits are stable, consistent or evaluatively integrated; virtues on the ancient view are, in Doris's description, "robust traits" (EXACT phrase).
 - [99] SUMMARY: objectors (especially virtue ethicists) say situationists treat traits as isolated, non-reflective dispositions and wrongly assume traits can be read off a single type of behaviour.
+
+## Branches of ethics; "ethics" and "morality" (for `morality`) — added at Drafted, 2 Dec 2026 (search-result text)
+- *Encyclopaedia Britannica*, "ethics" (summary), https://www.britannica.com/summary/ethics-philosophy . EXACT: "Ethics is traditionally subdivided into normative ethics, metaethics, and applied ethics." EXACT: "Metaethics is concerned with the nature of ethical judgments and theories." EXACT: "Applied ethics, as the name implies, consists of the application of normative ethical theories to practical moral problems (e.g., abortion)."
+- IEP, "Applied Ethics", §1, https://iep.utm.edu/ap-ethic/ . EXACT: "The three branches are metaethics, normative ethics (sometimes referred to as ethical theory), and applied ethics."
+- Wikipedia, "Ethics" (second source needed at Checked). EXACT: "The terms "ethics" and "morality" are usually used interchangeably but some philosophers draw a distinction between the two."
+
+## SEP, "Virtue Ethics", archived versions (Spring 2015 / Spring 2016) — for `virtue` (search-result text, 2 Dec 2026)
+- EXACT: "The honest person recognises “That would be a lie” as a strong (though perhaps not overriding) reason for not making certain statements in certain circumstances, and gives due, but not overriding, weight to “That would be the truth” as a reason for making them."
+- EXACT: "Valuing honesty as she does, she chooses, where possible to work with honest people, to have honest friends, to bring up her children to be honest."
+- EXACT: "Given that a virtue is such a multi-track disposition, it would obviously be reckless to attribute one to an agent on the basis of a single observed action or even a series of similar actions"
+- EXACT: "Interest in Kant's virtue theory has redirected philosophers' attention to Kant's long neglected Doctrine of Virtue, and utilitarians have developed consequentialist virtue theories (Driver 2001; Hurka 2001."
+- Check at Checked that these sentences survive in the current (2026) revision; cite the current version if so, else the archive.
 
 ## Still to fetch (Drafted or Checked)
 - The critic quoted by IEP ("Can a more evident logical fallacy be given") and the Moore attribution, if the entry names them.

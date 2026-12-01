@@ -56,3 +56,7 @@ Sourced 2 Dec 2026 by WebSearch and WebFetch. All authors here died after 1955 o
 ## Not quoted (paraphrase via reference works)
 - W. D. Ross, *The Right and the Good* (1930): prima facie duties (Ross d. 1971): SEP "William David Ross".
 - Alasdair MacIntyre, *After Virtue* (Notre Dame, 1981) (Cambridge reference list, EXACT title and date): relativity of virtue lists.
+
+## Added at Drafted (2 Dec 2026)
+- **Cassell, suffering and pain** (for `suffering`): Eric J. Cassell, "The Nature of Suffering and the Goals of Medicine", *New England Journal of Medicine* 306(11) (1982): 639–645. EXACT (PubMed abstract): "Suffering is experienced by persons, not merely by bodies"; "Suffering can include physical pain but is by no means limited to it." SUMMARY (*AMA Journal of Ethics*, Sept 2006): Cassell's example: "the considerable pain of childbirth does not usually engender extreme suffering" (EXACT, from the summary). Researcher cited for a view: no life dates.
+- **Louden 1986, Kant and virtue** (for `virtue`): Robert B. Louden, "Kant's Virtue Ethics", *Philosophy* 61, no. 238 (Oct. 1986): 473–489 (JSTOR header, EXACT). SUMMARY: Kant wrote *The Doctrine of Virtue*; Onora O'Neill, "Kant After Virtue", *Inquiry* 26 (1984), reads Kant as offering "primarily an ethic of virtue rather than an ethic of rules" (EXACT, as quoted by Louden).
