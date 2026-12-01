@@ -85,19 +85,19 @@ descartes-dualism,Descartes's mind-body dualism,argument,2,9,Philosophy of mind,
 jackson-qualia,Jackson's epiphenomenal qualia,argument,2,9,Philosophy of mind,approved,,
 chalmers-zombie,Chalmers's philosophical zombie,argument,2,9,Philosophy of mind,approved,,
 searle-chinese-room,Searle's Chinese room argument,argument,2,9,Philosophy of mind,checked,yes,Approval deferred by John until more Unit 2 sections exist (may be pitched slightly high).
-morality,Morality and ethics,term,3,10,Moral philosophy,briefed,,"Merges the morality and ethics terms (John, 1 Dec 2026)."
-happiness,Happiness,term,3,10,Moral philosophy,briefed,,
-suffering,Suffering,term,3,10,Moral philosophy,briefed,,
-flourishing,Flourishing,term,3,10,Moral philosophy,briefed,,
-duty,Duty,term,3,10,Moral philosophy,briefed,,"Unit 3 entry only (John, 1 Dec 2026); Unit 4 duty to be scoped at Section 13."
-right,Right (moral rightness),term,3,10,Moral philosophy,briefed,,Distinct from 'rights' (Unit 4)
-virtue,Virtue,term,3,10,Moral philosophy,briefed,,
-value,Value,term,3,10,Moral philosophy,briefed,,
-absolutism,Absolutism,term,3,10,Moral philosophy,briefed,,
-relativism,Relativism,term,3,10,Moral philosophy,briefed,,
-utilitarianism,Utilitarianism,theory,3,10,Moral philosophy,briefed,,"One tabbed entry (John, 1 Dec 2026). Covers utility in depth; Section 11 refers back and builds on it."
-kantian-ethics,Kantian ethics,theory,3,10,Moral philosophy,briefed,,"One tabbed entry (John, 1 Dec 2026)."
-virtue-ethics,Virtue ethics,theory,3,10,Moral philosophy,briefed,,"One tabbed entry (John, 1 Dec 2026)."
+morality,Morality and ethics,term,3,10,Moral philosophy,sourced,,"Merges the morality and ethics terms (John, 1 Dec 2026)."
+happiness,Happiness,term,3,10,Moral philosophy,sourced,,
+suffering,Suffering,term,3,10,Moral philosophy,sourced,,
+flourishing,Flourishing,term,3,10,Moral philosophy,sourced,,
+duty,Duty,term,3,10,Moral philosophy,sourced,,"Unit 3 entry only (John, 1 Dec 2026); Unit 4 duty to be scoped at Section 13."
+right,Right (moral rightness),term,3,10,Moral philosophy,sourced,,Distinct from 'rights' (Unit 4)
+virtue,Virtue,term,3,10,Moral philosophy,sourced,,
+value,Value,term,3,10,Moral philosophy,sourced,,
+absolutism,Absolutism,term,3,10,Moral philosophy,sourced,,
+relativism,Relativism,term,3,10,Moral philosophy,sourced,,
+utilitarianism,Utilitarianism,theory,3,10,Moral philosophy,sourced,,"One tabbed entry (John, 1 Dec 2026). Covers utility in depth; Section 11 refers back and builds on it."
+kantian-ethics,Kantian ethics,theory,3,10,Moral philosophy,sourced,,"One tabbed entry (John, 1 Dec 2026)."
+virtue-ethics,Virtue ethics,theory,3,10,Moral philosophy,sourced,,"One tabbed entry (John, 1 Dec 2026)."
 consequentialism,Consequentialism: core claims,theory,3,11,Consequentialism (school),not-started,,Builds on utilitarianism; avoid repetition
 hedonism-preference,Hedonistic and preference consequentialism,term,3,11,Consequentialism (school),not-started,,
 act-rule,Act and rule consequentialism,term,3,11,Consequentialism (school),not-started,,
