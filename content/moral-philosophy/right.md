@@ -32,11 +32,11 @@ Supererogatory acts, those that go "beyond the call of duty", are morally good a
 
 Ethical theories differ over how the right is related to the good:
 
-- **[Utilitarianism](utilitarianism)** (and consequentialism generally) defines the right in terms of the good: the right act is the one with the best consequences.
+- **[Utilitarianism](utilitarianism)** (and consequentialism generally) defines the right in terms of the good: the right act is the one with the best consequences (or, for rule utilitarians, the one required by the rules whose general acceptance has the best consequences).
 - **[Kantian ethics](kantian-ethics)** is **deontological**: it holds that some acts are required or forbidden whatever their consequences. An act can have good results and still be wrong.
-- **[Virtue ethics](virtue-ethics)** starts with character: a right act is roughly what a virtuous person would do.
+- **[Virtue ethics](virtue-ethics)** starts with character: on one influential account, a right act is what a virtuous person would characteristically do; virtue ethicists differ on the exact formula.
 
-Example: a lifeguard tells a frightened swimmer that the shore is close when it is not, and the swimmer stays calm and is saved. The outcome is good. Was the lie right? A utilitarian is likely to say yes; a Kantian, that lying is wrong even here; a virtue ethicist will ask what honesty and compassion together require. (Which answer each theory gives in a case like this is developed in the theory entries.)
+Example: a lifeguard tells a frightened swimmer that the shore is close when it is not, and the swimmer stays calm and is saved. The outcome is good. Was the lie right? A utilitarian is likely to say yes; Kant, that lying is wrong even here; a virtue ethicist will ask what honesty and compassion together require. (Which answer each theory gives in a case like this is developed in the theory entries.)
 
 ## "Right" and "a right"
 

@@ -17,3 +17,6 @@
 - Constant's "German philosopher" is usually taken to be Kant (see Varden 2010, below); Kant's reply concerns a duty of right (legal context), which supports John's "legal context of the essay" reply. Present via SEP / Varden, not as settled.
 - Helga Varden, "Kant and Lying to the Murderer at the Door . . . One More Time: Kant's Legal Philosophy and Lies to Murderers and Nazis", *Journal of Social Philosophy* 41 (4) (2010): 403–421, doi:10.1111/j.1467-9833.2010.01507.x (search result, 2 Dec 2026). In copyright: paraphrase only.
 - Academy pagination (8:425–430) appears in secondary sources (core.ac.uk Kant Lexicon draft: "SRL, 8:425-30"); use only if needed.
+
+## Additions from the Checked stage (2 Dec 2026)
+- "legally responsible for all the consequences"; "public justice can find no fault with you"; "statements which he cannot avoid". Short fragments (UBC PDF of the 1889 Abbott edition, Appendix I).

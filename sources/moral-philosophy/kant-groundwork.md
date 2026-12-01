@@ -67,3 +67,6 @@
 ## Second Section, para. 81: Value and dignity (EXACT)
 > In the kingdom of ends everything has either value or dignity. Whatever has a value can be replaced by something else which is equivalent; whatever, on the other hand, is above all value, and therefore admits of no equivalent, has a dignity.
 
+
+## Additions from the Checked stage (2 Dec 2026)
+- II.85 (Abbott, Second Section): "The three modes of presenting the principle of morality that have been adduced are at bottom only so many formulae of the very same law, and each of itself involves the other two." Checked against 5682.txt.

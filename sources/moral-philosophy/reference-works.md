@@ -129,3 +129,26 @@ Fetched 2 Dec 2026 via Claude in Chrome (page script; paragraph index in bracket
 ## Still to fetch (Drafted or Checked)
 - The critic quoted by IEP ("Can a more evident logical fallacy be given") and the Moore attribution, if the entry names them.
 - `value` also uses the repo's existing `sources/philosophy-of-religion/sep-intrinsic-value.md`.
+
+## Additions from the Checked stage (WebFetch, 2 Dec 2026)
+
+### SEP "Deontological Ethics" (Alexander and Moore, rev. 11 Dec 2024)
+- §3: Kant's "bold proclamation that "a conflict of duties … is inconceivable.""
+- §3: the specificationist route would "individuate the norms of deontology so finely that the content of each contains priority rules and exceptions" (sentence continues).
+- §3: agency-determining variables "restrict the scope of deontological obligations in ways that lessen the possibilities of there being conflicts" (sentence continues).
+- §1: "our (negative) duty is not to make the world worse by actions having bad consequences"; "a corresponding (positive) duty to make the world better by actions having good consequences".
+
+### SEP "Moral Relativism" (Gowans, rev. 28 Jun 2026)
+- §2: "the truth or justification of moral judgments may be relative to an individual person as well as to a group of persons" (the individual version called subjectivism, the group version relativism).
+- §5: objectivists hold that "at least one party in a moral disagreement accepts the moral judgment on account of some factual or logical mistake"; people may be swayed by "passion, prejudice, ideology, self-interest, and the like".
+- §8: Wong's principle: "we should not interfere with people unless we could justify this interference to them"; Wong "derived the justification principle from Kant, and Kant rejected MMR."
+
+### SEP "Virtue Ethics" (Hursthouse and Pettigrove, rev. 3 May 2026)
+- Checker confirmed (WebFetch) that the honest-person passage, "multi-track disposition", the single-action caution, "(Driver 2001; Hurka 2001)" and *Doctrine of Virtue* are all in the current revision. The Spring 2016 archive is no longer needed.
+
+### SEP "William David Ross" (Skelton, rev. 2 Mar 2022)
+- The phrase "rather than absolute or exceptionless duties" is Skelton's, not Ross's. Ross used "actual or absolute duty" (RG 28) for actual duty. Paraphrase only.
+- Critics of weighing: Rawls, "the means of rational discussion have come to an end"; Skelton on "the difficulty of determining the precise weight".
+
+### Kant, *Metaphysics of Morals*: date
+- Wood, A. W., "The metaphysics of morals (1797)", in Kant, *Practical Philosophy* (Cambridge University Press), "The edition": "the Doctrine of Right probably in January 1797 and the Doctrine of Virtue in August of that year." Fetched via WebSearch, 2 Dec 2026.
