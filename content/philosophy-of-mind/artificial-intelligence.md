@@ -4,7 +4,7 @@ title: Artificial intelligence (AI)
 type: term
 units: [2]
 section: philosophy-of-mind
-status: drafted
+status: approved
 related: [searle-chinese-room, mind, physicalism, chalmers-zombie]
 sources: [britannica-ai, turing-1950, sep-turing-test, sep-functionalism, thinker-dates]
 ---

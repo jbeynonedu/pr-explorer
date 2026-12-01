@@ -4,7 +4,7 @@ title: Physicalism
 type: term
 units: [2]
 section: philosophy-of-mind
-status: drafted
+status: approved
 related: [mind, dualism, artificial-intelligence, searle-chinese-room, jackson-qualia, chalmers-zombie, descartes-dualism, cause]
 sources: [sep-physicalism, sep-functionalism, sep-dualism, sep-identity-theory, thinker-dates]
 ---

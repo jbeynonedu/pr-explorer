@@ -4,7 +4,7 @@ title: Chalmers's philosophical zombie
 type: argument
 units: [2]
 section: philosophy-of-mind
-status: drafted
+status: approved
 related: [mind, physicalism, dualism, jackson-qualia, descartes-dualism, artificial-intelligence, valid, sound, begging-the-question]
 sources: [chalmers-2003, chalmers-1995, sep-zombies, sep-functionalism, sep-dualism, thinker-dates]
 ---

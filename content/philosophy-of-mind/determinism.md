@@ -4,7 +4,7 @@ title: Determinism
 type: term
 units: [2]
 section: philosophy-of-mind
-status: drafted
+status: approved
 related: [free-will, omniscience, cause, mind, physicalism, necessary-sufficient]
 sources: [sep-causal-determinism, laplace-1902, qld-criminal-code, sep-dualism, thinker-dates]
 ---

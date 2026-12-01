@@ -4,7 +4,7 @@ title: Jackson's epiphenomenal qualia
 type: argument
 units: [2]
 section: philosophy-of-mind
-status: drafted
+status: approved
 related: [mind, physicalism, dualism, chalmers-zombie, descartes-dualism, valid, sound, hidden-premise]
 sources: [jackson-1982, sep-qualia-knowledge, sep-dualism, sep-functionalism, thinker-dates]
 ---

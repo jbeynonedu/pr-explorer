@@ -4,7 +4,7 @@ title: Free will
 type: term
 units: [2]
 section: philosophy-of-mind
-status: drafted
+status: approved
 related: [determinism, omniscience, problem-of-evil, mind, physicalism, necessary-sufficient]
 sources: [sep-free-will, sep-compatibilism, hume-enquiry-viii, thinker-dates]
 ---

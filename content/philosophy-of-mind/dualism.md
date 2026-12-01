@@ -4,7 +4,7 @@ title: Dualism
 type: term
 units: [2]
 section: philosophy-of-mind
-status: drafted
+status: approved
 related: [mind, physicalism, descartes-dualism, jackson-qualia, chalmers-zombie, searle-chinese-room]
 sources: [sep-dualism, thinker-dates]
 ---

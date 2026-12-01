@@ -4,7 +4,7 @@ title: Descartes's mind-body dualism
 type: argument
 units: [2]
 section: philosophy-of-mind
-status: drafted
+status: approved
 related: [dualism, mind, physicalism, chalmers-zombie, ontological-argument, modus-ponens, valid, sound, hidden-premise, begging-the-question]
 sources: [descartes-meditations-discourse, elisabeth-bohemia, sep-dualism, sep-qualia-knowledge, thinker-dates]
 ---

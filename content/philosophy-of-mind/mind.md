@@ -4,7 +4,7 @@ title: Mind, brain and consciousness
 type: term
 units: [2]
 section: philosophy-of-mind
-status: drafted
+status: approved
 related: [dualism, physicalism, descartes-dualism, jackson-qualia, chalmers-zombie, searle-chinese-room, artificial-intelligence, free-will, cause]
 sources: [sep-dualism, sep-consciousness, nagel-1974, chalmers-1995, mind-brain-anaesthesia, animal-consciousness, thinker-dates]
 ---

@@ -75,15 +75,15 @@ reasoning-in-science,"The use of analogy, generalisation and deduction in scienc
 induction-in-science,The problem of induction and scientific knowledge,argument,2,8,Philosophy of science,approved,,Builds on problem-of-induction; avoid repetition
 popper-demarcation,Popper's demarcation problem,argument,2,8,Philosophy of science,approved,,
 hypothetico-deductive,The hypothetico-deductive method,term,2,8,Philosophy of science,approved,,Type term with tabs (John, 30 Nov 2026)
-mind,"Mind, brain and consciousness",term,2,9,Philosophy of mind,checked,,"Merges the consciousness, mind and brain terms (John, 1 Dec 2026)."
-free-will,Free will,term,2,9,Philosophy of mind,checked,,
-dualism,Dualism,term,2,9,Philosophy of mind,checked,,
-physicalism,Physicalism,term,2,9,Philosophy of mind,checked,,
-determinism,Determinism,term,2,9,Philosophy of mind,checked,,
-artificial-intelligence,Artificial intelligence (AI),term,2,9,Philosophy of mind,checked,,
-descartes-dualism,Descartes's mind-body dualism,argument,2,9,Philosophy of mind,checked,,
-jackson-qualia,Jackson's epiphenomenal qualia,argument,2,9,Philosophy of mind,checked,,
-chalmers-zombie,Chalmers's philosophical zombie,argument,2,9,Philosophy of mind,checked,,
+mind,"Mind, brain and consciousness",term,2,9,Philosophy of mind,approved,,"Merges the consciousness, mind and brain terms (John, 1 Dec 2026)."
+free-will,Free will,term,2,9,Philosophy of mind,approved,,
+dualism,Dualism,term,2,9,Philosophy of mind,approved,,
+physicalism,Physicalism,term,2,9,Philosophy of mind,approved,,
+determinism,Determinism,term,2,9,Philosophy of mind,approved,,
+artificial-intelligence,Artificial intelligence (AI),term,2,9,Philosophy of mind,approved,,
+descartes-dualism,Descartes's mind-body dualism,argument,2,9,Philosophy of mind,approved,,
+jackson-qualia,Jackson's epiphenomenal qualia,argument,2,9,Philosophy of mind,approved,,
+chalmers-zombie,Chalmers's philosophical zombie,argument,2,9,Philosophy of mind,approved,,
 searle-chinese-room,Searle's Chinese room argument,argument,2,9,Philosophy of mind,checked,yes,Approval deferred by John until more Unit 2 sections exist (may be pitched slightly high).
 morality,Morality,term,3,10,Moral philosophy,not-started,,
 ethics,Ethics,term,3,10,Moral philosophy,not-started,,
