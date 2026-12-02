@@ -20,7 +20,7 @@ Searle published the argument in "Minds, Brains, and Programs" (1980). He distin
 - **Weak AI:** computers are a powerful tool for studying the mind, for example for testing hypotheses about it.
 - **Strong AI:** "the appropriately programmed computer really is a mind" (Searle 1980, p. 417). On this view, a computer running the right program literally understands.
 
-Searle attacks only strong AI. The mental feature at issue is *intentionality*, the feature of mental states of being about something; understanding a story is his main example. His example was the work of Roger Schank's group at Yale, whose programs answered questions about simple stories. The argument also challenges the [Turing test](artificial-intelligence): behaving like a human in conversation would not show that a machine understands.
+Searle attacks only strong AI. The mental feature at issue is *intentionality*, the feature of mental states of being about something; understanding a story is his main example. The argument also challenges the [Turing test](artificial-intelligence): behaving like a human in conversation would not show that a machine understands.
 
 ## The thought experiment
 
@@ -47,7 +47,7 @@ Dictionary:
 C. Therefore, strong AI is false. `~S`
 ```
 
-Step 3 applies the general claim in premise 1 to Searle, a generalised step accepted at this level. Steps 3, 4 and C then form [modus tollens](modus-tollens), so this version is deductively [valid](valid). (This reconstruction follows Cole's in the *Stanford Encyclopedia of Philosophy*.)
+Step 3 applies premise 1 to Searle. Steps 3, 4 and C then form [modus tollens](modus-tollens), so this version is deductively [valid](valid).
 
 ### Version 2: syntax and semantics (1990)
 
@@ -77,9 +77,7 @@ Dictionary:
 
 `A, B, ~D, (A & ~D) ⊃ ~E, (B & ~E) ⊃ ~M ∴ ~M`
 
-The "neither constitutive of" half of the conclusion needs parallel premises about constitution.
-
-Notice the precise claim. Searle argues that running a program is not a [sufficient condition](necessary-sufficient) for a mind. He is more cautious about *necessary* conditions: he says no reason has been given to think that running a program is necessary for understanding, but admits he has not shown that it plays no part (1980, p. 418). He also does not argue that no machine could think. He says brains are machines that think, and that an artificial system with the brain's causal powers could think too.
+Notice the precise claim. Searle argues that running a program is not a [sufficient condition](necessary-sufficient) for a mind. He also does not argue that no machine could think. He says brains are machines that think, and that an artificial system with the brain's causal powers could think too.
 
 ## Argument map
 
@@ -95,7 +93,6 @@ flowchart TD
   RR["Robot reply"] -.->|limits| CR
   BR["Brain simulator reply"] -.->|objects to| C
 ```
-*Text alternative:* Axioms 1, 2 and 3 together support the conclusion. The Chinese room supports Axiom 3. The systems reply and the intuition reply object to what the thought experiment shows. The robot reply accepts the room's verdict but denies that it extends to a program connected to the world. The brain simulator reply claims that a program of the right kind would be sufficient (the conclusion).
 
 ## Objections and replies
 
@@ -114,9 +111,6 @@ Searle answered the main objections in the 1980 paper.
 
 **The intuition reply.** The argument depends on our intuition that the man does not understand. Daniel Dennett called the thought experiment an "intuition pump". Critics such as Ned Block argue that intuitions about a case this strange can be mistaken, and may need revising as science develops.
 
-**The other minds reply.** We judge that other people understand only by their behaviour, so we should judge computers the same way.
-*Searle's reply:* the question is not how we *know* that others have mental states, but what it is that we attribute to them when we do.
-
 ## How to evaluate it
 
 1. **Classify it.** Both versions are deductive arguments, so ask whether they are valid and sound.
@@ -126,18 +120,12 @@ Searle answered the main objections in the 1980 paper.
    - Premise 4 (version 1): Searle says it is obvious that he understands nothing. The intuition reply questions whether this is reliable.
    - Premise 2 (version 1): the brain simulator reply accepts that the room does not understand, but claims a different kind of program would. Does the room generalise to *all* programs?
    - Axiom 3 (version 2): does it hold for symbols causally connected to the world, or only for syntax in isolation? The robot reply grants the second but not the first. Is Axiom 3 something the room shows, or something it assumes?
-4. **Separate what is claimed from what is not.** The argument concerns sufficiency. It leaves open whether some non-biological system could think, if it had the right causal powers.
 
 Philosophers remain divided on whether the argument succeeds.
 
 ## The Chinese room and current AI
 
-Searle's target was a program built around hand-written "scripts" for short stories. Large language models (LLMs) are instead trained on huge amounts of text. Does this make a difference to the argument?
-
-- **Doubts about understanding:** linguists Emily Bender and Alexander Koller argue that "a system trained only on form has a priori no way to learn meaning" (2020). This parallels Searle's Axiom 3 for systems trained on text alone. Unlike Searle, though, they allow that grounding in the world might supply meaning.
-- **Claims of understanding:** David Cole, in the *Stanford Encyclopedia*, suggests that if systems outperform human experts across many tasks, denying that they understand anything becomes hard to defend. Others suggest LLMs understand in a partial sense. Cole also notes that current chatbots contradict themselves about whether they understand, so they would not yet pass the Turing test.
-
-Each side has to say what understanding is, and that question is exactly what the Chinese room puts in dispute.
+Large language models (LLMs) are trained on huge amounts of text, not hand-written rules, but the question is the same: does producing the right words amount to understanding? Linguists Emily Bender and Alexander Koller argue that "a system trained only on form has a priori no way to learn meaning" (2020), though unlike Searle they allow that grounding in the world might supply meaning. Others, including David Cole in the *Stanford Encyclopedia*, suggest that systems which outperform human experts across many tasks make denials of understanding hard to defend.
 
 ## Related concepts
 [Artificial intelligence](artificial-intelligence) · [Mind, brain and consciousness](mind) · [Physicalism](physicalism) · [Modus tollens](modus-tollens) · [Necessary and sufficient conditions](necessary-sufficient) · [Begging the question](begging-the-question) · [Dualism](dualism) · [Descartes's mind–body dualism](descartes-dualism) · [Jackson's epiphenomenal qualia](jackson-qualia) · [Chalmers's philosophical zombie](chalmers-zombie)
