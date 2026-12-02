@@ -1,6 +1,6 @@
 # Section 12: Feminist philosophy — section-wide brief notes
 
-Briefed stage, 2 Dec 2026. **Proposal: awaiting John's unit material and scope approval.** Every name, date, edition and attribution here is a planning note, checked at Sourced; none goes into an entry unsourced.
+Briefed stage, 2 Dec 2026. **Revised proposal after John's unit material and first answers (2 Dec 2026): awaiting scope approval.** Every name, date, edition and attribution here is a planning note, checked at Sourced; none goes into an entry unsourced.
 
 ## Syllabus dot points (verbatim, Unit 3 Topic 2, pp. 19–20)
 Full text, with the IA2 specification (p. 29) and the Unit 4 social contract dot points (p. 22): `sources/syllabus/dot-points.md`, "Unit 3, Topic 2". Checked against the syllabus PDF (v1.3, January 2026), 2 Dec 2026.
@@ -13,39 +13,76 @@ Full text, with the IA2 specification (p. 29) and the Unit 4 social contract dot
 - IA2: an analytical essay on "the applicability of claims, arguments and ideas from the philosophical school of thought to an aspect of contemporary society", with stimulus that "includes key philosophical texts" and ideas "from more than one perspective".
 
 ## John's unit material
-To come (John to upload).
+Uploaded to chat 2 Dec 2026; not committed (the repo is public).
 
-## The tracker rows for Section 12 (as they stand)
-8 rows, all `not-started`. Content dir `content/feminist-philosophy/`; `section: feminist-philosophy`; Philosophy branch (coral).
+**1. 2026 IA2 unit ("IA2" OneNote export, 26 pp., written Nov 2025).** Task: an analytical essay (up to 2,000 words) evaluating how feminist concepts, arguments and theories apply to debates about gender diversity and the definition of "woman" in law and policy. Context page names historical laws (Married Women's Property Acts; *Sex Discrimination Act 1984*; Hindu Succession Act reforms; Title IX) and an "Areas of law and policy that affect the lives of women" list. One thinker per week, each with key ideas, a stimulus extract, explanatory notes, "Key points in X's reasoning" and Discussion Questions:
+- **Week 1, Simone de Beauvoir**: becoming vs being; the Other; woman as situation; immanence vs transcendence.
+- **Week 2, Judith Butler**: anti-essentialism; performativity (the regulatory frame); resignification and subversion (drag).
+- **Week 3, bell hooks**: intersectionality ("from margin to center"); structural and material inequality; feminism as political practice.
+- **Week 4, Kathleen Stock**: sex realism; gender identity as a psychological phenomenon distinct from sex; sex-based categories as necessary for feminist policy.
+- **Week 5, Martha Nussbaum**: the capabilities approach (capabilities vs functionings); gender injustice as capability deprivation; adaptive preferences; universal capabilities.
+- Issue sources: Ullman, Manlik and Ferfolja (2024) on GSD-inclusive school policy; Fawcett Society (2020) on single-sex spaces; Movement Advancement Project (2019) infographic.
+- **Method (scaffold and exemplar):** each thinker's position as modus ponens: "P1. If the category of woman is X, then law and policy should Y. P2. The category of woman is X. C. Law and policy should Y" (or a two-step version with a sub-conclusion). Evaluate P2 (is the account of "woman" trustworthy: method, coherence, embodiment, intersectionality, counterexamples) and P1 (does the policy follow; can law work with such categories; norm-shaping vs norm-managing), then soundness, then "objections beyond soundness" (intuition, harm, justice or fairness, practicality, social stability, competing rights). Essay: two arguments, then a judgement on which gives the better basis for law and policy.
 
-| Entry | Tracker type | Units | Note |
-| --- | --- | --- | --- |
-| `feminist-philosophy` Feminist philosophy: core claims | theory | 3 | |
-| `liberal-feminism` Liberal feminism | theory | 3 | |
-| `radical-feminism` Radical feminism | theory | 3 | |
-| `care-ethics` Ethics of care | theory | 3 | |
-| `social-contract-critique` Feminist critique of the social contract | argument | 3; 4 | Links to section 13 |
-| `wollstonecraft` Mary Wollstonecraft | theory | 3 | |
-| `de-beauvoir` Simone de Beauvoir | theory | 3 | |
-| `okin` Susan Moller Okin | theory | 3 | Key thinker list to confirm with John |
+**2. 2027 IA2 task (issued 2 Dec 2026, due 4 Mar 2027).** "Using the fundamentals of reason, evaluate the applicability of feminist philosophy to determining who should have access to female-only spaces." Context: whether entry to single-sex spaces is grounded in sex or gender; competing conceptions of fairness, inclusion and justice.
 
-## Proposed entry list (to revise against John's unit material)
+**3. 2027 source list ("Feminist inclusion", 5 pp.).** **Key thinkers: de Beauvoir (*The Second Sex*), Butler (*Gender Trouble*), Shulamith Firestone (*The Dialectic of Sex*, ch. 1), Catharine MacKinnon ("Difference and Dominance", *Feminism Unmodified*), Nussbaum (*Sex and Social Justice*).** Issue sources: Neil Foster, ABC Religion & Ethics (on *Giggle v Tickle*, arguing against the Full Federal Court majority); Jonathan Lord, The Conversation (2025) (on *For Women Scotland Ltd v Scottish Ministers*, UK Supreme Court, April 2025). hooks and Stock are not on this year's list.
+
+**What the entries should line up with:** each thinker's key ideas as John teaches them; the "if the category of woman is X, then law and policy should Y" argument shape (modus ponens, an existing entry); premise-by-premise evaluation, then further criteria.
+
+**Points the entries cannot adopt as written (to check at Sourced; quotations come only from fetched texts):**
+1. **De Beauvoir extract** is cited "Introduction, p. 267". "One is not born, but rather becomes, a woman" opens Volume II ("Childhood"), not the Introduction. "The body is not a thing, it is a situation" is from Volume I. The last two paragraphs ("Only within the situation of a lived experience…", "Thus, the concept of woman… Woman is constructed…") may be paraphrase rather than her text. To check against the translation.
+2. **Butler extract** is cited *Gender Trouble* p. 25. The first sentence appears to be from *Gender Trouble*; the second and third paragraphs read like her 1988 essay "Performative Acts and Gender Constitution". Locator and source to check.
+3. **MacKinnon extract** is cited pp. 381–2 of *Feminism Unmodified*; the chapter's page range in the 1987 book is to check (the pages may belong to a reprint).
+4. **Nussbaum extract** (*Sex and Social Justice*, p. 11) and 2026 **Stock extract** (*Material Girls*, p. 5) read in places like summaries rather than quotations: to check against the books. The shorter Stock quotations in the notes may be exact.
+5. **hooks extract** (*Feminism is for Everybody*, p. 3): first sentence likely exact; the rest to check.
+6. **Notation**: the scaffold writes `X > Y`; the Explorer uses `⊃`. "Worthless" and "uncogent" are not Explorer terms (inductive: strong/weak; "cogent" noted in `strong-weak` as used in some texts).
+7. **Case status**: *Giggle v Tickle* (trial 2024; Full Federal Court appeal; any High Court special-leave application) and the Foster article's date: current position to check at Sourced.
+
+## Decisions so far (John, 2 Dec 2026)
+1. `okin` cut (tracker row removed): Okin on Rawls goes in `social-contract-critique`; the family-justice point in `liberal-feminism`.
+2. `social-contract-critique` as proposed: Pateman and Okin version tabs; a sketch of the contract idea and forward links to Section 13 (Hobbes, Locke, veil of ignorance), which link back rather than restate. Not taught by John before; covered here for completeness.
+3. No further key-term entries (intersectionality, objectification, essentialism) for now. No thinker entries for Gilligan or Mill/Taylor Mill for now.
+4. Sex and gender debate and the pornography debate: even-handed, without approaching any line of discrimination.
+5. **Shared contemporary case: *Giggle v Tickle* and access to single-sex spaces** (John's 2027 IA2 issue).
+6. Drafting order as proposed, plus the thinkers used in this year's task.
+7. **All key thinkers of the 2027 task are covered**: de Beauvoir, Butler, Firestone, MacKinnon, Nussbaum.
+
+## Revised entry list (proposal)
 
 | # | Entry | Type | Proposed words | Change |
 | --- | --- | --- | --- | --- |
-| 1 | `feminist-philosophy` Feminist philosophy | theory (hub) | 1,000–1,500, tabs | keep; retitle (drop "core claims") |
-| 2 | `sex-gender` Sex and gender | term | 300–450 | **add** |
-| 3 | `patriarchy` Patriarchy and oppression | term | 250–400 | **add** |
-| 4 | `public-private` The public/private distinction | term | 250–400 | **add** |
-| 5 | `liberal-feminism` Liberal feminism | theory | 1,500–2,200, tabs | keep |
-| 6 | `radical-feminism` Radical feminism | theory | 1,500–2,200, tabs | keep |
-| 7 | `care-ethics` Ethics of care | theory | 1,500–2,200, tabs | keep |
-| 8 | `social-contract-critique` Feminist critique of the social contract | argument | 900–1,500, tabs | keep; absorbs Okin |
-| 9 | `wollstonecraft` Mary Wollstonecraft | argument | 800–1,500 | keep; type theory → argument |
-| 10 | `de-beauvoir` Simone de Beauvoir | theory (thinker) | 1,000–1,500, tabs | keep |
-| — | `okin` Susan Moller Okin | — | — | **cut**: Rawls critique in `social-contract-critique`, family-justice point in `liberal-feminism` |
+| 1 | `feminist-philosophy` Feminist philosophy | theory (hub) | 1,000–1,500, tabs | keep; retitle; strands map now includes existentialist (de Beauvoir), poststructuralist (Butler), intersectional (hooks) |
+| 2 | `sex-gender` Sex and gender | term | 400–600 | keep; holds the current debate once, even-handedly |
+| 3 | `patriarchy` Patriarchy and oppression | term | 250–400 | keep |
+| 4 | `public-private` The public/private distinction | term | 250–400 | keep |
+| 5 | `wollstonecraft` Mary Wollstonecraft | argument | 800–1,500 | keep |
+| 6 | `liberal-feminism` Liberal feminism | theory | 1,200–1,800, tabs | keep; links `nussbaum` |
+| 7 | `radical-feminism` Radical feminism | theory | 1,200–1,800, tabs | keep; links `firestone`, `mackinnon` |
+| 8 | `care-ethics` Ethics of care | theory | 1,500–2,200, tabs | keep |
+| 9 | `de-beauvoir` Simone de Beauvoir | theory (thinker) | 1,200–2,000, tabs | keep; John's four key ideas |
+| 10 | `butler` Judith Butler | theory (thinker) | 1,200–2,000, tabs | **add** |
+| 11 | `firestone` Shulamith Firestone | theory (thinker) | 1,000–1,800, tabs | **add** |
+| 12 | `mackinnon` Catharine MacKinnon | theory (thinker) | 1,000–1,800, tabs | **add** |
+| 13 | `nussbaum` Martha Nussbaum | theory (thinker) | 1,200–2,000, tabs | **add** |
+| 14 | `social-contract-critique` Feminist critique of the social contract | argument | 900–1,500, tabs | keep |
+| (15) | `stock` Kathleen Stock | theory (thinker) | 1,000–1,800, tabs | **ask** (2026 unit; see Q2) |
+| (16) | `hooks` bell hooks | theory (thinker) | 1,000–1,800, tabs | **ask** (2026 unit; see Q2) |
 
-### Scope sketch
+**Thinker entry shape** (to match John's unit): tabs *Key ideas* (one heading per key idea) · *In their words* (short extracts, each glossed) · *The argument* (standard form; for the five 2027 thinkers, what their account implies about who a category such as "woman" includes) · *Objections and replies* · *Evaluating it* (premise by premise) · Questions to explore. School entries give the shared core and link to the thinker entries rather than restating them.
+
+**Where the 2027 thinkers sit:** de Beauvoir (existentialist; link `free-will`); Butler (poststructuralist, in the hub's strands map; linked from `sex-gender`); Firestone and MacKinnon (radical feminism; MacKinnon's sameness/difference critique also linked from `liberal-feminism`, and her "difference vs dominance" distinction bears on formal vs substantive equality); Nussbaum (liberal feminism, capabilities; link `flourishing`, `kantian-ethics` for persons as ends).
+
+**Shared case** (*Giggle v Tickle*; single-sex spaces; *For Women Scotland*): facts and legal position from the judgments and official sources, reported neutrally; each side's case set out as its defenders would state it, with no verdict. Stated once in `sex-gender` (the facts and the two legal positions); the thinker and school entries apply their ideas to it and link back.
+
+## Scope questions for John (round 2)
+1. **Authentication**: the Explorer is public and your students will use it during this task. If every thinker entry sets out the "category of woman → law and policy" argument for single-sex spaces in standard form and evaluates it, the entries become a large part of the essay. Options: (a) apply each theory to the case fully, standard form and evaluation included; (b) apply each theory to the case in prose only (what it implies, the main tensions), and put the standard-form argument and premise-by-premise evaluation on the thinker's core claim, not on the access question; (c) use a neighbouring case for the worked arguments (e.g. women's sport eligibility) and mention single-sex spaces in prose.
+2. **Balance**: of this year's thinkers, Butler argues against fixed sex-based categories; the gender-critical position on the case appears only in Foster's article. For the even-handedness you asked for, add `stock` (your 2026 unit) as the philosopher who defends it? And `hooks` (intersectionality, 2026 unit), or keep her in the hub's strands map only?
+3. **Questions to explore** (your Q7): the style guide's name for a short closing section of 2–3 open questions for discussion or essays, used where the syllabus has a "generate questions and theses" dot point. It is the Explorer's version of your Discussion Questions. Proposed: in the hub and each thinker entry (written fresh, not copied from your unit). OK?
+4. **Key-term reading**: I've read "not for now" on Q2 as "keep `sex-gender`, `patriarchy` and `public-private`, no others". Correct?
+5. **Drafting order**: feminist-philosophy → sex-gender → patriarchy → public-private → wollstonecraft → liberal-feminism → radical-feminism → care-ethics → de-beauvoir → butler → firestone → mackinnon → nussbaum → (stock → hooks) → social-contract-critique. Or the 2027 thinkers first, so they are ready during the task?
+
+## Scope sketch (first proposal; still applies, with the changes above)
 1. **Feminist philosophy (hub).** What it is: philosophy that examines the subordination of women and how gender shapes ideas, institutions and knowledge, in every branch (ethics, political philosophy, epistemology, metaphysics). Its two kinds of core claim: descriptive (women are and have been disadvantaged) and normative (this is unjust and should change), linked to `descriptive-normative`. Feminism as a family of positions, not one doctrine; the strands mapped once here (liberal, radical, care, existentialist, with Marxist/socialist, intersectional and standpoint approaches in a paragraph each, not entries). The "waves" story in a sentence, with its limits. General criticisms (from outside feminism, and intersectional critiques from within). Questions to explore (2–3).
 2. **Sex and gender.** The distinction (biological vs social), its source in de Beauvoir's "becoming" claim (linked, not restated), and how later feminists use or dispute it. See Q5 on the current debate.
 3. **Patriarchy and oppression.** Patriarchy as a social system, not individual men's attitudes; oppression as structural (Marilyn Frye's birdcage, short quotation, to source). Sexism; androcentrism in a sentence.
@@ -72,15 +109,5 @@ To come (John to upload).
 ### Links to approved entries
 `utilitarianism`, `kantian-ethics`, `virtue-ethics`, `morality`, `duty`, `right`, `value`, `virtue`, `flourishing`, `relativism`, `absolutism`, `descriptive-normative`, `is-ought`, `free-will`, `generalisation`/`hasty-generalisation` (essentialism objections). Approved entries are not edited unless John asks.
 
-## Scope questions for John
-1. **Unit material**: please upload it; the list above will be revised against what you teach (thinkers, readings, IA2 question and issue).
-2. **Key terms**: add `sex-gender`, `patriarchy`, `public-private`? Any others you use (e.g. intersectionality, objectification, essentialism, androcentrism) as entries rather than within the hub?
-3. **Social contract**: `social-contract-critique` with Pateman and Okin as version tabs, sketching the contract idea and forward-linking Section 13 (Hobbes, Locke, veil of ignorance); when Section 13 is drafted, those entries link back rather than restate the critique. Units 3 and 4. OK?
-4. **Thinkers**: cut `okin` (absorbed as above)? Keep `wollstonecraft` (as an argument entry) and `de-beauvoir`? Add a thinker entry for radical feminism or care ethics (e.g. Gilligan), or Mill and Taylor Mill, or keep them inside the school entries?
-5. **Sex and gender debate**: the current dispute between gender-critical and trans-inclusive feminists bears on `sex-gender`. Options: (a) one even-handed paragraph setting out both positions, sourced; (b) a sentence noting the dispute and linking nothing further; (c) leave it out. Similarly the pornography debate in `radical-feminism`: stated neutrally, as proposed?
-6. **Applying it / contemporary society**: one shared contemporary case across the three school entries, as in Section 10 (candidates: the gender pay gap, with WGEA data; Queensland's coercive control law; parental leave), or each entry's own case? Avoid your IA2 issue as a stimulus?
-7. **Questions to explore**: hub only, or hub plus each school entry?
-8. **Drafting order**: feminist-philosophy → sex-gender → patriarchy → public-private → wollstonecraft → liberal-feminism → radical-feminism → care-ethics → de-beauvoir → social-contract-critique?
-
 ## Copyright planning
-PD (author died before 1955): Wollstonecraft, J. S. Mill, Harriet Taylor Mill. In copyright: de Beauvoir and her translators, Okin, Pateman, Gilligan, Noddings, Held, MacKinnon, Millett, Firestone, Frye, Greer: short quotations only, each discussed. SEP "Feminist Ethics", "Feminist Perspectives on …" entries for structure.
+PD (author died before 1955): Wollstonecraft, J. S. Mill, Harriet Taylor Mill. In copyright: de Beauvoir and her translators, Butler, Firestone, MacKinnon, Nussbaum, Stock, hooks, Okin, Pateman, Gilligan, Noddings, Held, MacKinnon, Millett, Firestone, Frye, Greer: short quotations only, each discussed. SEP "Feminist Ethics", "Feminist Perspectives on …" entries for structure.
