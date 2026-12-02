@@ -15,7 +15,7 @@ sources: [pateman-1988, okin-1989, sep-feminist-political-philosophy]
 
 ## The contract idea in brief
 
-In the classic theories of Thomas Hobbes and John Locke, people in a "state of nature" without government agree to set up a political authority that protects them. Political power is legitimate because, and in so far as, free and equal individuals would consent to it. In the twentieth century John Rawls gave the idea a new form: the principles of justice are those that people would choose in an "original position", behind a "veil of ignorance" that hides their own place in society. These theories are set out in [Hobbes](social-contract-hobbes), [Locke](social-contract-locke) and [Rawls's veil of ignorance](veil-of-ignorance) (Unit 4). This entry sets out two feminist critiques.
+In the classic theories of Thomas Hobbes (1588–1679) and John Locke (1632–1704), people in a "state of nature" without government agree to set up a political authority that protects them. Political power is legitimate because free and equal individuals consent, or would consent, to it. In the twentieth century John Rawls (1921–2002) gave the idea a new form: the principles of justice are those that people would choose in an "original position", behind a "veil of ignorance" that hides their own place in society. These theories are set out in [Hobbes](social-contract-hobbes), [Locke](social-contract-locke) and [Rawls's veil of ignorance](veil-of-ignorance) (Unit 4). This entry sets out two feminist critiques.
 
 <!-- version: Pateman: the sexual contract -->
 <!-- tab: The argument -->
@@ -37,9 +37,9 @@ The original pact, she writes, "is a sexual as well as a social contract": sexua
 
 ## The inconsistency she identifies
 
-According to Pateman, "With the exception of Hobbes, the classic theorists claim that women naturally lack the attributes and capacities of 'individuals'" (p. 6). So "Women are not party to the original contract … Women are the subject of the contract" (p. 6). Yet the same theorists hold that women can and must enter the *marriage* contract, which places a wife under her husband. Pateman asks: "How can beings who lack the capacities to make contracts nevertheless be supposed always to enter into this contract?" (p. 6).
+According to Pateman, "With the exception of Hobbes, the classic theorists claim that women naturally lack the attributes and capacities of 'individuals'" (p. 6). So "Women are not party to the original contract [...] Women are the subject of the contract" (p. 6). Yet the same theorists hold that women can and must enter the *marriage* contract, which places a wife under her husband. Pateman asks: "How can beings who lack the capacities to make contracts nevertheless be supposed always to enter into this contract?" (p. 6).
 
-In other words: contract theory says political power must rest on the consent of free individuals. But it denies women the standing of free individuals in politics, while using a contract (marriage) to place them under men. The freedom the social contract creates is therefore men's freedom.
+In other words: contract theory says political power must rest on the consent of free individuals. But it denies women the standing of free individuals in politics, while using a contract (marriage) to place them under men. On Pateman's account, then, the freedom the social contract creates is men's freedom.
 
 ## Standard form
 
@@ -90,22 +90,22 @@ Susan Moller Okin (1946–2004) admired Rawls's *A Theory of Justice* (1971) but
 >
 > — Susan Moller Okin, *Justice, Gender, and the Family* (1989), p. 94
 
-She quotes Jane English: "By making the parties in the original position heads of families rather than individuals, Rawls makes the family opaque to claims of justice."
+She quotes the philosopher Jane English (1947–1978): "By making the parties in the original position heads of families rather than individuals, Rawls makes the family opaque to claims of justice." (p. 94)
 
 This matters because, for Okin, the family must be just "if we are to have a just society, since it is within the family that we first come to have that sense of ourselves and our relations with others that is at the root of moral development" (p. 14).
 
 ## Standard form
 
 ```sf
-1. If the parties in the original position are heads of families, then they cannot determine questions of justice within families.
+1. If, in Rawls's theory, the parties in the original position are heads (or representatives) of families, then they cannot determine questions of justice within families.
 2. In Rawls's theory, the parties in the original position are heads (or representatives) of families.
 C. Therefore, in Rawls's theory, the parties cannot determine questions of justice within families.
 ```
 
 Dictionary:
 
-- `H = "The parties in the original position are heads of families."`
-- `F = "The parties can determine questions of justice within families."`
+- `H = "In Rawls's theory, the parties in the original position are heads (or representatives) of families."`
+- `F = "In Rawls's theory, the parties can determine questions of justice within families."`
 
 ```sf
 1. H ⊃ ~F
@@ -135,12 +135,12 @@ flowchart TD
   P2["2. Rawls's parties are heads of families"] --> C
   C --> R["Repair: put sex behind the veil and treat the family as a basic institution"]
   R --> F["Feminist critique of the family follows"]
-  O1["Pateman: the original position is an abstraction where 'nothing happens'"] -.->|objects to| R
+  O1["Pateman: the original position is an abstraction where 'nothing happens there'"] -.->|objects to| R
 ```
 
 ## Replies
 
-- **From Pateman's side.** Okin notes Pateman's view that "Rawls's original position is a logical abstraction of such rigour that nothing happens there" (*The Sexual Contract*, p. 43). If the problem lies in contract as such, extending it to the family will not help.
+- **Pateman's view, applied to Okin's repair.** Pateman holds that "Rawls' original position is a logical abstraction of such rigour that nothing happens there" (*The Sexual Contract*, p. 43), a line Okin herself cites (ch. 5, n. 37). If the problem lies in contract as such, extending it to the family will not help.
 - **From the defender of the family's privacy.** Some argue that families should be governed by love and generosity rather than by principles of justice. Okin replies that families are not just and "need to be just", because "the life chances of millions of women and children are at stake" (p. 31). See [the public/private distinction](public-private).
 
 <!-- versions-end -->
@@ -156,5 +156,6 @@ flowchart TD
 
 ## Sources
 - Pateman, C., *The Sexual Contract* (Stanford: Stanford University Press, 1988), pp. 2, 6, 43.
-- Okin, S. M., *Justice, Gender, and the Family* (New York: Basic Books, 1989), pp. 14, 31, 94, 101, 135.
+- Okin, S. M., *Justice, Gender, and the Family* (New York: Basic Books, 1989), pp. 14, 31, 94, 101, 135; ch. 5 n. 37.
+- English, J., as quoted by Okin (1989), p. 94.
 - Howard, K. B., "Feminist Political Philosophy", *Stanford Encyclopedia of Philosophy* (rev. 15 Dec 2023), §2.1 (Pateman; Okin and Rawls).
