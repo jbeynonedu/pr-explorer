@@ -1,6 +1,6 @@
 # Section 12 source packs (Feminist philosophy)
 
-Sourcing started 2 Dec 2026 (no browser: WebSearch, WebFetch, git clone). **Status: in progress**; all 14 entries remain at `briefed` until the "Still to source" list is done. Quotations in entries must be copied from these packs (or their source files), never typed from memory. In-copyright authors: short quotations only, each discussed.
+Sourced 2 Dec 2026 (WebSearch, WebFetch, git clone, and book PDFs John uploaded to chat, not committed). **All 14 entries at `sourced`**; open flags below are for Drafted or Checked. Quotations in entries must be copied from these packs (or their source files), never typed from memory. In-copyright authors: short quotations only, each discussed.
 
 | Pack | Contents | Used for |
 | --- | --- | --- |
@@ -9,20 +9,26 @@ Sourcing started 2 Dec 2026 (no browser: WebSearch, WebFetch, git clone). **Stat
 | `pd-primary-texts.md` | Wollstonecraft *Vindication* (1792); J. S. Mill *Subjection* (1869); Taylor Mill "Enfranchisement" (1851) | `wollstonecraft`, `liberal-feminism` |
 | `in-copyright-works.md` | Butler GT p. 25; Nussbaum (SSJ, ILR 1999, *Creating Capabilities*, "Professor of Parody"); hooks; Crenshaw; Frye; Hanisch; Millett; Pateman; Okin; Gilligan; Noddings; IEP Care Ethics; Stock | all |
 | `thinker-dates.md` | Dates and living authors | all |
+| `reference-works.md` | SEP: Sex and Gender (Mikkola), Liberal Feminism (Baehr), Feminist Ethics (Pascoe), Power (Allen), Political Philosophy (Howard), Sex Markets (Watson); IEP Care Ethics | structure |
 
 Reused: `sources/moral-philosophy/` (Mill dates; Kant on persons as ends for `nussbaum`).
 
 ## Flags for John (from `stimulus-extract-checks.md`)
 1. de Beauvoir extract: wrong locator ("Introduction"); last paragraph not found in any reproduction; second paragraph mixes wording.
-2. Butler extract: combines *Gender Trouble* and the 1988 *Theatre Journal* essay; "p. 25" fits a different GT sentence.
-3. MacKinnon extract: genuine; pages 381–2 are an anthology reprint's, not *Feminism Unmodified*'s.
-4. Nussbaum extract: not found in her work; likely paraphrase.
+2. Butler extract (checked in the book): all from *Gender Trouble* but from two chapters; para 2 follows the 1988 essay's wording; the last two sentences are paraphrase; "p. 25" fits a different sentence (1990 ed.).
+3. MacKinnon extract (checked in the book): a genuine published version (anthology reprint, pp. 381–2), but its wording differs from *Feminism Unmodified* (1987, pp. 32–34), which the citation names.
+4. Nussbaum extract (checked in the book): not in *Sex and Social Justice*; a summary of pp. 10–11.
 5. Foster (source 6): written before special leave was refused (10 Sept 2026).
 
-## Still to source
-- **SEP reference entries** (structure, authors): Feminist Perspectives on Sex and Gender; Feminist Ethics; Liberal Feminism; Feminist Political Philosophy; Feminist Perspectives on Power; Intersectionality; Simone de Beauvoir; Mary Wollstonecraft; Contractarianism; Feminist Perspectives on Sex Markets. (WebFetch of SEP stalled on a permission prompt on 2 Dec 2026; retry when John is present.)
-- **Book checks (John, library or Chrome):** Pateman ch. 1 "original pact" sentence; Okin quotations; Gilligan Heinz/Amy and Jake passage; Noddings p. 2 and pp. 11–12; MacKinnon book pagination; Butler GT pp. 25 and 33 (1990 ed.); Nussbaum SSJ pp. 34, 41–42; Parshley Vintage 1989 p. 267; Millett's definition of politics; one exact Stock quotation if `sex-gender` quotes her.
-- Gerber, ABC Religion & Ethics (May 2026) for the case's other side in her own words.
-- Held (2006) and Tronto (1993) for `care-ethics`; MacKinnon–Dworkin ordinance and *American Booksellers v. Hudnut* (1985) for `radical-feminism`; Greer (1970) placement.
-- Lord, The Conversation (2025) (John's source 7): check.
-- Thinker dates: second sources for Firestone, Okin, Noddings, hooks; Parshley's death date.
+## Open flags (for Drafted or Checked)
+- de Beauvoir: Parshley wording from reproductions (marxists.org, Wittig, Springer); Vintage 1989 page numbers unconfirmed. Cite Parshley 1953 pages where confirmed (Childhood p. 273), or cite by book/part/chapter.
+- Noddings: primary text not checked (pages via Wikipedia/IEP): paraphrase, or check *Caring* before quoting.
+- Millett: quote only from *Sexual Politics* itself; until then, paraphrase via Britannica.
+- Stock: no exact quotation sourced; attribute by paraphrase (WorldCat description is the publisher's).
+- Pateman's Australian connection (taught in Sydney): unsourced; omit unless sourced.
+- Greer: placement unsourced; omit unless sourced.
+- Gerber's damages and costs figures: check against the judgment before repeating.
+- Hobbes and Locke passages for `social-contract-critique`: fetch PD text (Leviathan 1651; Second Treatise 1689) at Drafted if quoted.
+- "Waves" of feminism: source the history and its limits (SEP Feminist Political Philosophy §1) at Drafted.
+- Thinker dates: second sources for Firestone, Okin, Noddings, hooks.
+- SEP authors for "Simone de Beauvoir", "Mary Wollstonecraft"; IEP "Care Ethics" author.
