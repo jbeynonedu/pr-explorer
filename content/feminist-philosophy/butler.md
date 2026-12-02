@@ -70,25 +70,25 @@ The argument is [valid](valid): premises 1 and 2 give `A ⊃ T` by hypothetical 
 <!-- tab: Applying it -->
 ## The shared case: access to single-sex spaces
 
-In *Giggle v Tickle* (see [sex and gender](sex-gender)), a women-only app excluded a transgender woman, and the Federal Court held that this was unlawful discrimination on the ground of gender identity, judged from her appearance.
+In *Giggle v Tickle* (see [sex and gender](sex-gender)), a women-only app excluded a transgender woman, and the Full Federal Court (2026) held that this was unlawful discrimination on the ground of gender identity, judged from her appearance.
 
-Butler's ideas bear on the case in several ways. Her warning that any fixed definition of "woman" excludes some people supports treating the category as open, and her attention to the policing of how bodies look connects with the Court's finding that exclusion was based on gender-related appearance. Her view that sex, too, is understood through social categories challenges the idea that "biological sex" offers a neutral line to draw. Critics reply that Butler offers critique rather than a rule: law needs categories that can be applied, and if sex is "as culturally constructed as gender", it is unclear what would justify any sex-based protection at all, including those that many women rely on.
+Butler's ideas bear on the case in several ways. Her warning that any fixed definition of "woman" excludes some people supports treating the category as open, and her attention to the policing of how bodies look connects with the Court's finding that exclusion was based on gender-related appearance. Her view that sex, too, is understood through social categories challenges the idea that biological sex offers a neutral line to draw. Critics reply that Butler offers critique rather than a rule: law needs categories that can be applied, and if sex is "as culturally constructed as gender", it is unclear what would justify any sex-based protection at all, including those that many women rely on.
 
 <!-- tab: Objections and replies -->
 ## 1. Obscurity
 
 Martha Nussbaum's review "The Professor of Parody" (*New Republic*, 1999) called Butler's writing "ponderous and obscure", arguing that it eludes criticism because it makes few definite claims.
-*Reply:* Butler answered (in the *New York Times*, March 1999) that difficult writing can be needed to challenge ordinary ways of thinking. Whatever the style, her central claims can be stated clearly, as above, and assessed.
+*Reply:* in an op-ed, "A 'Bad Writer' Bites Back" (*New York Times*, 20 March 1999), written after she had won a "Bad Writing Contest" run by the journal *Philosophy and Literature*, Butler defended difficult writing as a way of challenging ordinary ways of thinking. Whatever the style, her central claims can be stated clearly, as above, and assessed.
 
 ## 2. Politics without a programme
 
 Nussbaum also argued that Butler's focus on parody and symbolic subversion draws feminists away from practical struggles against material injustice, calling it a "hip quietism". See [Nussbaum](nussbaum).
-*Reply:* Butler's defenders argue that norms of recognition shape who receives protection in law and medicine, so changing them is practical politics.
+*Reply:* one reply is that norms of recognition shape who receives protection in law and medicine, so changing them is itself practical politics.
 
 ## 3. Bodies and sex
 
-Sex-realist critics argue that Butler confuses how we *classify* sex with what sex *is*: reproductive biology is not produced by repeated acts, and women's disadvantages often track it. See [sex and gender](sex-gender).
-*Reply:* Butler does not deny that bodies exist; she argues that we only ever grasp them through social categories, which are open to revision.
+Sex-based (gender-critical) critics argue that Butler confuses how we *classify* sex with what sex *is*: reproductive biology is not produced by repeated acts, and women's disadvantages often track it. See [sex and gender](sex-gender).
+*Reply:* on a common reading, Butler does not deny that bodies exist; her claim is that we only ever grasp them through social categories, which are open to revision. Whether that answers the objection is the point in dispute.
 
 ## 4. Agency
 
@@ -115,7 +115,7 @@ If the subject is produced by the norms it repeats, who does the subverting? Cri
 
 ## Sources
 - Butler, J., *Gender Trouble: Feminism and the Subversion of Identity* (New York: Routledge, 1999; first published 1990), pp. xxxi, 10–11, 33, 43–44, 175, 179.
-- Butler, J., "Performative Acts and Gender Constitution: An Essay in Phenomenology and Feminist Theory", *Theatre Journal* 40:4 (1988): 519–531.
+- Butler, J., "A 'Bad Writer' Bites Back", *New York Times* (20 March 1999), p. A27 (citation: UC Irvine Wellek Library Butler bibliography; context: D. G. Myers, "Bad Writing", *Weekly Standard*, 10 May 1999).
 - Mikkola, M., "Feminist Perspectives on Sex and Gender", *Stanford Encyclopedia of Philosophy* (rev. 18 Jan 2022), §3 (Butler).
 - Nussbaum, M. C., "The Professor of Parody", *The New Republic* (22 February 1999): 37–45.
 - *Giggle for Girls Pty Ltd v Tickle* [2026] FCAFC 64.
