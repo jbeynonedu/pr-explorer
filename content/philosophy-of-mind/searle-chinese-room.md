@@ -6,7 +6,7 @@ units: [2]
 section: philosophy-of-mind
 status: checked
 related: [artificial-intelligence, mind, physicalism, dualism, modus-tollens, necessary-sufficient, begging-the-question, jackson-qualia, chalmers-zombie, descartes-dualism]
-sources: [searle-1980, searle-1990, sep-chinese-room, sep-turing, bender-koller-2020]
+sources: [searle-1980, searle-1990, sep-chinese-room, bender-koller-2020]
 ---
 
 # Searle's Chinese room argument
@@ -20,7 +20,7 @@ Searle published the argument in "Minds, Brains, and Programs" (1980). He distin
 - **Weak AI:** computers are a powerful tool for studying the mind, for example for testing hypotheses about it.
 - **Strong AI:** "the appropriately programmed computer really is a mind" (Searle 1980, p. 417). On this view, a computer running the right program literally understands.
 
-Searle attacks only strong AI. The mental feature at issue is *intentionality*, the feature of mental states of being about something; understanding a story is his main example. His example was the work of Roger Schank's group at Yale, whose programs answered questions about simple stories. The argument also challenges the Turing test. Alan Turing (1912–1954) proposed in 1950 that if a computer can pass for a human in conversation, it should count as intelligent.
+Searle attacks only strong AI. The mental feature at issue is *intentionality*, the feature of mental states of being about something; understanding a story is his main example. His example was the work of Roger Schank's group at Yale, whose programs answered questions about simple stories. The argument also challenges the [Turing test](artificial-intelligence): behaving like a human in conversation would not show that a machine understands.
 
 ## The thought experiment
 
@@ -146,5 +146,4 @@ Each side has to say what understanding is, and that question is exactly what th
 - Searle, J. R. (1980), "Minds, brains, and programs", *Behavioral and Brain Sciences* 3(3): 417–457. Quotations from pp. 417–421.
 - Searle, J. R. (1990), "Is the Brain's Mind a Computer Program?", *Scientific American* 262, no. 1 (January): 26–31. Axioms on p. 27.
 - Cole, D., "The Chinese Room Argument", *Stanford Encyclopedia of Philosophy* (rev. 23 Oct 2024).
-- Hodges, A., "Alan Turing", *Stanford Encyclopedia of Philosophy* (dates only).
 - Bender, E. M. & Koller, A. (2020), "Climbing towards NLU: On Meaning, Form, and Understanding in the Age of Data", *Proceedings of ACL 2020*, pp. 5185–5198.
