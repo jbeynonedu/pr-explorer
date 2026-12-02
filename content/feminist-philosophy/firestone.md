@@ -28,17 +28,17 @@ Firestone insists that these facts cannot be wished away: "These biological cont
 
 ## 3. Biology is not destiny
 
-But a cause in biology is not a justification, and biology can be changed: new reproductive technology could free women from its demands. Firestone warns that technology alone guarantees nothing: "the new technology, especially fertility control, may be used against them to reinforce the entrenched system of exploitation" unless women themselves control it.
+But a cause in biology is not a justification, and biology can be changed: new reproductive technology could free women from its demands. Firestone warns that technology alone guarantees nothing: "the new technology, especially fertility control, may be used against them to reinforce the entrenched system of exploitation". For this reason her remedy is not technology as such but "the seizure of control of reproduction" by women.
 
 ## 4. The end of the sex distinction
 
 Her goal is more radical than equality between the sexes:
 
-> so the end goal of feminist revolution must be, unlike that of the first feminist movement, not just the elimination of male privilege but of the sex distinction itself: genital differences between human beings would no longer matter culturally.
+> [...] so the end goal of feminist revolution must be, unlike that of the first feminist movement, not just the elimination of male privilege but of the sex distinction itself: genital differences between human beings would no longer matter culturally.
 >
 > — Shulamith Firestone, *The Dialectic of Sex* (1970), ch. 1
 
-In other words: the first feminists wanted women to have what men had. Firestone wants a society in which being male or female makes no social difference at all, so that "The tyranny of the biological family would be broken."
+In other words: the first feminists wanted women to have what men had. Firestone wants a society in which being male or female makes no social difference at all. In that society, with childbearing no longer tied to women's bodies and labour ended by new technology, "The tyranny of the biological family would be broken."
 
 <!-- tab: The argument -->
 ## An argument by analogy
@@ -57,15 +57,15 @@ This argument is inductive, so it is judged as [strong or weak](strong-weak), no
 <!-- tab: Applying it -->
 ## The shared case: access to single-sex spaces
 
-In *Giggle v Tickle* (see [sex and gender](sex-gender)), a women-only app excluded a transgender woman, and the Federal Court held this to be unlawful discrimination.
+In *Giggle v Tickle* (see [sex and gender](sex-gender)), a women-only app excluded a transgender woman, and the Full Federal Court (2026) held this to be unlawful discrimination.
 
-Firestone's ideas point in different directions here. Her analysis is founded on sex: women form a class because of their place in reproduction, and their subordination has a biological basis that "cannot be covered over". That supports treating sex as a real and relevant category. Yet her goal is a society in which "genital differences between human beings would no longer matter culturally", a society in which, arguably, sex-based spaces would have no point. How her view applies to the present, before such a society exists, depends on whether one emphasises her diagnosis or her goal.
+Firestone's ideas point in different directions here. Her analysis is founded on sex: women form a class because of their place in reproduction, and the biological facts of the family, she insists, "cannot be covered over with anthropological sophistries". That supports treating sex as a real and relevant category. Yet her goal is a society in which "genital differences between human beings would no longer matter culturally", a society in which, arguably, sex-based spaces would have no point. How her view applies to the present, before such a society exists, depends on whether one emphasises her diagnosis or her goal.
 
 <!-- tab: Objections and replies -->
 ## 1. Too much biology
 
-Many feminists argued that women's subordination is social, not biological (see [de Beauvoir](de-beauvoir)). Firestone seems to concede to her opponents that the origin lies in nature.
-*Reply:* Firestone holds that a biological origin does not make subordination natural or just; her point is that the remedy must reach biology too.
+Critics argue that women's subordination is social, not biological (compare [de Beauvoir](de-beauvoir)). Firestone seems to concede to her opponents that the origin lies in nature.
+*Reply:* Firestone holds that a biological origin does not justify subordination: "we can no longer justify the maintenance of a discriminatory sex class system on grounds of its origins in nature". Her point is that the remedy must reach biology too.
 
 ## 2. Faith in technology
 
@@ -74,7 +74,8 @@ Her remedy depends on technologies (such as artificial reproduction) that did no
 
 ## 3. The analogy with class
 
-Marx's theory of class revolution is itself disputed, and the sexes differ from economic classes in obvious ways: men and women live together in families, and neither sex can be abolished. See the evaluation tab.
+Marx's theory of class revolution is itself disputed, and the sexes differ from economic classes in obvious ways: men and women live together in families, and a sex cannot simply cease to exist in the way an owning class might.
+*Reply:* Firestone does not propose to abolish either sex, only the cultural significance of the distinction between them. The critic must show that the remaining differences are relevant to her conclusion. See the evaluation tab.
 
 ## 4. Too sweeping
 
@@ -101,6 +102,7 @@ One objection is that the vision of ending the biological family and the sex dis
 [Radical feminism](radical-feminism) · [Feminist philosophy](feminist-philosophy) · [Patriarchy and oppression](patriarchy) · [Sex and gender](sex-gender) · [The public/private distinction](public-private) · [Argument by analogy](analogy) · [Faulty analogy](faulty-analogy) · [Strong and weak arguments](strong-weak) · [Catharine MacKinnon](mackinnon)
 
 ## Sources
-- Firestone, S., *The Dialectic of Sex: The Case for Feminist Revolution* (New York: William Morrow, 1970), ch. 1. Quoted from the transcription of ch. 1 at marxists.org (London: Women's Press, 1979 edition), compared with John's 2027 stimulus (1970 edition, pp. 8–11).
+- Firestone, S., *The Dialectic of Sex: The Case for Feminist Revolution* (New York: William Morrow, 1970), ch. 1. Quoted from the transcription of ch. 1 at marxists.org (London: Women's Press, 1979 edition), compared with the 1970 edition, pp. 8–11.
 - Hanisch, C., introduction (2006) to "The Personal Is Political" (Firestone and Anne Koedt as editors of *Notes from the Second Year*).
+- Sandford, S., "Shulamith Firestone, 1945–2012", *Radical Philosophy* 176 (Nov/Dec 2012) (dates; New York Radical Women, Redstockings, New York Radical Feminists).
 - *Giggle for Girls Pty Ltd v Tickle* [2026] FCAFC 64.
