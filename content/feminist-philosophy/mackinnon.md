@@ -74,24 +74,24 @@ Dictionary:
 C. M
 ```
 
-The form is valid: when both conditionals share the consequent M, the conclusion is M alone. MacKinnon's own summary is that the difference approach "merely provides two ways for the law to hold women to a male standard and call that sex equality" (p. 34). The argument is sound only if all three premises are true. Premises 1 and 2 carry most of the weight: does treating women "the same" really mean adopting a male standard, rather than a human one? And is the "special protection" standard really defined by distance from men? Premise 3 is a description of how law has framed the question; the dominance approach is MacKinnon's way of escaping the dilemma by rejecting that framing.
+The form is valid: when both conditionals share the consequent M, the dilemma's conclusion `M ∨ M` is equivalent to M alone. MacKinnon's own summary is that the sameness/difference approach "provides two ways for the law to hold women to a male standard and call that sex equality" (p. 34). The argument is sound only if all three premises are true. Premises 1 and 2 carry most of the weight: does treating women "the same" really mean adopting a male standard, rather than a human one? And is the "special protection" standard really defined by distance from men? Premise 3 is a description of how law has framed the question; the dominance approach is MacKinnon's way of escaping the dilemma by rejecting that framing.
 
 <!-- tab: Applying it -->
 ## The shared case: access to single-sex spaces
 
 In *Giggle v Tickle* (see [sex and gender](sex-gender)), a women-only app excluded a transgender woman. The Full Federal Court (2026) held this to be direct discrimination on the ground of gender identity, and rejected the argument that the app was a lawful "special measure" for women.
 
-MacKinnon's framework changes the question one asks. Instead of asking whether two people are "the same" or "different", the dominance approach asks which policy addresses the subordination of women, and who is subordinated by each alternative. Applied to single-sex spaces, that question can be pressed by both sides. Defenders of sex-based services point to women who have experienced male violence and may feel less safe if a male-bodied person is present. Others point out that male violence "is targeted at all women including trans women", and that exclusion based on how a person looks is itself a form of the policing of women's appearance. A MacKinnon-style critic might also ask whether the law's framing of the case (same or different, special measure or not) is itself the "difference" approach she criticises. What her approach would conclude depends on the evidence about who is subordinated, and how.
+MacKinnon's framework changes the question one asks. Instead of asking whether two people are "the same" or "different", the dominance approach asks which policy addresses the subordination of women, and who is subordinated by each alternative. Applied to single-sex spaces, that question can be pressed by both sides. Defenders of sex-based services point to women who have experienced male violence and may feel less safe if a "male-bodied person" is present (the Fawcett Society's wording). Others, including the Fawcett Society, point out that male violence "is targeted at all women including trans women", and that exclusion based on how a person looks is itself a form of the policing of women's appearance. A MacKinnon-style critic might also ask whether the law's framing of the case (same or different, special measure or not) is itself the "difference" approach she criticises. What her approach would conclude depends on the evidence about who is subordinated, and how.
 
 <!-- tab: Objections and replies -->
 ## 1. Is all inequality dominance?
 
-Critics, including Wendy Brown and Judith Butler, argue that MacKinnon's model of power is too simple: a two-sided ("dyadic") relation of male dominance and female subordination, which cannot capture the many lines along which power runs (race, class, sexuality).
-*Reply:* MacKinnon does not treat sex as the only system of dominance: she models her approach on the courts' understanding of racial injustice as "fundamentally a matter of white supremacy" (p. 42), and holds that sex-based dominance is systematic in the same way.
+Intersectional critics argue that MacKinnon's model of power is too simple: a two-sided relation of male dominance and female subordination, which cannot capture how race, class and sexuality shape women's lives.
+*Reply:* MacKinnon does not treat sex as the only system of dominance: she models her approach on the courts' understanding of racial injustice as "fundamentally a matter of white supremacy" (p. 42). Whether her approach can capture how several systems combine in one person's life is the point in dispute.
 
 ## 2. Women's agency
 
-Critics argue that MacKinnon's account denies women's political agency and presents them as helpless victims, especially in sexuality.
+Critics, including Wendy Brown and Judith Butler, argue that MacKinnon's account denies women's political agency and presents them as helpless victims, especially in sexuality.
 *Reply:* MacKinnon's stated aim is the opposite: the dominance approach "proposes to expose that which women have had little choice but to be confined to, in order to change it" (p. 40). Whether her analysis leaves enough room for women's own choices is the point in dispute.
 
 ## 3. Pornography and speech

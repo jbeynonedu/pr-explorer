@@ -37,8 +37,6 @@ Her central premise is that virtue requires reason:
 >
 > — *Vindication*, ch. II
 
-Reason may not be the whole of her account of virtue. The *Stanford Encyclopedia of Philosophy* notes a passage in which she calls "the heart", not the faculty of reason, "the source of all real dignity, honour, virtue, and every noble quality of mind". Her argument for women's education, though, rests on the link between virtue and reason.
-
 And she locates the cause of women's apparent weakness in their upbringing:
 
 > One cause of this barren blooming I attribute to a false system of education, gathered from the books written on this subject by men, who, considering females rather as women than human creatures, have been more anxious to make them alluring mistresses than rational wives [...]
@@ -73,7 +71,7 @@ The argument is [valid](valid): premises 1 and 2 give `V ⊃ E` by [hypothetical
 
 ```sf
 1. Women are brought up from childhood to value beauty, charm and sensibility rather than understanding.
-2. Other groups given a similarly superficial education, sent into the world before their minds are stored with knowledge, show the same weakness of understanding, whatever their sex.
+2. Another group given a similarly superficial education (soldiers, sent into the world before their minds are stored with knowledge) shows the same weakness of understanding, though they are men.
 C. Therefore, women's apparent weakness of understanding is (probably) caused by their education, not their nature.
 ```
 
@@ -100,7 +98,7 @@ flowchart TD
 **1. Nature, not education.** Wollstonecraft's opponents argued that "the two sexes, in the acquirement of virtue, ought to aim at attaining a very different character" (ch. II).
 *Reply:* her comparison with soldiers is meant to show that the faults blamed on women's nature appear wherever the same upbringing does. John Stuart Mill (1806–1873) later pressed the point that no one can know women's nature while it is shaped by their subordination: "What is now called the nature of women is an eminently artificial thing" (*The Subjection of Women*, 1869, ch. I; see [liberal feminism](liberal-feminism)).
 
-**2. A male standard.** Later feminists have asked whether Wollstonecraft's ideal of the independent, reasoning individual is itself modelled on men. Neither of the following writers is discussing Wollstonecraft, but their critiques can be applied to her. Catharine MacKinnon argues that asking women to be "the same as men" makes manhood the measure, so that women are judged by their "proximity to his measure" ([MacKinnon](mackinnon), *Feminism Unmodified*, 1987, pp. 33–34). Carol Gilligan argues that psychology "implicitly adopt[ed] the male life as the norm" ([ethics of care](care-ethics)).
+**2. A male standard.** Later feminists have asked whether Wollstonecraft's ideal of the independent, reasoning individual is itself modelled on men. Neither of the following writers is discussing Wollstonecraft, but their critiques can be applied to her. Catharine MacKinnon argues that asking women to be "the same as men" makes manhood the measure, so that women are judged by their "proximity to his measure" ([MacKinnon](mackinnon), *Feminism Unmodified*, 1987, pp. 33–34). Carol Gilligan argues that psychological theorists, "Implicitly adopting the male life as the norm", have tried to fit women to a masculine pattern ([ethics of care](care-ethics)).
 *Reply:* Wollstonecraft can answer that reason and virtue are human, not male, capacities: her aim is "a character as a human being, regardless of the distinction of sex". Whether reason and independence are neutral ideals, or ideals shaped by men's lives, is still disputed.
 
 **3. Too narrow.** Wollstonecraft says that she pays "particular attention to those in the middle class" (Introduction), and much of her argument concerns their education and marriage. Critics in the intersectional tradition ask how far an analysis built on one group's experience applies to women of other classes and races (see [feminist philosophy](feminist-philosophy)).

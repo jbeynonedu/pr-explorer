@@ -24,7 +24,7 @@ Carole Pateman argues that "Standard accounts of social contract theory do not d
 
 ## "The personal is political"
 
-The slogan "the personal is political" sums up the critique. It became widely known through a 1969 paper by the American activist Carol Hanisch, published under that title in 1970. Hanisch herself said the editors chose the title. Her paper defended women's consciousness-raising groups, in which women found that problems they had thought were private were shared: "personal problems are political problems."
+The slogan "the personal is political" sums up the critique. It became widely known through a 1969 paper by the activist Carol Hanisch, published under that title in 1970. Hanisch herself said the editors chose the title. Writing about women's groups, she observed: "One of the first things we discover in these groups is that personal problems are political problems."
 
 ## Replies
 

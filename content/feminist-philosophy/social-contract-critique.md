@@ -15,7 +15,7 @@ sources: [pateman-1988, okin-1989, sep-feminist-political-philosophy]
 
 ## The contract idea in brief
 
-In the classic theories of Thomas Hobbes (1588–1679) and John Locke (1632–1704), people in a "state of nature" without government agree to set up a political authority that protects them. Political power is legitimate because free and equal individuals consent, or would consent, to it. In the twentieth century John Rawls (1921–2002) gave the idea a new form: the principles of justice are those that people would choose in an "original position", behind a "veil of ignorance" that hides their own place in society. These theories are set out in [Hobbes](social-contract-hobbes), [Locke](social-contract-locke) and [Rawls's veil of ignorance](veil-of-ignorance) (Unit 4). This entry sets out two feminist critiques.
+In the classic theories of Thomas Hobbes (1588–1679) and John Locke (1632–1704), people in a "state of nature" without government agree to set up a political authority that protects them. Political power is legitimate because free and equal individuals consent, or would consent, to it. In the twentieth century John Rawls (1921–2002) gave the idea a new form: the principles of justice are those that people would choose in an "original position", behind a "veil of ignorance" that hides their own place in society. These theories are set out in [Hobbes](social-contract-hobbes), [Locke](social-contract-locke) and [Rawls's veil of ignorance](veil-of-ignorance). This entry sets out two feminist critiques.
 
 <!-- version: Pateman: the sexual contract -->
 <!-- tab: The argument -->
@@ -71,7 +71,7 @@ flowchart TD
   P1["Classic theorists deny women the capacities of 'individuals'"] --> X["2. Women are excluded as parties, yet placed under men by the marriage contract"]
   P2["Marriage contract places wives under husbands"] --> X
   X --> C["C. Civil freedom is men's freedom (a sexual contract lies beneath the social contract)"]
-  R1["Reply: Hobbes held women naturally free and equal"] -.->|limits| P1
+  R1["Reply: Pateman excepts Hobbes from this claim"] -.->|limits| P1
   R2["Reply: the theory can be extended to women"] -.->|objects to| C
 ```
 
@@ -84,7 +84,7 @@ flowchart TD
 <!-- tab: The argument -->
 ## Okin's claim
 
-Susan Moller Okin (1946–2004) admired Rawls's *A Theory of Justice* (1971) but argued that it did not apply its principles to the family. In Rawls's original position, the parties are heads of households:
+Susan Moller Okin (1946–2004) built on Rawls's *A Theory of Justice* (1971) but argued that it did not apply its principles to the family. In Rawls's original position, the parties are heads of households:
 
 > But since those in the original position are the heads or representatives of families, they are not in a position to determine questions of justice within families.
 >

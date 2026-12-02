@@ -41,7 +41,7 @@ This is [modus ponens](modus-ponens), so it is [valid](valid). Much early libera
 
 ## Nature or upbringing?
 
-[Mary Wollstonecraft](wollstonecraft) argued in 1792 that women's apparent weakness came from "a false system of education". John Stuart Mill (1806–1873) made the same point in *The Subjection of Women* (1869):
+[Mary Wollstonecraft](wollstonecraft) (1759–1797) argued in 1792 that women's apparent weakness came from "a false system of education". John Stuart Mill (1806–1873) made the same point in *The Subjection of Women* (1869):
 
 > What is now called the nature of women is an eminently artificial thing—the result of forced repression in some directions, unnatural stimulation in others.
 >
@@ -52,13 +52,13 @@ In other words: we cannot tell what women are capable of by observing women whos
 <!-- tab: Versions -->
 ## Classical liberal feminism
 
-Today's classical-liberal feminists see themselves as heirs to Wollstonecraft and to John Stuart Mill and Harriet Taylor Mill. Mill opens *The Subjection of Women* with his thesis:
+Today's classical-liberal feminists see themselves as heirs to Wollstonecraft and to John Stuart Mill and Harriet Taylor Mill (1807–1858). Mill opens *The Subjection of Women* with his thesis:
 
 > That the principle which regulates the existing social relations between the two sexes—the legal subordination of one sex to the other—is wrong in itself, and now one of the chief hindrances to human improvement; and that it ought to be replaced by a principle of perfect equality, admitting no power or privilege on the one side, nor disability on the other.
 >
 > — Mill, *The Subjection of Women*, ch. I
 
-Harriet Taylor Mill (1807–1858) had argued in "Enfranchisement of Women" (1851) that no group has the right to decide for another what its proper sphere is: women's capacities can be discovered only through "complete liberty of choice".
+Harriet Taylor Mill had argued in "Enfranchisement of Women" (1851) that no group has the right to decide for another what its proper sphere is: women's capacities can be discovered only through "complete liberty of choice".
 
 Today's classical-liberal feminists, sometimes called *equity feminists*, hold that feminism's political task is to secure women's rights against coercion, and that in countries such as the United States this task has largely been achieved. They attribute remaining differences in outcomes mainly to women's own choices and oppose special legal protections for women.
 
@@ -69,7 +69,7 @@ Egalitarian-liberal feminists argue that equal rights on paper are not enough: w
 - **Susan Moller Okin (1946–2004)** argued that justice must reach into the family. In *Justice, Gender, and the Family* (1989) she wrote that families "need to be just, too, if they are to be the first schools of moral development, the places where we first learn to develop a sense of justice" (p. 31). See [the public/private distinction](public-private) and [feminist critique of the social contract](social-contract-critique).
 - **[Martha Nussbaum](nussbaum)** argues that justice should be measured by what each person is actually able to do and to be (her *capabilities approach*), and that liberalism is right to treat each person as an end, "rather than as a means to the ends of others" (*Sex and Social Justice*, 1999, p. 10).
 
-Egalitarian-liberal feminists often draw on [Kantian ethics](kantian-ethics) and its idea of persons as ends. Mill, by contrast, was a utilitarian (see [utilitarianism](utilitarianism)).
+Some egalitarian-liberal feminists, Nussbaum among them, draw on [Kantian ethics](kantian-ethics) and its idea of persons as ends. Mill, by contrast, was a utilitarian (see [utilitarianism](utilitarianism)).
 
 <!-- tab: Applying it -->
 ## A decision procedure
@@ -95,7 +95,7 @@ Care ethicists such as Virginia Held and Eva Feder Kittay argue that liberalism 
 
 ## 3. Ideal theory and distribution
 
-Critics such as Iris Marion Young (1949–2006) and Charles W. Mills (1951–2021) argue that egalitarian-liberal feminism focuses too narrowly on distributing goods and on ideal theories of justice, and too little on the actual structures of domination.
+Critics such as Iris Marion Young (1949–2006) and Charles W. Mills (1951–2021) criticise liberal theories of justice, on which egalitarian-liberal feminists build: Young for focusing too narrowly on distributing goods, Mills for relying on ideal theory rather than on actual structures of domination.
 *Reply:* Nussbaum's capabilities approach is designed to look at what people can actually do in their real circumstances, not only at their share of resources.
 
 ## 4. Against equity feminism
@@ -117,7 +117,7 @@ Egalitarian feminists argue that the classical-liberal view underestimates conti
 ## Sources
 - Baehr, A. R., "Liberal Feminism", *Stanford Encyclopedia of Philosophy* (rev. 31 Dec 2020) (egalitarian and classical versions; equity feminism; critics).
 - Mill, J. S., *The Subjection of Women* (1869), ch. I (Standard Ebooks).
-- Taylor Mill, H., "Enfranchisement of Women", *Westminster and Foreign Quarterly Review* 55 (July 1851): 289–311 (Project Gutenberg #73404).
+- Taylor Mill, H., "Enfranchisement of Women", *Westminster and Foreign Quarterly Review* 55 (July 1851): 289–311 (Project Gutenberg #73404; wording checked against the utilitarianism.net transcription).
 - Wollstonecraft, M., *A Vindication of the Rights of Woman* (1792), Introduction.
 - Okin, S. M., *Justice, Gender, and the Family* (New York: Basic Books, 1989), pp. 31, 175.
 - Nussbaum, M. C., *Sex and Social Justice* (New York: Oxford University Press, 1999), pp. 10, 41.

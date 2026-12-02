@@ -38,7 +38,7 @@ In other words, each wire on its own (a dress code, a pay gap, an expectation ab
 
 ## Sources
 - Frye, M., "Oppression", in *The Politics of Reality: Essays in Feminist Theory* (Trumansburg, NY: Crossing Press, 1983), pp. 1–16; birdcage pp. 4–5.
-- Pateman, C., *The Sexual Contract* (Stanford: Stanford University Press, 1988), pp. 2–3.
+- Pateman, C., *The Sexual Contract* (Stanford: Stanford University Press, 1988), p. 3.
 - hooks, b., *Feminism Is for Everybody* (Cambridge, MA: South End Press, 2000), Introduction and ch. 1.
 - Allen, A., "Feminist Perspectives on Power", *Stanford Encyclopedia of Philosophy* (rev. 28 Oct 2021) (Frye; MacKinnon; Young).
 - Baehr, A. R., "Liberal Feminism", *Stanford Encyclopedia of Philosophy* (rev. 31 Dec 2020), §2.2 (outcomes attributed to preferences).

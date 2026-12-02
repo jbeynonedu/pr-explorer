@@ -82,11 +82,11 @@ One might object that Beauvoir understates the role of biological differences in
 ## 2. Freedom or constraint?
 
 If woman is made by her situation, how free is she? Existentialism stresses freedom; Beauvoir's analysis shows how constrained women's choices have been. One may ask whether the two fit together.
-*Reply:* on Beauvoir's view, as Megan Burke summarises it, freedom "is constrained, though never determined, by our situation" (SEP, §2). Oppression restricts a free being's possibilities without removing her freedom (compare [free will](free-will)).
+*Reply:* on Beauvoir's view, as Megan Burke summarises it, freedom "is constrained, though never determined, by our situation". Oppression restricts a free being's possibilities without removing her freedom (compare [free will](free-will)).
 
 ## 3. Whose situation?
 
-An intersectional objection is that she generalises from a white, bourgeois perspective, and that her treatment of race in the book is "vexed" (Burke, SEP, §7).
+An intersectional objection is that she generalises from a white, bourgeois perspective, and that her treatment of race in the book is "vexed", as Burke puts it.
 *Reply:* her method, examining situations rather than essences, invites attention to differences between women's situations.
 
 ## 4. Does "becoming" have an end?

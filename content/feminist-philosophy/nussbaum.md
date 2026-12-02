@@ -36,9 +36,9 @@ Why not simply ask women what they want? Because preferences adjust to circumsta
 
 ## 4. Universal capabilities
 
-Nussbaum proposes a list of central human capabilities. Politics, she argues, should get "as many people as possible into a state of capability to function" (p. 42), and "moving all citizens above a basic threshold of capability should be taken as a central social goal" (p. 43). They include life, bodily health, bodily integrity, the use of the senses, imagination and thought, emotions, practical reason, affiliation, and control over one's environment. For example:
+Nussbaum proposes a list of central human capabilities. Politics, she argues, should get "as many people as possible into a state of capability to function" (p. 42), and "moving all citizens above a basic threshold of capability should be taken as a central social goal" (p. 43). The capabilities include life, bodily health, bodily integrity, the use of the senses, imagination and thought, emotions, practical reason, affiliation, and control over one's environment. For example:
 
-> Bodily integrity. Being able to move freely from place to place; being able to be secure against violent assault, including sexual assault, marital rape, and domestic violence
+> Bodily integrity. Being able to move freely from place to place; being able to be secure against violent assault, including sexual assault, marital rape, and domestic violence [...]
 >
 > — *Sex and Social Justice*, p. 41
 

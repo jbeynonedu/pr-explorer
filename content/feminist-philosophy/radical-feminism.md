@@ -11,7 +11,7 @@ sources: [sep-feminist-power, sep-feminist-political-philosophy, sep-sex-markets
 
 # Radical feminism
 
-**Radical feminism holds that male dominance is a basic, pervasive social structure, which shapes not only law and work but also the family, sexuality and culture. Because the structure runs so deep, equal legal rights leave it in place; ending women's subordination requires changing social life at its roots.** "Radical" comes from the Latin *radix*, root.
+**Radical feminism holds that male dominance is a basic, pervasive social structure, which shapes not only law and work but also the family, sexuality and culture. Because the structure runs so deep, equal legal rights leave it in place; ending women's subordination requires changing social life at its roots.**
 
 Radical feminism emerged from the women's liberation movement of the late 1960s and 1970s. Its key texts include *Sexual Politics* (1970) by Kate Millett (1934–2017), *The Dialectic of Sex* (1970) by [Shulamith Firestone](firestone) (1945–2012), and [Catharine MacKinnon](mackinnon)'s work on law and sexuality, beginning with *Sexual Harassment of Working Women* (1979).
 
@@ -75,7 +75,7 @@ Radical feminism asks: does this practice express or sustain the subordination o
 
 In *Giggle v Tickle* (see [sex and gender](sex-gender)), the Full Federal Court (2026) held that excluding a transgender woman from a women-only app was direct discrimination on the ground of gender identity.
 
-Radical-feminist ideas can be pressed in more than one direction here. Its analysis of women as a class subordinated through their sexed bodies, and its attention to male violence and to spaces where women organise apart from men, support the case for sex-based spaces. But its account of gender as produced by domination, and Firestone's goal of a society in which sex differences "would no longer matter culturally", raise the question of whether drawing firm lines by sex sustains the very distinction radical feminism wants to undo. How the theory applies depends on which of these ideas is treated as basic, and on the evidence about who is harmed by each policy.
+Radical-feminist ideas can be pressed in more than one direction here. The radical-feminist analysis of women as a class subordinated through their sexed bodies, and its attention to male violence and to spaces where women organise apart from men, support the case for sex-based spaces. But its account of gender as produced by domination, and Firestone's goal of a society in which sex differences "would no longer matter culturally", raise the question of whether drawing firm lines by sex sustains the very distinction radical feminism wants to undo. How the theory applies depends on which of these ideas is treated as basic, and on the evidence about who is harmed by each policy.
 
 <!-- tab: Objections and replies -->
 ## 1. Universalising women's experience
@@ -117,5 +117,6 @@ Firestone's analysis grants biology a large role in the origins of women's subor
 - Firestone, S., *The Dialectic of Sex: The Case for Feminist Revolution* (1970), ch. 1.
 - MacKinnon, C. A., *Feminism Unmodified* (Cambridge, MA: Harvard University Press, 1987), ch. 2, pp. 32–45.
 - MacKinnon, C. A., *Sexual Harassment of Working Women: A Case of Sex Discrimination* (New Haven: Yale University Press, 1979).
+- *American Booksellers Ass'n v. Hudnut*, 598 F. Supp. 1316 (S.D. Ind. 1984); 771 F.2d 323 (7th Cir. 1985).
 - Minneapolis ordinance and veto: MNopedia (Minnesota Historical Society), "Minneapolis Anti-pornography Ordinance".
 - *Encyclopaedia Britannica*, "Kate Millett" (*Sexual Politics*, 1970).

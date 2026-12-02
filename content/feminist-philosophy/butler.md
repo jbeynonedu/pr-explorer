@@ -6,7 +6,7 @@ units: [3]
 section: feminist-philosophy
 status: drafted
 related: [feminist-philosophy, sex-gender, de-beauvoir, nussbaum, radical-feminism, liberal-feminism, modus-ponens, hypothetical-syllogism, valid, sound]
-sources: [butler-1999, butler-1988, sep-feminism-gender, nussbaum-1999b, case-single-sex-spaces]
+sources: [butler-1999, sep-feminism-gender, nussbaum-1999b, case-single-sex-spaces]
 ---
 
 # Judith Butler
@@ -93,7 +93,7 @@ Sex-based (gender-critical) critics argue that Butler confuses how we *classify*
 ## 4. Agency
 
 If the subject is produced by the norms it repeats, who does the subverting? Critics argue that the theory leaves too little room for agency.
-*Reply:* Butler holds that agency lies in the variation that repetition allows, not in a subject standing outside norms.
+*Reply:* Butler holds that agency lies in the variation that repetition allows, not in a subject standing outside norms: "'agency,' then, is to be located within the possibility of a variation on that repetition" (p. 185).
 
 <!-- tab: Evaluating it -->
 ## How to evaluate Butler's argument
@@ -114,7 +114,7 @@ If the subject is produced by the norms it repeats, who does the subverting? Cri
 [Feminist philosophy](feminist-philosophy) · [Sex and gender](sex-gender) · [Simone de Beauvoir](de-beauvoir) · [Martha Nussbaum](nussbaum) · [Radical feminism](radical-feminism) · [Liberal feminism](liberal-feminism) · [Hypothetical syllogism](hypothetical-syllogism) · [Modus ponens](modus-ponens)
 
 ## Sources
-- Butler, J., *Gender Trouble: Feminism and the Subversion of Identity* (New York: Routledge, 1999; first published 1990), pp. xxxi, 10–11, 33, 43–44, 175, 179.
+- Butler, J., *Gender Trouble: Feminism and the Subversion of Identity* (New York: Routledge, 1999; first published 1990), pp. xxxi, 10–11, 33, 43–44, 175, 179, 185.
 - Butler, J., "A 'Bad Writer' Bites Back", *New York Times* (20 March 1999), p. A27 (citation: UC Irvine Wellek Library Butler bibliography; context: D. G. Myers, "Bad Writing", *Weekly Standard*, 10 May 1999).
 - Mikkola, M., "Feminist Perspectives on Sex and Gender", *Stanford Encyclopedia of Philosophy* (rev. 18 Jan 2022), §3 (Butler).
 - Nussbaum, M. C., "The Professor of Parody", *The New Republic* (22 February 1999): 37–45.

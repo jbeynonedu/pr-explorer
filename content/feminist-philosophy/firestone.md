@@ -18,7 +18,7 @@ Quotations are from chapter 1 of *The Dialectic of Sex*. Wording differs slightl
 <!-- tab: Key ideas -->
 ## 1. Sex class
 
-Firestone adapted Karl Marx's analysis of economic class to the relation between the sexes. Just as workers and owners form classes defined by their place in production, women and men form classes defined by their place in reproduction. She opens: "Sex class is so deep as to be invisible."
+Firestone adapted Karl Marx's (1818–1883) analysis of economic class to the relation between the sexes. Just as workers and owners form classes defined by their place in production, women and men form classes defined by their place in reproduction. She opens: "Sex class is so deep as to be invisible."
 
 ## 2. The biological family
 
