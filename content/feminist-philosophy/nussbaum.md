@@ -116,5 +116,5 @@ From the other side, radical feminists argue that a liberal framework of individ
 - Nussbaum, M. C., "Women and equality: The capabilities approach", *International Labour Review* 138:3 (1999): 227–245.
 - Nussbaum, M. C., "The Professor of Parody", *The New Republic* (22 February 1999): 37–45.
 - Baehr, A. R., "Liberal Feminism", *Stanford Encyclopedia of Philosophy* (rev. 31 Dec 2020), §1 (Nussbaum as an egalitarian-liberal feminist).
-- Robeyns, I. and Byskov, M. F., "The Capability Approach", *Stanford Encyclopedia of Philosophy* (archived versions) (principles; Sen's disagreement over a list).
+- "The Capability Approach", *Stanford Encyclopedia of Philosophy* (archived versions) (principles; Sen's disagreement over a list).
 - *Giggle for Girls Pty Ltd v Tickle* [2026] FCAFC 64.

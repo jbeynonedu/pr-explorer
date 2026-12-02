@@ -38,7 +38,7 @@ Reused: `sources/moral-philosophy/` (Mill dates; Kant on persons as ends for `nu
 - `radical-feminism`: "Gayle Rubin" (SEP summary gave "Gail"); confirm spelling. Millett described via Britannica only.
 - `butler`: Butler's NYT reply (20 March 1999) known only from secondary sources; the "defenders" reply in objection 2 is unsourced framing.
 - `de-beauvoir`: Parshley quotations from reproductions; Book One ch. 1 "body is a situation" sentence from a Springer chapter quoting Parshley 1987 (Penguin) p. 66.
-- `nussbaum`: Sen's disagreement over the list from Wikipedia ("Creating Capabilities"); SEP Capability Approach authors from memory of the entry, confirm (Robeyns and Byskov).
+- `nussbaum`: Sen's disagreement over the list from Wikipedia ("Creating Capabilities"); SEP Capability Approach author not recorded; add from the entry.
 - `sex-gender`: Byrne/Stock "adult human female" from SEP summary and John's 2026 unit notes; no exact Stock quotation.
 - `liberal-feminism`, `care-ethics`, objections: critics named from SEP summaries (Young, Mills, Held, Kittay, Card); check wording against the SEP text.
 - `social-contract-critique`: forward links to `social-contract-hobbes`, `social-contract-locke`, `veil-of-ignorance` (Section 13, not yet written).
