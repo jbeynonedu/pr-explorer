@@ -37,7 +37,7 @@ Dictionary:
 C. E
 ```
 
-This is [modus ponens](modus-ponens), so it is [valid](valid). Early liberal feminists spent most of their effort defending premise 2 against the claim that women's minds are weaker by nature.
+This is [modus ponens](modus-ponens), so it is [valid](valid). Much early liberal-feminist writing defends premise 2 against the claim that women's minds are weaker by nature.
 
 ## Nature or upbringing?
 
@@ -52,7 +52,7 @@ In other words: we cannot tell what women are capable of by observing women whos
 <!-- tab: Versions -->
 ## Classical liberal feminism
 
-Mill opens *The Subjection of Women* with his thesis:
+Today's classical-liberal feminists see themselves as heirs to Wollstonecraft and to John Stuart Mill and Harriet Taylor Mill. Mill opens *The Subjection of Women* with his thesis:
 
 > That the principle which regulates the existing social relations between the two sexes—the legal subordination of one sex to the other—is wrong in itself, and now one of the chief hindrances to human improvement; and that it ought to be replaced by a principle of perfect equality, admitting no power or privilege on the one side, nor disability on the other.
 >
@@ -69,7 +69,7 @@ Egalitarian-liberal feminists argue that equal rights on paper are not enough: w
 - **Susan Moller Okin (1946–2004)** argued that justice must reach into the family. In *Justice, Gender, and the Family* (1989) she wrote that families "need to be just, too, if they are to be the first schools of moral development, the places where we first learn to develop a sense of justice" (p. 31). See [the public/private distinction](public-private) and [feminist critique of the social contract](social-contract-critique).
 - **[Martha Nussbaum](nussbaum)** argues that justice should be measured by what each person is actually able to do and to be (her *capabilities approach*), and that liberalism is right to treat each person as an end, "rather than as a means to the ends of others" (*Sex and Social Justice*, 1999, p. 10).
 
-These versions connect liberal feminism to [Kantian ethics](kantian-ethics) (persons as ends) and to [utilitarianism](utilitarianism) (Mill).
+Egalitarian-liberal feminists often draw on [Kantian ethics](kantian-ethics) and its idea of persons as ends. Mill, by contrast, was a utilitarian (see [utilitarianism](utilitarianism)).
 
 <!-- tab: Applying it -->
 ## A decision procedure
@@ -78,24 +78,24 @@ Liberal feminism asks: does this law, policy or practice deny women, as individu
 
 ## The shared case: access to single-sex spaces
 
-In *Giggle v Tickle* (see [sex and gender](sex-gender)), a women-only app excluded a transgender woman, and the Federal Court held this to be unlawful discrimination on the ground of gender identity.
+In *Giggle v Tickle* (see [sex and gender](sex-gender)), a women-only app excluded a transgender woman, and the Full Federal Court (2026) held this to be unlawful direct discrimination on the ground of gender identity. The High Court refused special leave to appeal in September 2026.
 
-Liberal feminism's commitments pull in more than one direction here. Its core is equal rights for individuals, and that supports anti-discrimination law that protects each person, including trans women, from exclusion on the basis of who they are or how they look. Its classical-liberal wing, however, is wary of state coercion of private individuals, and that wariness could be used to support a private provider's freedom to run a women-only service. Its egalitarian wing asks what conditions women need for autonomy; Nussbaum's list of capabilities includes "being able to be secure against violent assault", and defenders of single-sex spaces appeal to safety and privacy. A liberal-feminist answer therefore depends on how these values are weighed, and on whose freedom and security is at stake.
+Liberal feminism's commitments pull in more than one direction here, and both sides of the dispute appeal to them. Its core is equal rights for individuals. Defenders of inclusion appeal to that core for anti-discrimination law that protects each person, including transgender women, from exclusion on the basis of who they are or how they look. Gender-critical liberals appeal to the same core for women's sex-based rights, such as single-sex services. The classical-liberal wing is wary of state coercion of private individuals, and that wariness could be used to support a private provider's freedom to run a women-only service. The egalitarian wing asks what conditions people need for autonomy. Nussbaum's list of capabilities includes "being able to be secure against violent assault": defenders of single-sex spaces appeal to women's safety and privacy, and transgender women can appeal to the same capability for their own security. A liberal-feminist answer therefore depends on how these values are weighed, and on whose freedom and security is at stake.
 
 <!-- tab: Objections and replies -->
 ## 1. Equality on male terms
 
-Radical feminists argue that liberal equality measures women against men. Catharine MacKinnon writes that under the "sameness" standard, "women are measured according to our correspondence with man, our equality judged by our proximity to his measure" (*Feminism Unmodified*, 1987, p. 34). Women who are not situated like men (for example, in pregnancy) fall outside it. See [MacKinnon](mackinnon).
-*Reply:* egalitarian liberals such as Okin and Nussbaum agree that formal equality is not enough, and argue for attention to the real conditions of women's lives, while keeping the liberal commitment to individual rights.
+Radical feminists argue that liberal equality measures women against men. Catharine MacKinnon writes that under the "sameness" standard, "women are measured according to our correspondence with man, our equality judged by our proximity to his measure" (*Feminism Unmodified*, 1987, p. 34). Women who are not situated like men (for example, in pregnancy) fall outside it. Nor does a "difference" standard of special protection escape the problem: for MacKinnon, "masculinity, or maleness, is the referent for both" (p. 34). See [MacKinnon](mackinnon).
+*Reply:* egalitarian liberals such as Okin and Nussbaum agree that formal equality is not enough, and argue for attention to the real conditions of women's lives. Nussbaum's capabilities, for example, are measured by what each person can do and be, not by comparison with men. Whether this fully answers MacKinnon's point about the male referent is disputed.
 
 ## 2. Neglect of dependency and care
 
-Care ethicists such as Virginia Held and Eva Kittay argue that liberalism pictures people as independent, self-sufficient adults, and neglects the dependency of children, the sick and the old, and the care work, mostly done by women, that meets it. See [ethics of care](care-ethics).
-*Reply:* Okin argues that liberal principles, properly applied, require justice in the family and a fair sharing of care.
+Care ethicists such as Virginia Held and Eva Feder Kittay argue that liberalism pictures people as independent, self-sufficient adults, and neglects the dependency of children, the sick and the old, and the care work, mostly done by women, that meets it. See [ethics of care](care-ethics).
+*Reply:* Okin argues that liberal principles, properly applied, require justice in the family, including "the facilitation and encouragement of equally shared parenting" (*Justice, Gender, and the Family*, p. 175).
 
 ## 3. Ideal theory and distribution
 
-Critics such as Iris Marion Young and Charles Mills argue that egalitarian-liberal feminism focuses too narrowly on distributing goods and on ideal theories of justice, and too little on the actual structures of domination.
+Critics such as Iris Marion Young (1949–2006) and Charles W. Mills (1951–2021) argue that egalitarian-liberal feminism focuses too narrowly on distributing goods and on ideal theories of justice, and too little on the actual structures of domination.
 *Reply:* Nussbaum's capabilities approach is designed to look at what people can actually do in their real circumstances, not only at their share of resources.
 
 ## 4. Against equity feminism
@@ -106,7 +106,7 @@ Egalitarian feminists argue that the classical-liberal view underestimates conti
 ## How to evaluate a liberal-feminist argument
 
 1. **Classify and check validity.** The core argument is modus ponens, so it is valid. Most disputes concern its premises and what "the same rights" requires.
-2. **Premise 2:** that women are rational, autonomous persons is now widely accepted. The harder question is the one Wollstonecraft and Mill raised: how much of the observed difference between women's and men's lives is due to choice, and how much to upbringing and circumstance?
+2. **Premise 2:** that women are rational, autonomous persons is now widely accepted. The harder question is the one Wollstonecraft and Mill raised: how much of the observed difference between women and men is due to nature, and how much to upbringing and circumstance?
 3. **Premise 1 and the conclusion:** does entitlement to "the same rights" mean identical treatment, or treatment that gives women the same real opportunities? Here the classical and egalitarian versions divide, and the radical critique begins.
 4. **Further criteria.** Consider consistency (can equal rights for everyone be secured when rights claims conflict?), practicality, and whether the theory explains the inequalities it sets out to remedy.
 
@@ -119,7 +119,7 @@ Egalitarian feminists argue that the classical-liberal view underestimates conti
 - Mill, J. S., *The Subjection of Women* (1869), ch. I (Standard Ebooks).
 - Taylor Mill, H., "Enfranchisement of Women", *Westminster and Foreign Quarterly Review* 55 (July 1851): 289–311 (Project Gutenberg #73404).
 - Wollstonecraft, M., *A Vindication of the Rights of Woman* (1792), Introduction.
-- Okin, S. M., *Justice, Gender, and the Family* (New York: Basic Books, 1989), p. 31.
+- Okin, S. M., *Justice, Gender, and the Family* (New York: Basic Books, 1989), pp. 31, 175.
 - Nussbaum, M. C., *Sex and Social Justice* (New York: Oxford University Press, 1999), pp. 10, 41.
 - MacKinnon, C. A., *Feminism Unmodified* (Cambridge, MA: Harvard University Press, 1987), p. 34.
-- *Giggle for Girls Pty Ltd v Tickle* [2026] FCAFC 64.
+- *Giggle for Girls Pty Ltd v Tickle* [2026] FCAFC 64; special leave refused [2026] HCADisp 209.

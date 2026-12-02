@@ -25,7 +25,7 @@ Marilyn Frye's essay "Oppression" (1983) explains why structural oppression is e
 >
 > — Marilyn Frye, "Oppression", in *The Politics of Reality* (1983), pp. 4–5
 
-In other words, each wire on its own (a dress code, a pay gap, an expectation about who cares for children) looks too weak to trap anyone. Only when you step back do you see how the wires are connected, so that every route is blocked. For Frye, oppression is this kind of system of barriers that holds a group in a subordinate position. It is not the same as suffering: "Human beings can be miserable without being oppressed".
+In other words, each wire on its own (a dress code, a pay gap, an expectation about who cares for children) looks too weak to trap anyone. Only when you step back do you see how the wires are connected, so that every route is blocked. For Frye, oppression is this kind of system of barriers that holds a group in a subordinate position. It is not the same as suffering: "Human beings can be miserable without being oppressed" (p. 2).
 
 ## Disputes
 
