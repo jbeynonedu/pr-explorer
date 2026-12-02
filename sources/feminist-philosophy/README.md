@@ -45,3 +45,15 @@ Reused: `sources/moral-philosophy/` (Mill dates; Kant on persons as ends for `nu
 - Gerber's damages/costs figures are not used in any entry.
 - Every validity claim (modus ponens, hypothetical syllogism chain in `butler`, constructive dilemma in `mackinnon`) to be verified by truth table at Checked (spot-checked by script at drafting).
 
+
+## Checked stage: progress (2 Dec 2026)
+
+Six independent checker reports received (batches A–F). Fixes applied and pushed for 12 entries: feminist-philosophy, sex-gender, patriarchy, public-private, radical-feminism, care-ethics, de-beauvoir, butler, firestone, mackinnon, nussbaum, social-contract-critique. New sources and dates added to `thinker-dates.md`, `in-copyright-works.md` ("Added at Checked") and `stimulus-extract-checks.md`.
+
+Still to apply (batch B report):
+- `wollstonecraft`: Rousseau (1712–1778) and the SEP "most notably Rousseau's Emile (1762)" wording (verify by WebFetch; also SEP's note that for her the source of virtue was "the heart", for a one-line nuance); Mill (1806–1873) at first mention; MacKinnon pp. 33–34; add a hidden premise ("Women are to be virtuous") so the bold conclusion follows, with "If …, then …" wording; reword supporting premise 2 to match her soldier comparison (superficial education "before their minds have been stored with knowledge"; link analogy); fix the map (S supports "women can reason", not C); drop "because their natures differ"; say MacKinnon and Gilligan are being applied, not writing about her; add the three ch. II/Introduction quotations to `pd-primary-texts.md`.
+- `liberal-feminism`: dates for Iris Marion Young (1949–2006) and Charles W. Mills (1951–2021) (now in pack); Eva Kittay status; L72 "utilitarianism (Mill)" contradicts the classical/egalitarian split (SEP links egalitarian liberals to Kant); rephrase the Mills as forerunners whom classical-liberal feminists claim as predecessors; verify Mill "complete liberty of choice"; L109 "nature" not "choice"; rebalance the case paragraph so both sides' appeals to liberal values are shown; Full Federal Court; MacKinnon reply covers both standards; source "fair sharing of care" (Okin "equally shared parenting").
+
+Then: independent re-check of the fixes; tracker rows to `checked`; README item 31; rebuild and republish the review preview for John.
+
+Flags for John from Checked: Jane English's dates (1947–1978) rest on weaker sources; Frye "miserable without being oppressed" page not confirmed; Pateman p. 3 OCR ("as") to confirm on the page image; Butler's 1999 NYT op-ed text not fetched.
