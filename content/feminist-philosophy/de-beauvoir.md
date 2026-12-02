@@ -6,7 +6,7 @@ units: [3]
 section: feminist-philosophy
 status: drafted
 related: [feminist-philosophy, sex-gender, butler, free-will, public-private, patriarchy, liberal-feminism, modus-ponens, valid, sound]
-sources: [beauvoir-parshley, sep-beauvoir, rep-beauvoir, sep-feminism-gender, butler-1999, stock-2021, case-single-sex-spaces]
+sources: [beauvoir-parshley, sep-beauvoir, sep-feminism-gender, butler-1999, stock-2021, case-single-sex-spaces]
 ---
 
 # Simone de Beauvoir
@@ -24,7 +24,7 @@ The most famous line of *The Second Sex* opens its second volume:
 >
 > — Simone de Beauvoir, *The Second Sex* (1949), Book Two, "Childhood", trans. Parshley
 
-Beauvoir accepted the existentialist view that human beings have no fixed essence: "essence does not precede existence". There is no eternal "feminine" nature that every woman must express. What it is to be a woman is formed over a life, by upbringing, expectations and the choices open to her. Later feminists read this as an early statement of the distinction between [sex and gender](sex-gender).
+Beauvoir shared the existentialist view that human beings have no fixed essence given in advance of their existence. There is no eternal "feminine" nature that every woman must express. What it is to be a woman is formed over a life, by upbringing, expectations and the choices open to her. Later feminists read this as an early statement of the distinction between [sex and gender](sex-gender).
 
 ## 2. Woman as the Other
 
@@ -36,7 +36,7 @@ For Beauvoir, "The category of the Other is as primordial as consciousness itsel
 
 ## 3. Woman as situation
 
-Beauvoir did not deny biology; the first chapter of *The Second Sex* surveys it. But she argued that biological facts take on meaning only within a situation: "the body is not a thing, it is a situation: it is our grasp upon the world and an outline of our projects". Laws, customs, economic dependence and myths about women make up that situation. Change the situation, and what it means to be a woman changes.
+Beauvoir did not deny biology; the first chapter of *The Second Sex*, "The Data of Biology", surveys it. But she argued that biological facts take on meaning only within a situation: "if the body is not a thing, it is a situation: it is our grasp upon the world and an outline of our projects". Laws, customs, economic dependence and myths about women make up that situation. Change the situation, and what it means to be a woman changes.
 
 ## 4. Immanence and transcendence
 
@@ -62,36 +62,36 @@ Dictionary:
 C. H
 ```
 
-This is [modus ponens](modus-ponens), so it is [valid](valid). Most of *The Second Sex* defends premise 2: Book One argues that biology, psychoanalysis and historical materialism do not explain why woman is the Other, and traces how history and myth made her so; Book Two describes how a girl becomes a woman.
+This is [modus ponens](modus-ponens), so it is [valid](valid). Most of *The Second Sex* defends premise 2: the first volume explores history and mythology, including the myth of the eternal feminine; the second describes women's lived experience, beginning with how a girl becomes a woman.
 
 Premise 1 is plausible but not trivial: some features of a situation (economic structures, long-held beliefs) may be very hard to change, even if they are not natural.
 
 <!-- tab: Applying it -->
 ## The shared case: access to single-sex spaces
 
-In *Giggle v Tickle* (see [sex and gender](sex-gender)), a women-only app excluded a transgender woman, and the Federal Court held this to be unlawful discrimination.
+In *Giggle v Tickle* (see [sex and gender](sex-gender)), a women-only app excluded a transgender woman, and the Full Federal Court (2026) held this to be unlawful discrimination.
 
-Beauvoir is claimed by both sides of the current debate. Those who read "one becomes a woman" as saying that womanhood is a matter of social formation rather than biology take it to support a category of "woman" that is not fixed by birth. Others, including the philosopher Kathleen Stock, argue that this reading misinterprets and repurposes her statement. On their reading, Beauvoir was describing how a society shapes *female* human beings into "women", and her analysis of women's situation starts from their bodies. Her idea of the body as a situation can be used to stress either the shared bodily experience of women, or the way that bodies take on different meanings in different lives. Which reading fits *The Second Sex* better is a question of interpretation.
+Both sides of the current debate appeal to Beauvoir. Those who read "one becomes a woman" as saying that womanhood is a matter of social formation rather than biology take it to support a category of "woman" that is not fixed by birth. Others, including the philosopher Kathleen Stock, contend that the statement has been "misinterpreted and repurposed" (as her publisher summarises her view). On another reading, Beauvoir was describing how a society shapes *female* human beings into "women", and her analysis of women's situation starts from their bodies. Her idea of the body as a situation can be used to stress either the shared bodily experience of women, or the way that bodies take on different meanings in different lives. Which reading fits *The Second Sex* better is a question of interpretation.
 
 <!-- tab: Objections and replies -->
 ## 1. Does biology matter more?
 
-One objection is that Beauvoir understates the role of biological differences in shaping women's lives.
+One might object that Beauvoir understates the role of biological differences in shaping women's lives.
 *Reply:* Beauvoir does not ignore biology; her claim is that biological facts never determine social meaning on their own.
 
 ## 2. Freedom or constraint?
 
-If woman is made by her situation, how free is she? Existentialism stresses radical freedom; Beauvoir's analysis shows how constrained women's choices have been. Critics ask whether the two fit together.
-*Reply:* Beauvoir's view is that freedom is always exercised within a situation; oppression is precisely the restriction of a free being's possibilities (compare [free will](free-will)).
+If woman is made by her situation, how free is she? Existentialism stresses freedom; Beauvoir's analysis shows how constrained women's choices have been. One may ask whether the two fit together.
+*Reply:* on Beauvoir's view, as Megan Burke summarises it, freedom "is constrained, though never determined, by our situation" (SEP, §2). Oppression restricts a free being's possibilities without removing her freedom (compare [free will](free-will)).
 
 ## 3. Whose situation?
 
-An intersectional objection asks whether her account generalises from the experience of educated European women of her time.
+An intersectional objection is that she generalises from a white, bourgeois perspective, and that her treatment of race in the book is "vexed" (Burke, SEP, §7).
 *Reply:* her method, examining situations rather than essences, invites attention to differences between women's situations.
 
 ## 4. Does "becoming" have an end?
 
-Judith Butler, building on Beauvoir, notes that for her "it is … never possible finally to become a woman, as if there were a telos that governs the process" (*Gender Trouble*, 1999 ed., p. 43). Butler takes this further than Beauvoir did, arguing that gender is performative throughout. Whether Beauvoir's view leads there, or stops at a stable female body shaped by society, is the interpretive question in the Applying it tab. See [Butler](butler).
+Judith Butler, building on Beauvoir, notes that for her "it is [...] never possible finally to become a woman, as if there were a telos that governs the process" (*Gender Trouble*, 1999 ed., p. 43). Butler takes this further than Beauvoir did, arguing that gender is performative throughout. Whether Beauvoir's view leads there, or stops at a stable female body shaped by society, is the interpretive question in the Applying it tab. See [Butler](butler).
 
 <!-- tab: Evaluating it -->
 ## How to evaluate Beauvoir's argument
@@ -113,8 +113,7 @@ Judith Butler, building on Beauvoir, notes that for her "it is … never possibl
 
 ## Sources
 - de Beauvoir, S., *The Second Sex* (1949), trans. and ed. H. M. Parshley (London: Jonathan Cape, 1953): Introduction; Book One, ch. 1 "The Data of Biology"; Book Two, Part IV, ch. 1 "Childhood" (p. 273). Introduction quoted from the transcription at marxists.org; other passages from reproductions listed in the source pack.
-- "Simone de Beauvoir", *Stanford Encyclopedia of Philosophy* (dates; existentialism).
-- "Beauvoir, Simone de (1908–86)", *Routledge Encyclopedia of Philosophy*, §3 ("essence does not precede existence"; the Other).
+- Burke, M., "Simone de Beauvoir", *Stanford Encyclopedia of Philosophy*, §§2, 7 (dates; structure of the two volumes; freedom and situation; critiques).
 - Mikkola, M., "Feminist Perspectives on Sex and Gender", *Stanford Encyclopedia of Philosophy* (rev. 18 Jan 2022), §1.
 - Butler, J., *Gender Trouble* (New York: Routledge, 1999), p. 43.
-- Stock, K., *Material Girls* (London: Fleet, 2021) (view summarised from the publisher's description: Beauvoir's statement "misinterpreted and repurposed").
+- Stock, K., *Material Girls* (London: Fleet, 2021) (view summarised from the publisher's description at hachette.co.uk: Beauvoir's statement "misinterpreted and repurposed").
