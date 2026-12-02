@@ -11,14 +11,14 @@ sources: [nussbaum-1999, nussbaum-1999b, nussbaum-ilr-1999, sep-liberal-feminism
 
 # Martha Nussbaum
 
-**Martha Nussbaum, an American philosopher, argues that justice for women should be measured not by formal rights or by people's stated preferences, but by what each person is actually able to do and to be: her *capabilities*. A society that grants women equal rights on paper but leaves them unable to live free of violence, to be educated or to take part in politics is not just.** Her approach is a version of [liberal feminism](liberal-feminism): it keeps the liberal commitment to each individual, while insisting that the state must secure the real conditions for each person's freedom.
+**Martha Nussbaum, an American philosopher, argues that justice for women should be measured not by formal rights or by people's stated preferences, but by what each person is actually able to do and to be: her *capabilities*. On her view, a society that grants women equal rights on paper but leaves them unable to live free of violence, to be educated or to take part in politics is not just.** Her approach is a version of [liberal feminism](liberal-feminism): it keeps the liberal commitment to each individual, while insisting that the state must secure the real conditions for each person's freedom.
 
 Quotations are from *Sex and Social Justice* (1999).
 
 <!-- tab: Key ideas -->
 ## 1. Capabilities and functionings
 
-The capabilities approach (developed with the economist Amartya Sen) asks a different question from measures such as income or average wealth:
+The capabilities approach, pioneered by the economist Amartya Sen (Nussbaum writes that she is "concurring with Amartya Sen", p. 42), asks a different question from measures such as income or average wealth:
 
 > What are the people of the group or country in question actually able to do and to be?
 >
@@ -32,11 +32,11 @@ The approach "considers people one by one, not as parts of an organic unit" (p. 
 
 ## 3. Adaptive preferences
 
-Why not simply ask women what they want? Because preferences adjust to circumstances. If a woman has never been taught to read and has been told education is not for women, "it is very easy to internalize one's own second-class status and learn not to strive for, or even desire, what tradition has put out of reach" (p. 151). Such *adaptive preferences* (a term Nussbaum takes from Sen) are why, unlike a standard [utilitarian](utilitarianism) approach, the capabilities approach holds that "preferences are not always reliable indicators of life quality, as they may be deformed in various ways by oppression and deprivation" (p. 34).
+Why not simply ask women what they want? Because preferences adjust to circumstances. If a woman has never been taught to read and has been told education is not for women, "it is very easy to internalize one's own second-class status and learn not to strive for, or even desire, what tradition has put out of reach" (p. 151). Such *adaptive preferences* (an idea she draws from Sen and the philosopher Jon Elster, p. 151) are why, unlike a standard [utilitarian](utilitarianism) approach, the capabilities approach holds that "preferences are not always reliable indicators of life quality, as they may be deformed in various ways by oppression and deprivation" (p. 34).
 
 ## 4. Universal capabilities
 
-Nussbaum proposes a list of central human capabilities that every government should secure to a threshold level for every citizen. They include life, bodily health, bodily integrity, the use of the senses, imagination and thought, emotions, practical reason, affiliation, and control over one's environment. For example:
+Nussbaum proposes a list of central human capabilities. Politics, she argues, should get "as many people as possible into a state of capability to function" (p. 42), and "moving all citizens above a basic threshold of capability should be taken as a central social goal" (p. 43). They include life, bodily health, bodily integrity, the use of the senses, imagination and thought, emotions, practical reason, affiliation, and control over one's environment. For example:
 
 > Bodily integrity. Being able to move freely from place to place; being able to be secure against violent assault, including sexual assault, marital rape, and domestic violence
 >
@@ -69,9 +69,9 @@ This is [modus ponens](modus-ponens), so it is [valid](valid). Premise 1 rests o
 <!-- tab: Applying it -->
 ## The shared case: access to single-sex spaces
 
-In *Giggle v Tickle* (see [sex and gender](sex-gender)), a women-only app excluded a transgender woman, and the Federal Court held this to be unlawful discrimination.
+In *Giggle v Tickle* (see [sex and gender](sex-gender)), a women-only app excluded a transgender woman, and the Full Federal Court (2026) held this to be unlawful discrimination.
 
-The capabilities approach asks what each person involved is actually able to do and to be, and whether policy secures the central capabilities for all of them. Several capabilities are in play: bodily integrity ("being able to be secure against violent assault"), which defenders of sex-based spaces appeal to; and affiliation and being treated with dignity, which defenders of inclusion appeal to. Because the approach "considers people one by one", it would look at the actual situations of the women and trans women affected rather than at the groups in the abstract. It would not settle the case by definition; it would ask which policy leaves each person above the threshold on every central capability, and what to do if no policy can.
+The capabilities approach asks what each person involved is actually able to do and to be, and whether policy secures the central capabilities for all of them. Several capabilities are in play, and each side can appeal to them. Defenders of sex-based spaces appeal to women's safety and privacy, under bodily integrity. Defenders of inclusion appeal to affiliation and being treated with dignity, and to the bodily integrity of transgender women themselves. Because the approach "considers people one by one", it would look at the actual situation of each person affected, including the woman excluded and the women the space was meant for, rather than at groups in the abstract. It would not settle the case by definition; it would ask which policy leaves each person above the threshold on every central capability, and what to do if no policy can.
 
 <!-- tab: Objections and replies -->
 ## 1. Cultural imperialism
@@ -86,12 +86,12 @@ If preferences can be "deformed", who decides which ones? Critics worry that the
 
 ## 3. Who makes the list?
 
-Critics, including Sen, have questioned whether any single list should be fixed by a philosopher rather than through public reasoning in each society.
-*Reply:* Nussbaum presents the list as the summary of "a broad and ongoing cross-cultural inquiry", and says it is "both open-ended and humble; it can always be contested and remade" (p. 40).
+Sen has argued that public reasoning is needed to select capabilities in each context, and opposes a "fixed and final" list of capabilities ("Capabilities, Lists, and Public Reason", 2004).
+*Reply:* Nussbaum had already presented the list as the summary of "a broad and ongoing cross-cultural inquiry", and says it is "both open-ended and humble; it can always be contested and remade" (p. 40).
 
 ## 4. Too liberal for radical critics
 
-From the other side, radical feminists argue that a liberal framework of individual capabilities cannot see structures of domination. Nussbaum's reply is that her approach attends precisely to how structures (including the family) produce unequal capabilities. In turn, Nussbaum has criticised [Butler](butler) for turning feminism away from such practical questions ("The Professor of Parody", 1999).
+From the other side, radical feminists argue that a liberal framework of individual capabilities cannot see structures of domination. Nussbaum's reply is that her approach attends precisely to how structures (including the family) produce unequal capabilities. Nussbaum herself has criticised [Judith Butler](butler) for turning feminism away from such practical questions ("The Professor of Parody", 1999).
 
 <!-- tab: Evaluating it -->
 ## How to evaluate Nussbaum's argument
@@ -112,9 +112,9 @@ From the other side, radical feminists argue that a liberal framework of individ
 [Liberal feminism](liberal-feminism) · [Feminist philosophy](feminist-philosophy) · [Judith Butler](butler) · [Flourishing](flourishing) · [Kantian ethics](kantian-ethics) · [Utilitarianism](utilitarianism) · [Relativism](relativism) · [Modus ponens](modus-ponens)
 
 ## Sources
-- Nussbaum, M. C., *Sex and Social Justice* (New York: Oxford University Press, 1999), pp. 10, 30, 34, 40–41, 44, 151.
+- Nussbaum, M. C., *Sex and Social Justice* (New York: Oxford University Press, 1999), pp. 10, 30, 34, 40–44, 151.
 - Nussbaum, M. C., "Women and equality: The capabilities approach", *International Labour Review* 138:3 (1999): 227–245.
 - Nussbaum, M. C., "The Professor of Parody", *The New Republic* (22 February 1999): 37–45.
 - Baehr, A. R., "Liberal Feminism", *Stanford Encyclopedia of Philosophy* (rev. 31 Dec 2020), §1 (Nussbaum as an egalitarian-liberal feminist).
-- "The Capability Approach", *Stanford Encyclopedia of Philosophy* (archived versions) (principles; Sen's disagreement over a list).
+- Sen, A., "Capabilities, Lists, and Public Reason: Continuing the Conversation", *Feminist Economics* 10:3 (2004): 77–80 (abstract).
 - *Giggle for Girls Pty Ltd v Tickle* [2026] FCAFC 64.
