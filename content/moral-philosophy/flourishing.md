@@ -4,7 +4,7 @@ title: Flourishing
 type: term
 units: [3]
 section: moral-philosophy
-status: checked
+status: approved
 related: [happiness, virtue, virtue-ethics, value, good]
 sources: [aristotle-ne-chase, sep-aristotle-ethics, sep-well-being, thinker-dates]
 ---

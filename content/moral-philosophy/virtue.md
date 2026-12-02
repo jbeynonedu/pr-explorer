@@ -4,7 +4,7 @@ title: Virtue
 type: term
 units: [3]
 section: moral-philosophy
-status: checked
+status: approved
 related: [virtue-ethics, flourishing, duty, kantian-ethics, utilitarianism, good]
 sources: [sep-virtue-ethics, aristotle-ne-chase, sep-moral-character, louden-1986]
 ---

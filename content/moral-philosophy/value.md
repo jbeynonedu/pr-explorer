@@ -4,7 +4,7 @@ title: Value
 type: term
 units: [3]
 section: moral-philosophy
-status: checked
+status: approved
 related: [good, happiness, morality, is-ought, descriptive-normative, utilitarianism, duty, kantian-ethics]
 sources: [sep-intrinsic-value, sep-value-pluralism, sep-well-being, kant-groundwork-abbott]
 ---

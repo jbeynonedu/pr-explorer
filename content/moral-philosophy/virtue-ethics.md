@@ -4,7 +4,7 @@ title: Virtue ethics
 type: theory
 units: [3]
 section: moral-philosophy
-status: checked
+status: approved
 related: [virtue, flourishing, happiness, absolutism, relativism, utilitarianism, kantian-ethics, disjunctive-syllogism, constructive-dilemma, hypothetical-syllogism, valid, sound, plausible, credible]
 sources: [aristotle-ne-chase, sep-virtue-ethics, sep-aristotle-ethics, sep-moral-character, darley-batson-1973, harman-1999, doris-2002, louden-1984, hursthouse-1999, facial-recognition, thinker-dates]
 ---
@@ -117,7 +117,6 @@ Practical wisdom and the moral virtues need each other: "one cannot be, strictly
 1. Identify the virtues (and vices) at stake in the situation.
 2. For each, ask what the excess and the deficiency would be, and where the mean lies *for this person in these circumstances*.
 3. Ask what a person of practical wisdom, who has all the virtues, would do.
-4. Check the act against the **v-rules**: Hursthouse, in *On Virtue Ethics* (1999), argues that each virtue and vice term yields a rule, such as *do what is honest* and *do not do what is dishonest*.
 
 ## A classic case: witnessing bullying
 
@@ -207,10 +206,7 @@ In a 1973 study by John Darley and Daniel Batson, 40 seminary students were sent
 
 Robert Louden, in "On Some Vices of Virtue Ethics" (1984), argued that "virtue ethics is structurally unable to say much of anything" about what we ought to do. A common way of putting the worry: in a hard case, "do what a virtuous person would do" is unhelpful, because if I knew what that person would do, I would not need to ask. Aristotle himself says that how far a person may stray from the mean before deserving blame "is not easy to determine exactly in words": "the decision of them rests with the Moral Sense" (Book II). And practical wisdom comes only with experience that students may not have.
 
-**Replies:**
-
-- **Ethics is not mathematics.** Aristotle warned at the outset that "the man of education will seek exactness so far in each subject as the nature of the thing admits". Utilitarianism and Kantian ethics only *appear* more precise; applying their tests is also hard.
-- **V-rules.** Each virtue and vice term gives guidance, such as *do what is honest* and *do not do what is cruel*, and the list of vice terms is long.
+**Reply:** ethics is not mathematics. Aristotle warned at the outset that "the man of education will seek exactness so far in each subject as the nature of the thing admits". Utilitarianism and Kantian ethics only *appear* more precise; applying their tests is also hard.
 
 ## 3. The clash of virtues
 
@@ -241,7 +237,7 @@ The argument is valid.
 
 ## 4. Cultural relativity
 
-Different cultures prize different traits; critics point to items on Aristotle's own list, such as "Greatness of Soul". Alasdair MacIntyre (1929–2025), in *After Virtue* (1981), argued, as the SEP summarises him, that different cultures and traditions embody different virtues. If the virtues vary by culture, the v-rules seem to pick out right and wrong only relative to a culture (see [relativism](relativism)). **Reply:** the "partners in crime" response: cultural variation is just as much a problem for the rules of the other two theories, and defenders argue that the variation in recognised virtues is no greater than the variation in rules of conduct.
+Different cultures prize different traits; critics point to items on Aristotle's own list, such as "Greatness of Soul". Alasdair MacIntyre (1929–2025), in *After Virtue* (1981), argued, as the SEP summarises him, that different cultures and traditions embody different virtues. If the virtues vary by culture, virtue ethics seems to pick out right and wrong only relative to a culture (see [relativism](relativism)). **Reply:** the "partners in crime" response: cultural variation is just as much a problem for the rules of the other two theories, and defenders argue that the variation in recognised virtues is no greater than the variation in rules of conduct.
 
 <!-- tab: Evaluating it -->
 ## How to evaluate a virtue-ethics argument
@@ -262,12 +258,12 @@ Take the facial recognition argument above.
 ## Sources
 - Aristotle, *Nicomachean Ethics*, Books I, II and VI, trans. D. P. Chase (1820–1902) (1847; Everyman's Library edition, 1911, introduction by J. A. Smith). Project Gutenberg #8438. Public domain.
 - Kraut, R., "Aristotle's Ethics", *Stanford Encyclopedia of Philosophy* (rev. 11 Aug 2026) (the function argument, 1097b22–1098a20; ethics as holding "for the most part").
-- Hursthouse, R. and Pettigrove, G., "Virtue Ethics", *Stanford Encyclopedia of Philosophy* (rev. 3 May 2026): the helping example; v-rules (Hursthouse 1999); accounts of right action; apparent conflicts of virtues; variation in virtues no greater than in rules; objections including relativism (MacIntyre; the "partners in crime" reply) and situationism, with replies (Sreenivasan 2002; Kamtekar 2004). The authors defend virtue ethics: used for structure.
+- Hursthouse, R. and Pettigrove, G., "Virtue Ethics", *Stanford Encyclopedia of Philosophy* (rev. 3 May 2026): the helping example; accounts of right action; apparent conflicts of virtues; variation in virtues no greater than in rules; objections including relativism (MacIntyre; the "partners in crime" reply) and situationism, with replies (Sreenivasan 2002; Kamtekar 2004). The authors defend virtue ethics: used for structure.
 - Homiak, M., "Moral Character", *Stanford Encyclopedia of Philosophy* (rev. 15 Apr 2019) (Anscombe 1958; situationism and replies).
 - Darley, J. M. and Batson, C. D., "'From Jerusalem to Jericho': A Study of Situational and Dispositional Variables in Helping Behavior", *Journal of Personality and Social Psychology* 27(1) (1973): 100–108.
 - Harman, G., "Moral Philosophy Meets Social Psychology: Virtue Ethics and the Fundamental Attribution Error", *Proceedings of the Aristotelian Society* 99 (1999): 315–331, at 316. Doris, J. M., *Lack of Character* (2002). In copyright; short quotation.
 - Louden, R. B., "On Some Vices of Virtue Ethics", *American Philosophical Quarterly* 21(3) (1984): 227–236. In copyright; short quotation (as quoted by Jiyuan Yu from the 1997 reprint, p. 205).
-- Hursthouse, R., *On Virtue Ethics* (Oxford University Press, 1999) (v-rules; right action), as summarised in the SEP "Virtue Ethics" entry.
+- Hursthouse, R., *On Virtue Ethics* (Oxford University Press, 1999) (right action), as summarised in the SEP "Virtue Ethics" entry.
 - MacIntyre, A., *After Virtue* (1981). Paraphrased, as summarised in the SEP "Virtue Ethics" entry.
 - Objections to the function argument: "What it is for a Human to Function as a Human Being: Objections to Aristotle's Function Argument" (PhilArchive, GUAWII), abstract; reply: Evans, L., *Aristotle's Function Argument: The Human Function and its Peculiarity* (M.Phil.Stud thesis, UCL, 2019), abstract.
 - Office of the Australian Information Commissioner and [2026] ARTA 130: as in [utilitarianism](utilitarianism).

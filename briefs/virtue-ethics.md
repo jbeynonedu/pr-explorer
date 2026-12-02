@@ -49,3 +49,5 @@ Dates for every thinker at first mention, sourced at Sourced. Encyclopedia autho
 
 ## Visuals
 `sf` blocks; a table of spheres, virtues and flanking vices (from Chase's text).
+
+**Scope change (John, 2 Dec 2026):** Hursthouse's v-rules removed from the entry (decision procedure step and action-guidance reply).

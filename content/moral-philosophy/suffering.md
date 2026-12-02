@@ -4,7 +4,7 @@ title: Suffering
 type: term
 units: [3]
 section: moral-philosophy
-status: checked
+status: approved
 related: [happiness, evil, problem-of-evil, mind, utilitarianism, kantian-ethics, virtue-ethics, value]
 sources: [cassell-1982, bentham-ipml, singer-practical-ethics, kant-groundwork-abbott, sep-moral-animal, thinker-dates]
 ---

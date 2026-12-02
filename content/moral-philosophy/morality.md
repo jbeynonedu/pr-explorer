@@ -4,7 +4,7 @@ title: Morality and ethics
 type: term
 units: [3]
 section: moral-philosophy
-status: checked
+status: approved
 related: [good, evil, value, right, duty, descriptive-normative, is-ought, relativism, absolutism, utilitarianism, kantian-ethics, virtue-ethics]
 sources: [sep-definition-of-morality, britannica-ethics, iep-applied-ethics, wikipedia-ethics]
 ---
