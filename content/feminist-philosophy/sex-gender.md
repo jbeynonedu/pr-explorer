@@ -4,7 +4,7 @@ title: Sex and gender
 type: term
 units: [3]
 section: feminist-philosophy
-status: drafted
+status: checked
 related: [feminist-philosophy, de-beauvoir, butler, patriarchy, radical-feminism, liberal-feminism]
 sources: [sep-feminism-gender, beauvoir-parshley, butler-1999, case-single-sex-spaces, sda-1984, fws-2025]
 ---

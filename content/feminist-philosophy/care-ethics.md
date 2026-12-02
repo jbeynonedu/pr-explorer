@@ -4,7 +4,7 @@ title: Ethics of care
 type: theory
 units: [3]
 section: feminist-philosophy
-status: drafted
+status: checked
 related: [feminist-philosophy, utilitarianism, kantian-ethics, virtue-ethics, virtue, duty, right, liberal-feminism, wollstonecraft, modus-ponens, valid, sound, hasty-generalisation]
 sources: [gilligan-1982, iep-care-ethics, sep-feminist-ethics, sep-liberal-feminism, fisher-tronto-1990, case-single-sex-spaces]
 ---

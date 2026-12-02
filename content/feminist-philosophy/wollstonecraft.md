@@ -4,7 +4,7 @@ title: Mary Wollstonecraft
 type: argument
 units: [3]
 section: feminist-philosophy
-status: drafted
+status: checked
 related: [liberal-feminism, feminist-philosophy, virtue, flourishing, hypothetical-syllogism, valid, sound, mackinnon, care-ethics]
 sources: [wollstonecraft-1792, sep-wollstonecraft, mackinnon-1987, gilligan-1982, thinker-dates]
 ---

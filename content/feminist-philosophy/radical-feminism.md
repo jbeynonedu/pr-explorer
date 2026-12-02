@@ -4,7 +4,7 @@ title: Radical feminism
 type: theory
 units: [3]
 section: feminist-philosophy
-status: drafted
+status: checked
 related: [feminist-philosophy, patriarchy, firestone, mackinnon, public-private, liberal-feminism, sex-gender, care-ethics, modus-ponens, valid, sound, hasty-generalisation]
 sources: [sep-feminist-power, sep-feminist-political-philosophy, sep-sex-markets, hudnut-1985, firestone-1970, mackinnon-1987, hanisch-1969, britannica-millett, case-single-sex-spaces, thinker-dates]
 ---

@@ -4,7 +4,7 @@ title: The public/private distinction
 type: term
 units: [3]
 section: feminist-philosophy
-status: drafted
+status: checked
 related: [feminist-philosophy, social-contract-critique, liberal-feminism, radical-feminism, de-beauvoir, patriarchy]
 sources: [hanisch-1969, pateman-1988, okin-1989, sep-feminist-political-philosophy]
 ---

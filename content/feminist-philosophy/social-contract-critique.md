@@ -4,7 +4,7 @@ title: Feminist critique of the social contract
 type: argument
 units: [3, 4]
 section: feminist-philosophy
-status: drafted
+status: checked
 related: [social-contract-hobbes, social-contract-locke, veil-of-ignorance, public-private, liberal-feminism, feminist-philosophy, patriarchy, modus-ponens, valid, sound]
 sources: [pateman-1988, okin-1989, sep-feminist-political-philosophy]
 ---

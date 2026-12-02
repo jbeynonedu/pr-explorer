@@ -4,7 +4,7 @@ title: Feminist philosophy
 type: theory
 units: [3]
 section: feminist-philosophy
-status: drafted
+status: checked
 related: [sex-gender, patriarchy, public-private, liberal-feminism, radical-feminism, care-ethics, wollstonecraft, de-beauvoir, butler, firestone, mackinnon, nussbaum, social-contract-critique, descriptive-normative, morality]
 sources: [hooks-2000, crenshaw-1989, sep-feminist-political-philosophy, sep-liberal-feminism, sep-feminist-power, sep-feminist-ethics, sep-feminism-gender, thinker-dates]
 ---

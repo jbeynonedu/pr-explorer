@@ -4,7 +4,7 @@ title: Martha Nussbaum
 type: theory
 units: [3]
 section: feminist-philosophy
-status: drafted
+status: checked
 related: [liberal-feminism, feminist-philosophy, butler, flourishing, kantian-ethics, utilitarianism, relativism, modus-ponens, valid, sound]
 sources: [nussbaum-1999, nussbaum-1999b, nussbaum-ilr-1999, sep-liberal-feminism, sep-capability-approach, case-single-sex-spaces]
 ---

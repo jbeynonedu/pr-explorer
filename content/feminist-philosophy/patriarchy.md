@@ -4,7 +4,7 @@ title: Patriarchy and oppression
 type: term
 units: [3]
 section: feminist-philosophy
-status: drafted
+status: checked
 related: [feminist-philosophy, radical-feminism, firestone, mackinnon, public-private, sex-gender]
 sources: [frye-1983, sep-feminist-power, hooks-2000, pateman-1988]
 ---

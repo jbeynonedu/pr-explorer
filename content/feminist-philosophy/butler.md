@@ -4,7 +4,7 @@ title: Judith Butler
 type: theory
 units: [3]
 section: feminist-philosophy
-status: drafted
+status: checked
 related: [feminist-philosophy, sex-gender, de-beauvoir, nussbaum, radical-feminism, liberal-feminism, modus-ponens, hypothetical-syllogism, valid, sound]
 sources: [butler-1999, sep-feminism-gender, nussbaum-1999b, case-single-sex-spaces]
 ---

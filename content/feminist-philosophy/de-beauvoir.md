@@ -4,7 +4,7 @@ title: Simone de Beauvoir
 type: theory
 units: [3]
 section: feminist-philosophy
-status: drafted
+status: checked
 related: [feminist-philosophy, sex-gender, butler, free-will, public-private, patriarchy, liberal-feminism, modus-ponens, valid, sound]
 sources: [beauvoir-parshley, sep-beauvoir, sep-feminism-gender, butler-1999, stock-2021, case-single-sex-spaces]
 ---
