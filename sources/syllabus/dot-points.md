@@ -120,6 +120,61 @@ Topic description: "In this topic, students study philosophical theories in an a
 - Topic 1 (Rights): "human nature, moral right, legal right, positive right, negative right, duty, obligation, civil disobedience, authority, property"
 - Topic 2 (Political philosophy): "human nature, fairness, formal equality, substantive equality, equity, justice, positive freedom, negative freedom, rights, duty, obligation, distributive justice, democracy, authority"
 
+## Unit 3, Topic 2: Philosophical schools of thought (pp. 19–20)
+
+Copied in full for Section 12, Feminist philosophy (2 Dec 2026). The syllabus gives no dot points specific to any school: these generic points apply "in the context of the school of thought selected". PDF text-extraction gaps ("school of t hought") corrected against the page.
+
+Topic description (p. 19): "In this topic, students study the philosophical ideas of a selected school of thought. This affords students the opportunity to conduct an in-depth exploration of concepts encountered in previous units, or to inquire into ideas not otherwise encountered in the course of study. (The philosophical school of thought selected must offer significantly different learning experiences from other philosophical topics offered by the school.)"
+
+At least one of the following schools of thought must be selected:
+- consequentialism
+- Eastern philosophy, e.g. of India, China, Japan
+- empiricism
+- existentialism
+- feminist philosophy
+- linguistic philosophy
+- logical positivism
+- nihilism
+- pragmatism
+- rationalism
+- scepticism
+- stoicism.
+
+In the context of the school of thought selected from the list above, students:
+
+**define and use terminology relating to**
+- the work of the selected school of thought
+- the composition, structure, quality and purpose of argument, as listed in Unit 1
+
+**explain** concepts, methods, principles and theories associated with the selected school of thought
+
+**interpret and analyse** philosophical arguments, ideas and information associated with the selected school of thought in order to
+- identify the components of arguments, including premises and conclusions
+- identify any hidden premises or assumptions
+- identify and distinguish between any necessary and sufficient conditions
+- translate and symbolise propositions using logical operators
+- classify arguments, e.g. inductive/deductive, argument type
+- identify any formal or informal fallacies
+- determine relationships within and between ideas and arguments
+
+**generate questions and theses** regarding issues arising from the work of the selected school of thought and its applicability to contemporary society
+
+**organise information in order to**
+- arrange premises and conclusions into standard argument form
+- produce a written argument
+
+**synthesise** information, ideas and arguments related to the selected philosophical school of thought, including criticisms and counterarguments (p. 20)
+
+**evaluate** claims and arguments inherent in philosophical theories and views related to the selected school of thought, using appropriate criteria such as truth, validity, soundness and/or strength
+
+**create** responses that communicate ideas and arguments relating to the philosophical school of thought.
+
+### IA2 specification (p. 29), context for the school entries
+"Students produce an extended philosophical argument in response to a set question, incorporating the explanation, analysis and evaluation of philosophical ideas, arguments and information." The task requires students to: "interpret, analyse and evaluate philosophical arguments, ideas and information relating to a school of thought selected from the list provided in Unit 3 Topic 2"; "arrive at a conclusion about the applicability of claims, arguments and ideas from the philosophical school of thought to an aspect of contemporary society"; "respond in the form of an analytical essay." Teacher stimulus "includes key philosophical texts and/or key philosophical arguments and concepts to be used" and "includes claims, arguments, ideas and/or theories from more than one perspective".
+
+### Social contract in Unit 4 (p. 22), context for `social-contract-critique`
+Topic 1 (Rights), Explain: "social contract theory, e.g. Thomas Hobbes, John Locke"; "John Rawls’s veil of ignorance".
+
 ## Unit 2, Topic 2: Philosophy of science (p. 15)
 
 Topic description: "In this topic, students will explore and demonstrate how the fundamentals of reason are used within science to create new knowledge. This includes the use of deduction through the hypothetico–deductive method (falsification) and the use of induction through the use of analogy and generalisation. Students will use this knowledge to assess the status of knowledge claims within science."
