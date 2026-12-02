@@ -28,7 +28,7 @@ The slogan "the personal is political" sums up the critique. It became widely kn
 
 ## Replies
 
-Defenders of the distinction reply that a private sphere protects freedom: families, friendships and intimate life should not be run by the state. Many feminists accept part of this. Okin, for example, insists that challenging the dichotomy "does not necessarily mean denying the usefulness of a concept of privacy or the value of privacy in human life" (1989, p. 127). The question is where the line should fall, and whether the state may act on what happens inside the family, as it now does in cases of domestic violence.
+Defenders of the distinction reply that a private sphere protects freedom: families, friendships and intimate life should not be run by the state. Many feminists accept part of this. Okin, for example, insists that challenging the dichotomy "does not necessarily mean denying the usefulness of a concept of privacy or the value of privacy itself in human life" (1989, p. 127). The question is where the line should fall, and whether the state may act on what happens inside the family, as it now does in cases of domestic violence.
 
 ## Related concepts
 [Feminist philosophy](feminist-philosophy) · [Feminist critique of the social contract](social-contract-critique) · [Liberal feminism](liberal-feminism) · [Radical feminism](radical-feminism) · [Simone de Beauvoir](de-beauvoir) · [Patriarchy and oppression](patriarchy)

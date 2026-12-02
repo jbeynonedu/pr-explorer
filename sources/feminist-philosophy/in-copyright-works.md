@@ -101,6 +101,6 @@ Text extracted with `pdftotext` (OCR in the Pateman, Okin and Gilligan scans; th
 - Germaine Greer, *The Female Eunuch* (1970): placement as radical/liberation feminist; Australian.
 
 ## Added at Drafted (2 Dec 2026)
-- Okin 1989, p. 127, EXACT (John's PDF): "Challenging the dichotomy does not necessarily mean denying the usefulness of a concept of privacy or the value of privacy in human life." (OCR shows a stray "1 - self" between "privacy" and "in human life"; confirm on the page.)
+- Okin 1989, p. 127, EXACT (John's PDF): "Challenging the dichotomy does not necessarily mean denying the usefulness of a concept of privacy or the value of privacy itself in human life." (checked against the page image). Same page: feminists mean this by saying "the personal is political," "sometimes adding the corollary "the political is personal.""
 - hooks 2000, Introduction, EXACT (search; bwss.org and Pluto Press reproductions): "To end patriarchy (another way of naming the institutionalized sexism) we need to be clear that we are all participants in perpetuating sexism until we change our minds and hearts".
 - Pateman 1988, p. 3, EXACT (page image): "in the modern world, women are subordinated to men *as men*, or to men as a fraternity."
