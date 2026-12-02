@@ -77,7 +77,7 @@ The capabilities approach asks what each person involved is actually able to do 
 ## 1. Cultural imperialism
 
 A universal list of capabilities may impose one culture's values on others. Nussbaum takes the worry seriously: hasty judgements that a distant tradition is morally backward are "familiar legacies of colonialism and imperialism" (p. 30).
-*Reply:* she argues that refusing all cross-cultural judgement withholds criticism "where real evil and oppression are surely present" (p. 30), and that the list is deliberately general, to be specified differently in different societies. Compare [relativism](relativism).
+*Reply:* she argues that refusing all cross-cultural judgement withholds criticism "where real evil and oppression are surely present" (p. 30). Compare [relativism](relativism).
 
 ## 2. Paternalism
 
