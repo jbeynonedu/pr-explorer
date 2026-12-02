@@ -1,6 +1,6 @@
 # Section 12: Feminist philosophy — section-wide brief notes
 
-Briefed stage, 2 Dec 2026. **Revised proposal after John's unit material and first answers (2 Dec 2026): awaiting scope approval.** Every name, date, edition and attribution here is a planning note, checked at Sourced; none goes into an entry unsourced.
+Briefed stage, 2 Dec 2026. **Scope approved by John, 2 Dec 2026** (decisions 1–12 below; where they differ from the proposals, the decisions win). Entry briefs: `briefs/<id>.md`. Every name, date, edition and attribution here is a planning note, checked at Sourced; none goes into an entry unsourced.
 
 ## Syllabus dot points (verbatim, Unit 3 Topic 2, pp. 19–20)
 Full text, with the IA2 specification (p. 29) and the Unit 4 social contract dot points (p. 22): `sources/syllabus/dot-points.md`, "Unit 3, Topic 2". Checked against the syllabus PDF (v1.3, January 2026), 2 Dec 2026.
@@ -47,8 +47,13 @@ Uploaded to chat 2 Dec 2026; not committed (the repo is public).
 5. **Shared contemporary case: *Giggle v Tickle* and access to single-sex spaces** (John's 2027 IA2 issue).
 6. Drafting order as proposed, plus the thinkers used in this year's task.
 7. **All key thinkers of the 2027 task are covered**: de Beauvoir, Butler, Firestone, MacKinnon, Nussbaum.
+8. **Authentication (round 2, option b):** each theory is applied to the case **in prose only**; the standard-form argument and premise-by-premise evaluation are on the thinker's core claim, not on the access question. Students do the application work.
+9. **No `stock` or `hooks` entries for now.** The sex-based position on the case is still stated as its defenders state it (in `sex-gender`, from fetched sources), and intersectionality sits in the hub's strands map.
+10. **Questions to explore**: in the hub and in each thinker entry (de Beauvoir, Butler, Firestone, MacKinnon, Nussbaum), written fresh, not copied from John's unit.
+11. **Key terms**: `sex-gender`, `patriarchy`, `public-private` only.
+12. **Drafting order**: feminist-philosophy → sex-gender → patriarchy → public-private → wollstonecraft → liberal-feminism → radical-feminism → care-ethics → de-beauvoir → butler → firestone → mackinnon → nussbaum → social-contract-critique. The tracker rows follow this order.
 
-## Revised entry list (proposal)
+## Approved entry list (14 entries; rows 15–16 not added)
 
 | # | Entry | Type | Proposed words | Change |
 | --- | --- | --- | --- | --- |
@@ -75,7 +80,7 @@ Uploaded to chat 2 Dec 2026; not committed (the repo is public).
 
 **Shared case** (*Giggle v Tickle*; single-sex spaces; *For Women Scotland*): facts and legal position from the judgments and official sources, reported neutrally; each side's case set out as its defenders would state it, with no verdict. Stated once in `sex-gender` (the facts and the two legal positions); the thinker and school entries apply their ideas to it and link back.
 
-## Scope questions for John (round 2)
+## Round 2 questions (answered: decisions 8–12)
 1. **Authentication**: the Explorer is public and your students will use it during this task. If every thinker entry sets out the "category of woman → law and policy" argument for single-sex spaces in standard form and evaluates it, the entries become a large part of the essay. Options: (a) apply each theory to the case fully, standard form and evaluation included; (b) apply each theory to the case in prose only (what it implies, the main tensions), and put the standard-form argument and premise-by-premise evaluation on the thinker's core claim, not on the access question; (c) use a neighbouring case for the worked arguments (e.g. women's sport eligibility) and mention single-sex spaces in prose.
 2. **Balance**: of this year's thinkers, Butler argues against fixed sex-based categories; the gender-critical position on the case appears only in Foster's article. For the even-handedness you asked for, add `stock` (your 2026 unit) as the philosopher who defends it? And `hooks` (intersectionality, 2026 unit), or keep her in the hub's strands map only?
 3. **Questions to explore** (your Q7): the style guide's name for a short closing section of 2–3 open questions for discussion or essays, used where the syllabus has a "generate questions and theses" dot point. It is the Explorer's version of your Discussion Questions. Proposed: in the hub and each thinker entry (written fresh, not copied from your unit). OK?
