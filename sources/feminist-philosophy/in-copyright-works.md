@@ -99,3 +99,8 @@ Text extracted with `pdftotext` (OCR in the Pateman, Okin and Gilligan scans; th
 - SEP reference entries (structure; authors from copyright lines): "Feminist Perspectives on Sex and Gender" (Mikkola), "Feminist Ethics", "Liberal Feminism", "Feminist Political Philosophy", "Feminist Perspectives on Power", "Intersectionality", "Simone de Beauvoir" (Bergoffen and Burke; dates 1908–1986 confirmed from search excerpt), "Mary Wollstonecraft" (dates 1759–1797 confirmed), "Feminist Perspectives on Sex Markets" (pornography debate), "Contractarianism". The WebFetch of SEP "feminism-gender" stalled on a permission prompt (2 Dec 2026).
 - MacKinnon and Dworkin's anti-pornography ordinance (1983–84) and the liberal and sex-positive replies (e.g. *American Booksellers v. Hudnut*, 1985): for `radical-feminism`.
 - Germaine Greer, *The Female Eunuch* (1970): placement as radical/liberation feminist; Australian.
+
+## Added at Drafted (2 Dec 2026)
+- Okin 1989, p. 127, EXACT (John's PDF): "Challenging the dichotomy does not necessarily mean denying the usefulness of a concept of privacy or the value of privacy in human life." (OCR shows a stray "1 - self" between "privacy" and "in human life"; confirm on the page.)
+- hooks 2000, Introduction, EXACT (search; bwss.org and Pluto Press reproductions): "To end patriarchy (another way of naming the institutionalized sexism) we need to be clear that we are all participants in perpetuating sexism until we change our minds and hearts".
+- Pateman 1988, p. 3, EXACT (page image): "in the modern world, women are subordinated to men *as men*, or to men as a fraternity."
