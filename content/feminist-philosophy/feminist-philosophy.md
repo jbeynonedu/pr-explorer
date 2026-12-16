@@ -4,7 +4,7 @@ title: Feminist philosophy
 type: term
 units: [3]
 section: feminist-philosophy
-status: drafted
+status: checked
 related: [sex-gender, patriarchy, public-private, liberal-feminism, radical-feminism, de-beauvoir, butler, firestone, mackinnon, nussbaum, descriptive-normative, hasty-generalisation]
 sources: [hooks-2000, crenshaw-1989, sep-feminist-political-philosophy, sep-liberal-feminism, sep-feminist-power, sep-feminist-ethics, sep-feminism-gender, thinker-dates]
 ---
@@ -13,7 +13,7 @@ sources: [hooks-2000, crenshaw-1989, sep-feminist-political-philosophy, sep-libe
 
 **Feminist philosophy is philosophy that examines the subordination of women and asks how ideas about sex and gender shape our theories, institutions and knowledge.** It is not a single doctrine. It is a family of positions that agree women have been treated unjustly and disagree, sometimes sharply, about why, about what justice for women requires, and even about who counts as a woman.
 
-Start here. This entry gives the shared core and a map of the school; the other key terms give the concepts the five thinkers rely on.
+Start here. This entry gives the shared core and a map of the school; the other key terms give the concepts that the thinkers covered here rely on.
 
 ## Two kinds of core claim
 
@@ -44,19 +44,19 @@ The key terms, in order:
 4. **[The public/private distinction](public-private):** the line liberal theory draws between politics and the household, the claim that "the personal is political", and the feminist critique of the social contract.
 5. **[Liberal feminism](liberal-feminism)** and 6. **[Radical feminism](radical-feminism):** the two strands most of the thinkers below build on or argue against.
 
-## Where the five thinkers fit
+## Where the thinkers fit
 
 The strands differ on what women's subordination consists in, what causes it, and what would end it. Many thinkers fit more than one.
 
 | Thinker | Strand | Core idea |
 | --- | --- | --- |
 | [Simone de Beauvoir](de-beauvoir) (1908–1986) | Existentialist feminism | Woman has been made the "Other"; "woman" is a situation and a becoming, not a fixed nature. |
-| [Shulamith Firestone](firestone) (1945–2012) | Radical feminism | Women's subordination is rooted in the biology of reproduction, so liberation must reach it. |
+| [Shulamith Firestone](firestone) (1945–2012) | Radical feminism | Women form a "sex class" rooted in the biology of reproduction; liberation means ending the sex distinction itself. |
 | [Catharine MacKinnon](mackinnon) | Radical feminism | Sex inequality is a matter of dominance, not of sameness or difference. |
 | [Martha Nussbaum](nussbaum) | Liberal feminism | Justice for women means securing what each person is actually able to do and be. |
-| [Judith Butler](butler) | Poststructuralist feminism | Gender (and on some views sex) is produced by repeated practices and norms. |
+| [Judith Butler](butler) | Poststructuralist feminism | Gender is *performative*: produced by repeated acts and norms. Sex itself may be as culturally constructed as gender. |
 
-Two other strands are worth knowing by name. The **ethics of care**, associated with Carol Gilligan and Nel Noddings (1929–2022), holds that moral theory has neglected care, relationships and dependency. **Intersectional feminism** holds that sexism interlocks with racism, class and other systems of oppression. The legal scholar Kimberlé Crenshaw introduced the term **intersectionality** in 1989, arguing that "any analysis that does not take intersectionality into account cannot sufficiently address the particular manner in which Black women are subordinated" ("Demarginalizing the Intersection of Race and Sex", p. 140).
+Other strands include these two. The **ethics of care**, associated with Carol Gilligan and Nel Noddings (1929–2022), holds that moral theory has neglected care, relationships and dependency. **Intersectional feminism** holds that sexism interlocks with racism, class and other systems of oppression. The legal scholar Kimberlé Crenshaw introduced the term **intersectionality** in 1989, arguing that "any analysis that does not take intersectionality into account cannot sufficiently address the particular manner in which Black women are subordinated" ("Demarginalizing the Intersection of Race and Sex", p. 140).
 
 ## Disputes
 

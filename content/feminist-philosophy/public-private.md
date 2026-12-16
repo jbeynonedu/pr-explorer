@@ -4,7 +4,7 @@ title: The public/private distinction
 type: term
 units: [3]
 section: feminist-philosophy
-status: drafted
+status: checked
 related: [feminist-philosophy, social-contract-hobbes, social-contract-locke, veil-of-ignorance, modus-ponens, liberal-feminism, radical-feminism, de-beauvoir, patriarchy]
 sources: [hanisch-1969, pateman-1988, okin-1989, sep-feminist-political-philosophy]
 ---
@@ -30,7 +30,7 @@ The slogan "the personal is political" sums up the critique. It became widely kn
 
 Social contract theory explains political authority as the result of an agreement among free and equal individuals. In the classic theories of Thomas Hobbes (1588–1679) and John Locke (1632–1704), people in a "state of nature" without government agree to set up a political authority that protects them. In the twentieth century John Rawls (1921–2002) gave the idea a new form: the principles of justice are those that people would choose in an "original position", behind a "veil of ignorance" that hides their own place in society. These theories are set out in [Hobbes](social-contract-hobbes), [Locke](social-contract-locke) and [Rawls's veil of ignorance](veil-of-ignorance). Feminist critics argue that the contract story leaves out the private sphere.
 
-**Pateman: the sexual contract.** Carole Pateman argues that "Standard accounts of social contract theory do not discuss the whole story" (*The Sexual Contract*, 1988, p. 1): "The social contract is a story of freedom; the sexual contract is a story of subjection" (p. 2). According to Pateman, "With the exception of Hobbes, the classic theorists claim that women naturally lack the attributes and capacities of 'individuals'" (p. 6), yet they hold that women can and must enter the marriage contract, which places a wife under her husband. On her account, the freedom the social contract creates is men's freedom: "Civil freedom is not universal. Civil freedom is a masculine attribute and depends upon patriarchal right" (p. 2).
+**Pateman: the sexual contract.** Carole Pateman argues that "Standard accounts of social contract theory do not discuss the whole story" (*The Sexual Contract*, 1988, p. 1): "The social contract is a story of freedom; the sexual contract is a story of subjection" (p. 2). According to Pateman, "With the exception of Hobbes, the classic theorists claim that women naturally lack the attributes and capacities of 'individuals'" (p. 6), yet all the classic theorists, Hobbes included, insist that in civil society women "not only can but must enter into the marriage contract" (p. 6), which places a wife under her husband. On her account, the freedom the social contract creates is men's freedom: "Civil freedom is not universal. Civil freedom is a masculine attribute and depends upon patriarchal right" (p. 2).
 
 **Okin: Rawls and the family.** Okin built on Rawls's *A Theory of Justice* (1971) but argued that it did not apply its principles to the family, because Rawls's parties are heads of households: "since those in the original position are the heads or representatives of families, they are not in a position to determine questions of justice within families" (1989, p. 94).
 
@@ -51,11 +51,11 @@ Dictionary:
 C. ~F
 ```
 
-This is [modus ponens](modus-ponens), so it is [valid](valid); the dispute is over whether premise 2 is a fair reading of Rawls.
+This is [modus ponens](modus-ponens), so it is [valid](valid); the dispute is over the premises, and over whether Rawls's theory can be repaired.
 
-**Repair or reject?** Okin thinks contract theory can be repaired: put sex behind the veil of ignorance and treat the family as a basic institution, and "constructive feminist criticism of these contemporary institutions follows" (p. 101). Pateman doubts this, since on her account "contract is the means through which modern patriarchy is constituted" (p. 2). Liberal feminists side with repair: the fault lies in the theorists' assumptions about women, not in the idea of contract itself.
+**Repair or reject?** Liberal feminists reply that the fault lies in the theorists' assumptions about women, not in the idea of contract itself. Okin thinks contract theory can be repaired: put sex behind the veil of ignorance and treat the family as a basic institution, and "constructive feminist criticism of these contemporary institutions follows" (p. 101). Pateman doubts this, since on her account "contract is the means through which modern patriarchy is constituted" (p. 2).
 
-## Replies
+## Defending the private sphere
 
 Defenders of the distinction reply that a private sphere protects freedom: families, friendships and intimate life should not be run by the state. Many feminists accept part of this. Okin, for example, insists that challenging the dichotomy "does not necessarily mean denying the usefulness of a concept of privacy or the value of privacy itself in human life" (1989, p. 127). The question is where the line should fall, and whether the state may act on what happens inside the family, as it now does in cases of domestic violence.
 
@@ -64,6 +64,6 @@ Defenders of the distinction reply that a private sphere protects freedom: famil
 
 ## Sources
 - Hanisch, C., "The Personal Is Political" (February 1969; published in *Notes from the Second Year: Women's Liberation*, 1970), with her introduction of January 2006 (carolhanisch.org).
-- Pateman, C., *The Sexual Contract* (Stanford: Stanford University Press, 1988), pp. 1, 2, 3, 6.
+- Pateman, C., *The Sexual Contract* (Stanford: Stanford University Press, 1988), pp. 1, 2, 6.
 - Okin, S. M., *Justice, Gender, and the Family* (New York: Basic Books, 1989), pp. 14, 94, 101, 110–111, 127.
 - Howard, K. B., "Feminist Political Philosophy", *Stanford Encyclopedia of Philosophy* (rev. 15 Dec 2023) §2.1 (public/private critique; Pateman; Okin and Rawls).

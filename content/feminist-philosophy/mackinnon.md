@@ -4,7 +4,7 @@ title: Catharine MacKinnon
 type: theory
 units: [3]
 section: feminist-philosophy
-status: drafted
+status: checked
 related: [radical-feminism, feminist-philosophy, liberal-feminism, patriarchy, sex-gender, firestone, constructive-dilemma, valid, sound]
 sources: [mackinnon-1987, sep-feminist-power, sep-sex-markets, hudnut-1985, case-single-sex-spaces]
 ---
@@ -96,10 +96,10 @@ Critics, including Wendy Brown and Judith Butler, argue that MacKinnon's account
 
 ## 3. Pornography and speech
 
-MacKinnon and the writer Andrea Dworkin (1946–2005) drafted civil-rights ordinances against pornography. The Minneapolis ordinance was vetoed by the city's mayor (1984); the Indianapolis version was struck down as a violation of freedom of speech (*American Booksellers Ass'n v. Hudnut*, 1985). The ordinances would have allowed people harmed by pornography to bring civil claims against those who make and sell it. The other side of the debate:
+MacKinnon and the writer Andrea Dworkin (1946–2005) drafted civil-rights ordinances against pornography. The Minneapolis ordinance was vetoed by the city's mayor (1984); the Indianapolis version was held unconstitutional as a violation of freedom of speech (*American Booksellers Ass'n v. Hudnut*, 1984; affirmed on appeal, 1985). The ordinances would have allowed people harmed by pornography to bring civil claims against those who make and sell it. The other side of the debate:
 
-- **Free speech.** In *Hudnut*, affirmed by the US Supreme Court in 1986, Judge Frank Easterbrook accepted that depictions of subordination tend to perpetuate subordination, but held that this "simply demonstrates the power of pornography as speech".
-- **Sex-positive feminism.** Feminists such as Carole Vance and Gayle Rubin argued that the anti-pornography position was repressive and denied women's sexual agency; the Feminist Anti-Censorship Task Force opposed the ordinance.
+- **Free speech.** In *Hudnut*, affirmed by the US Supreme Court in 1986, Judge Easterbrook accepted that depictions of subordination tend to perpetuate subordination, but held that this "simply demonstrates the power of pornography as speech".
+- **Sex-positive feminism.** Feminists such as Carole Vance and Gayle Rubin argued that the anti-pornography position was repressive and denied women's sexual agency; the Feminist Anti-Censorship Task Force opposed the Indianapolis ordinance in *Hudnut*.
 - **Harm versus subordination.** Some philosophers argue that pornography can cause harm without itself constituting subordination.
 
 *Reply:* MacKinnon and Dworkin treat pornography as a practice of sex discrimination, not only as expression, so that the question is what it does, not just what it says. Whether it does what they claim is the empirical and legal core of the debate.
@@ -113,7 +113,7 @@ Critics ask whether the dominance approach gives courts a usable test. MacKinnon
 ## How to evaluate MacKinnon's argument
 
 1. **Check validity.** The dilemma is valid (constructive dilemma).
-2. **Premises 1 and 2:** is "the same as men" really a male standard, or can sameness be measured against a shared human standard? Compare Mary Wollstonecraft (1759–1797), who aimed at "a character as a human being, regardless of the distinction of sex" (*A Vindication of the Rights of Woman*, 1792, Introduction; see [Wollstonecraft](liberal-feminism)).
+2. **Premises 1 and 2:** is "the same as men" really a male standard, or can sameness be measured against a shared human standard? Compare Mary Wollstonecraft (1759–1797), who aimed at "a character as a human being, regardless of the distinction of sex" (*A Vindication of the Rights of Woman*, 1792, Introduction; see [liberal feminism](liberal-feminism)).
 3. **The dominance thesis:** what evidence supports the claim that dominance comes before difference? Is it an empirical claim, an interpretation, or a choice of what to focus on?
 4. **Practicality:** can a legal approach without "abstract standards" be applied fairly and predictably?
 

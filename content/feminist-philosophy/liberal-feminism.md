@@ -4,8 +4,8 @@ title: Liberal feminism
 type: term
 units: [3]
 section: feminist-philosophy
-status: drafted
-related: [feminist-philosophy, nussbaum, mackinnon, radical-feminism, public-private, kantian-ethics, utilitarianism, modus-ponens, valid, hidden-premise]
+status: checked
+related: [feminist-philosophy, nussbaum, mackinnon, radical-feminism, public-private, kantian-ethics, utilitarianism, modus-ponens, valid]
 sources: [sep-liberal-feminism, mill-1869, taylor-mill-1851, wollstonecraft-1792, sep-wollstonecraft, okin-1989, nussbaum-1999, mackinnon-1987, thinker-dates]
 ---
 
@@ -40,7 +40,7 @@ This is [modus ponens](modus-ponens), so it is [valid](valid). Much early libera
 
 ## The founders: Wollstonecraft and the Mills
 
-**Mary Wollstonecraft** (1759–1797) argued in *A Vindication of the Rights of Woman* (1792) that virtue depends on reason: "it is a farce to call any being virtuous whose virtues do not result from the exercise of its own reason" (ch. II). Women's apparent weakness, she argued, comes not from nature but from "a false system of education", written by men who saw women as "alluring mistresses" rather than "rational wives" (Introduction). So women should be educated as rational human beings. Her book criticises existing ideas about educating women, "most notably Rousseau's Emile (1762)", as the *Stanford Encyclopedia of Philosophy* puts it. Of Jean-Jacques Rousseau (1712–1778) she wrote: "I do not wish them to have power over men; but over themselves" (ch. IV).
+**Mary Wollstonecraft** (1759–1797) argued in *A Vindication of the Rights of Woman* (1792) that virtue depends on reason: "it is a farce to call any being virtuous whose virtues do not result from the exercise of its own reason" (ch. II). She attributed women's apparent weakness, in part, to "a false system of education, gathered from the books written on this subject by men", who were "more anxious to make them alluring mistresses than rational wives" (Introduction). So women should be educated as rational human beings. Her book criticises existing ideas about educating women, "most notably Rousseau's Emile (1762)", as the *Stanford Encyclopedia of Philosophy* puts it. Jean-Jacques Rousseau (1712–1778) had warned that educated women would have less power over men; she replied: "This is the very point I aim at. I do not wish them to have power over men; but over themselves" (ch. IV).
 
 **John Stuart Mill** (1806–1873) made the same point about nature and upbringing in *The Subjection of Women* (1869):
 
@@ -52,7 +52,7 @@ In other words: we cannot tell what women are capable of by observing women whos
 
 ## Liberal feminism today
 
-- **Classical-liberal (equity) feminists** see themselves as heirs to Wollstonecraft and the Mills. They hold that feminism's political task is to secure women's rights against coercion, that in countries such as the United States this task has largely been achieved, and that remaining differences in outcomes are mainly due to women's own choices.
+- **Classical-liberal feminists**, some of whom are called *equity feminists*, see themselves as heirs to Wollstonecraft and the Mills. They hold that feminism's political task is to secure women's rights against coercion, that in countries such as the United States this task has largely been achieved, and that remaining differences in outcomes are mainly due to women's own choices.
 - **Egalitarian-liberal feminists** argue that equal rights on paper are not enough: women's autonomy depends on social conditions, which the state should help secure. Susan Moller Okin (1946–2004) argued that justice must reach into the family (see [the public/private distinction](public-private)). [Martha Nussbaum](nussbaum) argues that justice should be measured by what each person is actually able to do and to be, treating each person as an end, "rather than as a means to the ends of others" (*Sex and Social Justice*, 1999, p. 10).
 
 Some egalitarian-liberal feminists, Nussbaum among them, draw on [Kantian ethics](kantian-ethics) and its idea of persons as ends. Mill, by contrast, was a utilitarian (see [utilitarianism](utilitarianism)).
@@ -60,7 +60,7 @@ Some egalitarian-liberal feminists, Nussbaum among them, draw on [Kantian ethics
 ## Criticisms
 
 - **Equality on male terms.** Radical feminists argue that liberal equality measures women against men. Catharine MacKinnon writes that under the "sameness" standard, "women are measured according to our correspondence with man, our equality judged by our proximity to his measure" (*Feminism Unmodified*, 1987, p. 34). See [radical feminism](radical-feminism) and [MacKinnon](mackinnon).
-- **Neglect of dependency and care.** Care ethicists such as Virginia Held and Eva Feder Kittay argue that liberalism pictures people as independent, self-sufficient adults, and neglects the dependency of children, the sick and the old, and the care work, mostly done by women, that meets it. Okin replies that liberal principles, properly applied, require justice in the family, including "the facilitation and encouragement of equally shared parenting" (*Justice, Gender, and the Family*, 1989, p. 175).
+- **Neglect of dependency and care.** Care ethicists such as Virginia Held and Eva Feder Kittay argue that liberalism pictures people as independent, self-sufficient adults, and neglects the dependency of children, the sick and the old, and the care work, mostly done by women, that meets it. Okin's work offers a reply: liberal principles, properly applied, require justice in the family, including "the facilitation and encouragement of equally shared parenting" (*Justice, Gender, and the Family*, 1989, p. 175).
 - **Against equity feminism.** Egalitarian feminists argue that the classical-liberal view underestimates continuing sex discrimination, and that treating men and women identically can disadvantage women whose situations differ.
 
 ## Questions to explore
