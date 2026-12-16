@@ -13,7 +13,6 @@ sources: [sep-feminism-gender, beauvoir-parshley, butler-1999, case-single-sex-s
 
 **In the distinction as it is usually drawn, *sex* refers to biological features (chromosomes, hormones, reproductive anatomy), and *gender* to the social meanings, roles, norms and identities attached to them.** The slogan often used for this view is that gender is "the social interpretation of sex".
 
-<!-- tab: The distinction -->
 ## Why feminists drew it
 
 Feminists adopted the distinction mainly to answer *biological determinism*: the view that women's social position follows from their biology. If many differences between women and men are social, they are not fixed, and inequality is not inevitable. [Simone de Beauvoir](de-beauvoir) (1908–1986) is often credited with an early statement of the idea in *The Second Sex* (1949): "One is not born, but rather becomes, a woman".
@@ -25,7 +24,6 @@ Feminists adopted the distinction mainly to answer *biological determinism*: the
 - **Sex-based (gender-critical) view.** Others hold that sex is a real biological category and that "woman" names it. The philosopher Alex Byrne argues that "women are adult human females–nothing more, and nothing less". Kathleen Stock, as her publisher summarises her book, criticises the view that an inner gender identity is more socially significant than biological sex.
 - **Trans-inclusive views.** Others offer accounts of "woman" that include trans women. Talia Mae Bettcher argues that "woman" has more than one legitimate meaning, including one used in trans communities; Katharine Jenkins proposes two concepts of woman, one for gender as a social class and one for gender as an identity.
 
-<!-- tab: The current debate -->
 ## Who counts as a woman?
 
 The distinction now sits at the centre of a debate about who counts as a woman, in law and in feminist politics. Each side's case, as its defenders put it:
@@ -47,7 +45,6 @@ Supporters of the decision, such as Paula Gerber of Monash University, argued th
 
 By contrast, in *For Women Scotland Ltd v The Scottish Ministers* [2025] UKSC 16, the UK Supreme Court held that "woman" and "sex" in the UK's *Equality Act 2010* refer to biological sex, while stressing that trans people remain protected from discrimination. The two courts were interpreting different statutes; neither decision settles the philosophical question of what a woman is.
 
-<!-- tabs-end -->
 ## Related concepts
 [Feminist philosophy](feminist-philosophy) · [Simone de Beauvoir](de-beauvoir) · [Judith Butler](butler) · [Patriarchy and oppression](patriarchy) · [Radical feminism](radical-feminism) · [Liberal feminism](liberal-feminism)
 
