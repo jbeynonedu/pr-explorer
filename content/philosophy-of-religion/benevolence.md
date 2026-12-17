@@ -4,7 +4,7 @@ title: Benevolence
 type: term
 units: [2]
 section: philosophy-of-religion
-status: approved
+status: live
 related: [god, good, evil, omnipotence, omniscience, problem-of-evil]
 sources: [sep-theological-voluntarism, sep-concepts-of-god, sep-problem-of-evil, iep-logical-problem-of-evil]
 ---

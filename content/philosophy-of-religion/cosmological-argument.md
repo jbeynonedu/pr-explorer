@@ -4,7 +4,7 @@ title: Cosmological arguments
 type: argument
 units: [2]
 section: philosophy-of-religion
-status: approved
+status: live
 related: [god, ontological-argument, teleological-argument, composition-division, valid, sound, modus-ponens, hidden-premise, deductive-vs-inductive]
 sources: [aquinas-summa, hume-dialogues, sep-cosmological-argument, thinker-dates]
 ---

@@ -4,7 +4,7 @@ title: Shulamith Firestone
 type: theory
 units: [3]
 section: feminist-philosophy
-status: approved
+status: live
 related: [radical-feminism, feminist-philosophy, patriarchy, sex-gender, analogy, faulty-analogy, strong-weak, mackinnon]
 sources: [firestone-1970, hanisch-1969, case-single-sex-spaces, thinker-dates]
 ---

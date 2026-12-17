@@ -4,7 +4,7 @@ title: Catharine MacKinnon
 type: theory
 units: [3]
 section: feminist-philosophy
-status: approved
+status: live
 related: [radical-feminism, feminist-philosophy, liberal-feminism, patriarchy, sex-gender, firestone, constructive-dilemma, valid, sound]
 sources: [mackinnon-1987, sep-feminist-power, case-single-sex-spaces]
 ---

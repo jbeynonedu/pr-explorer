@@ -4,7 +4,7 @@ title: Popper's demarcation problem
 type: argument
 units: [2]
 section: philosophy-of-science
-status: approved
+status: live
 related: [falsification, pseudoscience, hypothetico-deductive, modus-tollens, hypothetical-syllogism, necessary-sufficient, induction-in-science, empiricism, reasoning-in-science]
 sources: [popper-conjectures-refutations, popper-lsd, kuhn-1970, lakatos-science-pseudoscience, laudan-1983, sep-pseudo-science, thinker-dates]
 ---

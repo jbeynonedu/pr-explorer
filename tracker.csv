@@ -1,128 +1,128 @@
 id,title,type,units,section_no,section,status,phase0_exemplar,notes
-argument,Argument,term,1,1,Building blocks,approved,,Approved by John 25 Nov 2026.
-claim,Claim,term,1,1,Building blocks,approved,,Approved by John 25 Nov 2026.
-proposition,Proposition,term,1,1,Building blocks,approved,yes,Approved by John 25 Nov 2026.
-premise,Premise,term,1,1,Building blocks,approved,,Approved by John 25 Nov 2026.
-conclusion,Conclusion,term,1,1,Building blocks,approved,,Approved by John 25 Nov 2026.
-hidden-premise,Hidden premise,term,1,1,Building blocks,approved,,Syllabus: identify hidden premises. Approved by John 25 Nov 2026.
-standard-form,Standard form,term,1,1,Building blocks,approved,,"Syllabus: arrange premises and conclusions into standard argument form. Approved by John 25 Nov 2026.; Interactive added 18 Dec 2026 (standard form tagger); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026"
-purposes-of-argument,"Purposes of argument (explain, justify, analyse, evaluate)",term,1,1,Building blocks,approved,,May split into four terms. Approved by John 25 Nov 2026.
-descriptive-normative,Descriptive and normative claims,term,1,1,Building blocks,approved,,Not a syllabus term; in plan; supports is-ought. Approved by John 25 Nov 2026.
-deduction,Deduction,term,1,2,Deduction,approved,,Approved by John 26 Nov 2026.
-deductive-vs-inductive,The distinction between deductive and inductive arguments,term,1,2,Deduction,approved,,"Syllabus Explain dot point. Approved by John 26 Nov 2026.; Interactive added 18 Dec 2026 (sorting drill); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026"
-valid,Deductively valid and invalid,term,1,2,Deduction,approved,,"Approved by John 26 Nov 2026.; Interactive added 18 Dec 2026 (name-the-form drill); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026"
-sound,Sound and unsound,term,1,2,Deduction,approved,,Approved by John 26 Nov 2026.
-necessary-sufficient,Necessary and sufficient conditions,term,1;2;3;4,2,Deduction,approved,,Approved by John 26 Nov 2026.
-classifying-arguments,Classifying arguments,term,1;2;3;4,2,Deduction,approved,,"Syllabus: classify arguments, e.g. inductive/deductive, argument type. Approved by John 26 Nov 2026."
-limits-of-deduction,Limitations of deduction,term,1,2,Deduction,approved,,Approved by John 26 Nov 2026.
-logical-operators,"Logical operators (~, &, ∨, ⊃)",term,1;2;3;4,3,Symbolic logic,approved,,Includes operator truth tables. Approved by John 26 Nov 2026.
-translating-symbolising,Translating and symbolising propositions,term,1;2;3;4,3,Symbolic logic,approved,,Approved by John 26 Nov 2026.
-modus-ponens,Modus ponens,logic-form,1,3,Symbolic logic,approved,,Approved by John 26 Nov 2026.
-modus-tollens,Modus tollens,logic-form,1,3,Symbolic logic,approved,yes,Approved by John 25 Nov 2026.
-hypothetical-syllogism,Hypothetical syllogism,logic-form,1,3,Symbolic logic,approved,,Approved by John 26 Nov 2026.
-disjunctive-syllogism,Disjunctive syllogism,logic-form,1,3,Symbolic logic,approved,,Approved by John 26 Nov 2026.
-constructive-dilemma,Constructive dilemma,logic-form,1,3,Symbolic logic,approved,,Approved by John 26 Nov 2026.
-affirming-the-consequent,Affirming the consequent,logic-form,1,3,Symbolic logic,approved,,Formal fallacy. Approved by John 26 Nov 2026.
-denying-the-antecedent,Denying the antecedent,logic-form,1,3,Symbolic logic,approved,,Formal fallacy. Approved by John 26 Nov 2026.
-informal-fallacy,Informal fallacies,term,1;2;3;4,4,Informal fallacies,approved,,"Section overview; added by John 26 Nov 2026. Draft after ad hominem exemplar. Approved by John 26 Nov 2026.; Interactive added 18 Dec 2026 (spot-the-fallacy drill); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026"
-ad-populum,Ad populum (illicit appeal to popular opinion/bandwagon fallacy),fallacy,1,4,Informal fallacies,approved,,Approved by John 26 Nov 2026.
-appeal-to-nature,Illicit appeal to nature,fallacy,1,4,Informal fallacies,approved,,Approved by John 26 Nov 2026.
-tu-quoque,Tu quoque (illicit appeal to hypocrisy),fallacy,1,4,Informal fallacies,approved,,Approved by John 26 Nov 2026.
-ad-hominem,Ad hominem (abusive and circumstantial),fallacy,1,4,Informal fallacies,approved,yes,Fallacy exemplar. Approved by John 26 Nov 2026.
-post-hoc,Post hoc ergo propter hoc (false cause),fallacy,1,4,Informal fallacies,approved,,Approved by John 26 Nov 2026.
-ad-verecundiam,Ad verecundiam (appeal to the wrong authority),fallacy,1,4,Informal fallacies,approved,,Approved by John 26 Nov 2026.
-slippery-slope,Slippery slope,fallacy,1,4,Informal fallacies,approved,,Approved by John 26 Nov 2026.
-faulty-analogy,Faulty analogy,fallacy,1,4,Informal fallacies,approved,,Approved by John 26 Nov 2026.
-ad-misericordiam,Ad misericordiam (illicit appeal to emotion),fallacy,1,4,Informal fallacies,approved,,"Approved by John 26 Nov 2026.; Figure added 17 Dec 2026 (Remember Belgium poster); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026"
-gamblers-fallacy,Gambler's fallacy,fallacy,1,4,Informal fallacies,approved,,Approved by John 26 Nov 2026.
-composition-division,Composition/division,fallacy,1,4,Informal fallacies,approved,,Approved by John 26 Nov 2026.
-begging-the-question,Begging the question,fallacy,1,4,Informal fallacies,approved,,Approved by John 26 Nov 2026.
-hasty-generalisation,Hasty generalisation,fallacy,1,4,Informal fallacies,approved,,Approved by John 26 Nov 2026.
-is-ought,Is-ought fallacy,fallacy,1,4,Informal fallacies,approved,,Approved by John 26 Nov 2026.
-straw-man,Straw man,fallacy,1,4,Informal fallacies,approved,,Not in syllabus list; added by John 26 Nov 2026. Scope approved 26 Nov 2026. Approved by John 26 Nov 2026.
-induction,Induction,term,1,5,Induction,approved,,Approved by John 26 Nov 2026.
-analogy,Analogy,term,1;2,5,Induction,approved,,Syllabus: use of analogy in induction (Unit 1) and in science (Unit 2); Approved by John 26 Nov 2026.
-generalisation,Generalisation,term,1;2,5,Induction,approved,,"Approved by John 26 Nov 2026.; Interactive added 18 Dec 2026 (sampling simulator); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026"
-strong-weak,Inductively strong and weak,term,1,5,Induction,approved,,Approved by John 26 Nov 2026.
-problem-of-induction,Hume's problem of induction,argument,1;2,5,Induction,approved,,Also Unit 2 Topic 2 dot point; includes uniformity of nature (merged 26 Nov 2026); Approved by John 26 Nov 2026.
-true-false,True and false,term,1,6,Claims and reason in the real world,approved,,Approved by John 27 Nov 2026.
-plausible,Plausible,term,1,6,Claims and reason in the real world,approved,,Approved by John 27 Nov 2026.
-credible,Credible,term,1,6,Claims and reason in the real world,approved,,Approved by John 27 Nov 2026.
-justification-persuasion,Justification and persuasion,term,1,6,Claims and reason in the real world,approved,,"Approved by John 27 Nov 2026.; Figure added 17 Dec 2026 (two recruiting posters); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026"
-cognitive-bias,Cognitive bias,term,1,6,Claims and reason in the real world,approved,,Approved by John 27 Nov 2026.
-confirmation-bias,Confirmation bias,term,1,6,Claims and reason in the real world,approved,,Approved by John 27 Nov 2026.
-misuse-of-argument,"Use and misuse of argument (political discourse, advertising, scientific debate)",term,1,6,Claims and reason in the real world,approved,,"Approved by John 27 Nov 2026.; Figure added 17 Dec 2026 (patent-medicine ad); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026"
-religion,Religion,term,2,7,Philosophy of religion,approved,,"Figure added 17 Dec 2026 (ABS census chart); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026"
-god,"God (god, gods)",term,2,7,Philosophy of religion,approved,,
-omnipotence,Omnipotence,term,2,7,Philosophy of religion,approved,,
-omniscience,Omniscience,term,2,7,Philosophy of religion,approved,,
-benevolence,Benevolence,term,2,7,Philosophy of religion,approved,,
-good,Good,term,2;3,7,Philosophy of religion,approved,,Also a Unit 3 term; one shared entry proposed (section Q6)
-evil,Evil,term,2;3,7,Philosophy of religion,approved,,Also a Unit 3 term; one shared entry proposed (section Q6)
-ontological-argument,Ontological argument(s),argument,2,7,Philosophy of religion,approved,,Approved by John 30 Nov 2026
-cosmological-argument,Cosmological argument(s),argument,2,7,Philosophy of religion,approved,,Approved by John 30 Nov 2026
-teleological-argument,Teleological argument(s),argument,2,7,Philosophy of religion,approved,,Approved by John 30 Nov 2026
-problem-of-evil,The problem of evil/suffering,argument,2,7,Philosophy of religion,approved,,"Approved by John 30 Nov 2026; Figure added 17 Dec 2026 (Lisbon engraving); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026"
-falsification,Falsification (falsifiability),term,2,8,Philosophy of science,approved,,
-fallibility,Fallibility,term,2,8,Philosophy of science,approved,,
-realism,Realism,term,2,8,Philosophy of science,approved,,
-empiricism,Empiricism,term,2,8,Philosophy of science,approved,,
-hypothesis,Hypothesis,term,2,8,Philosophy of science,approved,,
-proof,Proof,term,2,8,Philosophy of science,approved,,
-cause,Cause,term,2,8,Philosophy of science,approved,,
-pseudoscience,Pseudoscience,term,2,8,Philosophy of science,approved,,
-reasoning-in-science,"The use of analogy, generalisation and deduction in science",term,2,8,Philosophy of science,approved,,
-induction-in-science,The problem of induction and scientific knowledge,argument,2,8,Philosophy of science,approved,,Builds on problem-of-induction; avoid repetition
-popper-demarcation,Popper's demarcation problem,argument,2,8,Philosophy of science,approved,,"Figure added 17 Dec 2026 (1919 eclipse plate); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026"
-hypothetico-deductive,The hypothetico-deductive method,term,2,8,Philosophy of science,approved,,"Type term with tabs (John, 30 Nov 2026); Figure added 17 Dec 2026 (Semmelweis chart); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026"
-mind,"Mind, brain and consciousness",term,2,9,Philosophy of mind,approved,,"Merges the consciousness, mind and brain terms (John, 1 Dec 2026)."
-free-will,Free will,term,2,9,Philosophy of mind,approved,,
-dualism,Dualism,term,2,9,Philosophy of mind,approved,,
-physicalism,Physicalism,term,2,9,Philosophy of mind,approved,,
-determinism,Determinism,term,2,9,Philosophy of mind,approved,,
-artificial-intelligence,Artificial intelligence (AI),term,2,9,Philosophy of mind,approved,,
-descartes-dualism,Descartes's mind-body dualism,argument,2,9,Philosophy of mind,approved,,
-jackson-qualia,Jackson's epiphenomenal qualia,argument,2,9,Philosophy of mind,approved,,
-chalmers-zombie,Chalmers's philosophical zombie,argument,2,9,Philosophy of mind,approved,,
-searle-chinese-room,Searle's Chinese room argument,argument,2,9,Philosophy of mind,approved,yes,"Approved by John 17 Dec 2026 (for now; may revisit pitch when more Unit 2 sections exist).; Figure added 17 Dec 2026 (Chinese room illustration); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026"
-morality,Morality and ethics,term,3,10,Moral philosophy,approved,,"Merges the morality and ethics terms (John, 1 Dec 2026)."
-happiness,Happiness,term,3,10,Moral philosophy,approved,,
-suffering,Suffering,term,3,10,Moral philosophy,approved,,
-flourishing,Flourishing,term,3,10,Moral philosophy,approved,,
-duty,Duty,term,3,10,Moral philosophy,approved,,"Unit 3 entry only (John, 1 Dec 2026); Unit 4 duty to be scoped at Section 13."
-right,Right (moral rightness),term,3,10,Moral philosophy,approved,,Distinct from 'rights' (Unit 4)
-virtue,Virtue,term,3,10,Moral philosophy,approved,,
-value,Value,term,3,10,Moral philosophy,approved,,
-absolutism,Absolutism,term,3,10,Moral philosophy,approved,,
-relativism,Relativism,term,3,10,Moral philosophy,approved,,
-utilitarianism,Utilitarianism,theory,3,10,Moral philosophy,approved,,"One tabbed entry (John, 1 Dec 2026). Covers utility in depth; Section 11 refers back and builds on it.; Interactive added 18 Dec 2026 (Bentham calculator); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026"
-kantian-ethics,Kantian ethics,theory,3,10,Moral philosophy,approved,,"One tabbed entry (John, 1 Dec 2026)."
-virtue-ethics,Virtue ethics,theory,3,10,Moral philosophy,approved,,"One tabbed entry (John, 1 Dec 2026)."
-feminist-philosophy,Feminist philosophy,term,3,12,Feminist philosophy (school),checked,,Key term: primer (start here). Restructured 16 Dec 2026.; figure added 18 Dec 2026 (1893 NZ suffrage petition); returned from approved to checked
-sex-gender,Sex and gender,term,3,12,Feminist philosophy (school),approved,,Holds the shared case (Giggle v Tickle; single-sex spaces)
-patriarchy,Patriarchy and oppression,term,3,12,Feminist philosophy (school),approved,,
-liberal-feminism,Liberal feminism,term,3,12,Feminist philosophy (school),checked,,Absorbs Wollstonecraft and the Mills as founders.; figure added 18 Dec 2026 (Vindication title page); returned from approved to checked
-radical-feminism,Radical feminism,term,3,12,Feminist philosophy (school),approved,,
-de-beauvoir,Simone de Beauvoir,theory,3,12,Feminist philosophy (school),approved,,2027 IA2 thinker
-butler,Judith Butler,theory,3,12,Feminist philosophy (school),approved,,2027 IA2 thinker
-firestone,Shulamith Firestone,theory,3,12,Feminist philosophy (school),approved,,2027 IA2 thinker
-mackinnon,Catharine MacKinnon,theory,3,12,Feminist philosophy (school),approved,,2027 IA2 thinker
-nussbaum,Martha Nussbaum,theory,3,12,Feminist philosophy (school),approved,,2027 IA2 thinker
-moral-legal-rights,Moral and legal rights,term,4,13,Rights,approved,,"Scope approved by John 17 Dec 2026. Merges moral-right, legal-right; holds 'what a right is' for Unit 4 (Section 14 links here)."
-positive-negative-rights,Positive and negative rights,term,4,13,Rights,approved,,"Scope approved by John 17 Dec 2026. Merges positive-right, negative-right."
-duty-obligation,Duty and obligation,term,4,13,Rights,approved,,Scope approved by John 17 Dec 2026. Replaces obligation; Unit 4 sense of duty; links back to approved duty (Unit 3). Also Unit 4 Topic 2.
-authority-civil-disobedience,Authority and civil disobedience,term,4,13,Rights,approved,,"Scope approved by John 17 Dec 2026. Merges authority, civil-disobedience; holds 'Protest and the law in Queensland' (Peaceful Assembly Act 1992), neutral, no application. Also Unit 4 Topic 2."
-human-nature,Human nature,term,4,13,Rights,approved,,Scope approved by John 17 Dec 2026. Also Unit 4 Topic 2 (written once here).
-natural-rights,Natural rights and human rights,theory,4,13,Rights,approved,,"Scope approved by John 17 Dec 2026. Absorbs non-human-rights (tab); UDHR, Rights of the Child, bills of rights, AI personhood. Questions to explore."
-social-contract-hobbes,Social contract theory: Hobbes,argument,4,13,Rights,approved,,Scope approved by John 17 Dec 2026. 2027 IA3 thinker (protest): no application; Questions to explore.; Figure added 17 Dec 2026 (Leviathan frontispiece)
-social-contract-locke,Social contract theory: Locke,argument,4,13,Rights,checked,,"Scope approved by John 17 Dec 2026. Absorbs property, labour-theory-of-property. 2027 IA3 thinker (protest): no application; Questions to explore.; figure added 18 Dec 2026 (Two Treatises title page); returned from approved to checked"
-harm-principle,Mill's harm principle,argument,4,13,Rights,checked,,Scope approved by John 17 Dec 2026. Holds competing rights in a pluralistic society. Questions to explore.; figure added 18 Dec 2026 (On Liberty title page); returned from approved to checked
-veil-of-ignorance,Rawls's veil of ignorance,argument,4,13,Rights,approved,,Scope approved by John 17 Dec 2026. Questions to explore. Needs John's PDF of A Theory of Justice.
-positive-negative-freedom,Positive and negative freedom,term,4,14,Political philosophy,approved,,"Scope approved with the section (John, 18 Dec 2026). Merges positive-freedom, negative-freedom."
-formal-substantive-equality,Formal and substantive equality,term,4,14,Political philosophy,approved,,"Merge requested by John 17 Dec 2026 (formal-equality, substantive-equality). Rest of scope provisional.; Figure added 17 Dec 2026 (equality illustration)"
-justice-equity-fairness,"Justice, equity and fairness",term,4,14,Political philosophy,approved,,"Merge requested by John 17 Dec 2026 (justice, equity, fairness); distributive-justice folded in (provisional)."
-democracy,Democracy,term,4,14,Political philosophy,checked,,"Scope approved with the section (John, 18 Dec 2026).; figure added 18 Dec 2026 (Considerations title page); returned from approved to checked"
-anarchism,Anarchism,theory,4,14,Political philosophy,checked,,"Scope approved with the section (John, 18 Dec 2026). One bubble; Bakunin and Rothbard inside.; Interactive added 18 Dec 2026 (six issues grid); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026; figure added 18 Dec 2026 (Dieu et l'État title page); returned from approved to checked"
-libertarianism,Libertarianism,theory,4,14,Political philosophy,approved,,"Scope approved with the section (John, 18 Dec 2026). One bubble; Locke (links to social-contract-locke) and Nozick inside.; Interactive added 18 Dec 2026 (six issues grid); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026"
-social-liberalism,Social liberalism,theory,4,14,Political philosophy,approved,,"Scope approved with the section (John, 18 Dec 2026). One bubble; Green and Rawls (links to veil-of-ignorance) inside.; Interactive added 18 Dec 2026 (six issues grid); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026"
-socialism,Socialism,theory,4,14,Political philosophy,checked,,"Scope approved with the section (John, 18 Dec 2026). One bubble; Owen and Marx inside.; Interactive added 18 Dec 2026 (six issues grid); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026; figure added 18 Dec 2026 (Manifesto title page); returned from approved to checked"
+argument,Argument,term,1,1,Building blocks,live,,Approved by John 25 Nov 2026.
+claim,Claim,term,1,1,Building blocks,live,,Approved by John 25 Nov 2026.
+proposition,Proposition,term,1,1,Building blocks,live,yes,Approved by John 25 Nov 2026.
+premise,Premise,term,1,1,Building blocks,live,,Approved by John 25 Nov 2026.
+conclusion,Conclusion,term,1,1,Building blocks,live,,Approved by John 25 Nov 2026.
+hidden-premise,Hidden premise,term,1,1,Building blocks,live,,Syllabus: identify hidden premises. Approved by John 25 Nov 2026.
+standard-form,Standard form,term,1,1,Building blocks,live,,"Syllabus: arrange premises and conclusions into standard argument form. Approved by John 25 Nov 2026.; Interactive added 18 Dec 2026 (standard form tagger); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026"
+purposes-of-argument,"Purposes of argument (explain, justify, analyse, evaluate)",term,1,1,Building blocks,live,,May split into four terms. Approved by John 25 Nov 2026.
+descriptive-normative,Descriptive and normative claims,term,1,1,Building blocks,live,,Not a syllabus term; in plan; supports is-ought. Approved by John 25 Nov 2026.
+deduction,Deduction,term,1,2,Deduction,live,,Approved by John 26 Nov 2026.
+deductive-vs-inductive,The distinction between deductive and inductive arguments,term,1,2,Deduction,live,,"Syllabus Explain dot point. Approved by John 26 Nov 2026.; Interactive added 18 Dec 2026 (sorting drill); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026"
+valid,Deductively valid and invalid,term,1,2,Deduction,live,,"Approved by John 26 Nov 2026.; Interactive added 18 Dec 2026 (name-the-form drill); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026"
+sound,Sound and unsound,term,1,2,Deduction,live,,Approved by John 26 Nov 2026.
+necessary-sufficient,Necessary and sufficient conditions,term,1;2;3;4,2,Deduction,live,,Approved by John 26 Nov 2026.
+classifying-arguments,Classifying arguments,term,1;2;3;4,2,Deduction,live,,"Syllabus: classify arguments, e.g. inductive/deductive, argument type. Approved by John 26 Nov 2026."
+limits-of-deduction,Limitations of deduction,term,1,2,Deduction,live,,Approved by John 26 Nov 2026.
+logical-operators,"Logical operators (~, &, ∨, ⊃)",term,1;2;3;4,3,Symbolic logic,live,,Includes operator truth tables. Approved by John 26 Nov 2026.
+translating-symbolising,Translating and symbolising propositions,term,1;2;3;4,3,Symbolic logic,live,,Approved by John 26 Nov 2026.
+modus-ponens,Modus ponens,logic-form,1,3,Symbolic logic,live,,Approved by John 26 Nov 2026.
+modus-tollens,Modus tollens,logic-form,1,3,Symbolic logic,live,yes,Approved by John 25 Nov 2026.
+hypothetical-syllogism,Hypothetical syllogism,logic-form,1,3,Symbolic logic,live,,Approved by John 26 Nov 2026.
+disjunctive-syllogism,Disjunctive syllogism,logic-form,1,3,Symbolic logic,live,,Approved by John 26 Nov 2026.
+constructive-dilemma,Constructive dilemma,logic-form,1,3,Symbolic logic,live,,Approved by John 26 Nov 2026.
+affirming-the-consequent,Affirming the consequent,logic-form,1,3,Symbolic logic,live,,Formal fallacy. Approved by John 26 Nov 2026.
+denying-the-antecedent,Denying the antecedent,logic-form,1,3,Symbolic logic,live,,Formal fallacy. Approved by John 26 Nov 2026.
+informal-fallacy,Informal fallacies,term,1;2;3;4,4,Informal fallacies,live,,"Section overview; added by John 26 Nov 2026. Draft after ad hominem exemplar. Approved by John 26 Nov 2026.; Interactive added 18 Dec 2026 (spot-the-fallacy drill); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026"
+ad-populum,Ad populum (illicit appeal to popular opinion/bandwagon fallacy),fallacy,1,4,Informal fallacies,live,,Approved by John 26 Nov 2026.
+appeal-to-nature,Illicit appeal to nature,fallacy,1,4,Informal fallacies,live,,Approved by John 26 Nov 2026.
+tu-quoque,Tu quoque (illicit appeal to hypocrisy),fallacy,1,4,Informal fallacies,live,,Approved by John 26 Nov 2026.
+ad-hominem,Ad hominem (abusive and circumstantial),fallacy,1,4,Informal fallacies,live,yes,Fallacy exemplar. Approved by John 26 Nov 2026.
+post-hoc,Post hoc ergo propter hoc (false cause),fallacy,1,4,Informal fallacies,live,,Approved by John 26 Nov 2026.
+ad-verecundiam,Ad verecundiam (appeal to the wrong authority),fallacy,1,4,Informal fallacies,live,,Approved by John 26 Nov 2026.
+slippery-slope,Slippery slope,fallacy,1,4,Informal fallacies,live,,Approved by John 26 Nov 2026.
+faulty-analogy,Faulty analogy,fallacy,1,4,Informal fallacies,live,,Approved by John 26 Nov 2026.
+ad-misericordiam,Ad misericordiam (illicit appeal to emotion),fallacy,1,4,Informal fallacies,live,,"Approved by John 26 Nov 2026.; Figure added 17 Dec 2026 (Remember Belgium poster); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026"
+gamblers-fallacy,Gambler's fallacy,fallacy,1,4,Informal fallacies,live,,Approved by John 26 Nov 2026.
+composition-division,Composition/division,fallacy,1,4,Informal fallacies,live,,Approved by John 26 Nov 2026.
+begging-the-question,Begging the question,fallacy,1,4,Informal fallacies,live,,Approved by John 26 Nov 2026.
+hasty-generalisation,Hasty generalisation,fallacy,1,4,Informal fallacies,live,,Approved by John 26 Nov 2026.
+is-ought,Is-ought fallacy,fallacy,1,4,Informal fallacies,live,,Approved by John 26 Nov 2026.
+straw-man,Straw man,fallacy,1,4,Informal fallacies,live,,Not in syllabus list; added by John 26 Nov 2026. Scope approved 26 Nov 2026. Approved by John 26 Nov 2026.
+induction,Induction,term,1,5,Induction,live,,Approved by John 26 Nov 2026.
+analogy,Analogy,term,1;2,5,Induction,live,,Syllabus: use of analogy in induction (Unit 1) and in science (Unit 2); Approved by John 26 Nov 2026.
+generalisation,Generalisation,term,1;2,5,Induction,live,,"Approved by John 26 Nov 2026.; Interactive added 18 Dec 2026 (sampling simulator); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026"
+strong-weak,Inductively strong and weak,term,1,5,Induction,live,,Approved by John 26 Nov 2026.
+problem-of-induction,Hume's problem of induction,argument,1;2,5,Induction,live,,Also Unit 2 Topic 2 dot point; includes uniformity of nature (merged 26 Nov 2026); Approved by John 26 Nov 2026.
+true-false,True and false,term,1,6,Claims and reason in the real world,live,,Approved by John 27 Nov 2026.
+plausible,Plausible,term,1,6,Claims and reason in the real world,live,,Approved by John 27 Nov 2026.
+credible,Credible,term,1,6,Claims and reason in the real world,live,,Approved by John 27 Nov 2026.
+justification-persuasion,Justification and persuasion,term,1,6,Claims and reason in the real world,live,,"Approved by John 27 Nov 2026.; Figure added 17 Dec 2026 (two recruiting posters); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026"
+cognitive-bias,Cognitive bias,term,1,6,Claims and reason in the real world,live,,Approved by John 27 Nov 2026.
+confirmation-bias,Confirmation bias,term,1,6,Claims and reason in the real world,live,,Approved by John 27 Nov 2026.
+misuse-of-argument,"Use and misuse of argument (political discourse, advertising, scientific debate)",term,1,6,Claims and reason in the real world,live,,"Approved by John 27 Nov 2026.; Figure added 17 Dec 2026 (patent-medicine ad); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026"
+religion,Religion,term,2,7,Philosophy of religion,live,,"Figure added 17 Dec 2026 (ABS census chart); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026"
+god,"God (god, gods)",term,2,7,Philosophy of religion,live,,
+omnipotence,Omnipotence,term,2,7,Philosophy of religion,live,,
+omniscience,Omniscience,term,2,7,Philosophy of religion,live,,
+benevolence,Benevolence,term,2,7,Philosophy of religion,live,,
+good,Good,term,2;3,7,Philosophy of religion,live,,Also a Unit 3 term; one shared entry proposed (section Q6)
+evil,Evil,term,2;3,7,Philosophy of religion,live,,Also a Unit 3 term; one shared entry proposed (section Q6)
+ontological-argument,Ontological argument(s),argument,2,7,Philosophy of religion,live,,Approved by John 30 Nov 2026
+cosmological-argument,Cosmological argument(s),argument,2,7,Philosophy of religion,live,,Approved by John 30 Nov 2026
+teleological-argument,Teleological argument(s),argument,2,7,Philosophy of religion,live,,Approved by John 30 Nov 2026
+problem-of-evil,The problem of evil/suffering,argument,2,7,Philosophy of religion,live,,"Approved by John 30 Nov 2026; Figure added 17 Dec 2026 (Lisbon engraving); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026"
+falsification,Falsification (falsifiability),term,2,8,Philosophy of science,live,,
+fallibility,Fallibility,term,2,8,Philosophy of science,live,,
+realism,Realism,term,2,8,Philosophy of science,live,,
+empiricism,Empiricism,term,2,8,Philosophy of science,live,,
+hypothesis,Hypothesis,term,2,8,Philosophy of science,live,,
+proof,Proof,term,2,8,Philosophy of science,live,,
+cause,Cause,term,2,8,Philosophy of science,live,,
+pseudoscience,Pseudoscience,term,2,8,Philosophy of science,live,,
+reasoning-in-science,"The use of analogy, generalisation and deduction in science",term,2,8,Philosophy of science,live,,
+induction-in-science,The problem of induction and scientific knowledge,argument,2,8,Philosophy of science,live,,Builds on problem-of-induction; avoid repetition
+popper-demarcation,Popper's demarcation problem,argument,2,8,Philosophy of science,live,,"Figure added 17 Dec 2026 (1919 eclipse plate); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026"
+hypothetico-deductive,The hypothetico-deductive method,term,2,8,Philosophy of science,live,,"Type term with tabs (John, 30 Nov 2026); Figure added 17 Dec 2026 (Semmelweis chart); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026"
+mind,"Mind, brain and consciousness",term,2,9,Philosophy of mind,live,,"Merges the consciousness, mind and brain terms (John, 1 Dec 2026)."
+free-will,Free will,term,2,9,Philosophy of mind,live,,
+dualism,Dualism,term,2,9,Philosophy of mind,live,,
+physicalism,Physicalism,term,2,9,Philosophy of mind,live,,
+determinism,Determinism,term,2,9,Philosophy of mind,live,,
+artificial-intelligence,Artificial intelligence (AI),term,2,9,Philosophy of mind,live,,
+descartes-dualism,Descartes's mind-body dualism,argument,2,9,Philosophy of mind,live,,
+jackson-qualia,Jackson's epiphenomenal qualia,argument,2,9,Philosophy of mind,live,,
+chalmers-zombie,Chalmers's philosophical zombie,argument,2,9,Philosophy of mind,live,,
+searle-chinese-room,Searle's Chinese room argument,argument,2,9,Philosophy of mind,live,yes,"Approved by John 17 Dec 2026 (for now; may revisit pitch when more Unit 2 sections exist).; Figure added 17 Dec 2026 (Chinese room illustration); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026"
+morality,Morality and ethics,term,3,10,Moral philosophy,live,,"Merges the morality and ethics terms (John, 1 Dec 2026)."
+happiness,Happiness,term,3,10,Moral philosophy,live,,
+suffering,Suffering,term,3,10,Moral philosophy,live,,
+flourishing,Flourishing,term,3,10,Moral philosophy,live,,
+duty,Duty,term,3,10,Moral philosophy,live,,"Unit 3 entry only (John, 1 Dec 2026); Unit 4 duty to be scoped at Section 13."
+right,Right (moral rightness),term,3,10,Moral philosophy,live,,Distinct from 'rights' (Unit 4)
+virtue,Virtue,term,3,10,Moral philosophy,live,,
+value,Value,term,3,10,Moral philosophy,live,,
+absolutism,Absolutism,term,3,10,Moral philosophy,live,,
+relativism,Relativism,term,3,10,Moral philosophy,live,,
+utilitarianism,Utilitarianism,theory,3,10,Moral philosophy,live,,"One tabbed entry (John, 1 Dec 2026). Covers utility in depth; Section 11 refers back and builds on it.; Interactive added 18 Dec 2026 (Bentham calculator); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026"
+kantian-ethics,Kantian ethics,theory,3,10,Moral philosophy,live,,"One tabbed entry (John, 1 Dec 2026)."
+virtue-ethics,Virtue ethics,theory,3,10,Moral philosophy,live,,"One tabbed entry (John, 1 Dec 2026)."
+feminist-philosophy,Feminist philosophy,term,3,12,Feminist philosophy (school),live,,"Key term: primer (start here). Restructured 16 Dec 2026.; figure added 18 Dec 2026 (1893 NZ suffrage petition); returned from approved to checked; approved by John in chat, 18 Dec 2026"
+sex-gender,Sex and gender,term,3,12,Feminist philosophy (school),live,,Holds the shared case (Giggle v Tickle; single-sex spaces)
+patriarchy,Patriarchy and oppression,term,3,12,Feminist philosophy (school),live,,
+liberal-feminism,Liberal feminism,term,3,12,Feminist philosophy (school),live,,"Absorbs Wollstonecraft and the Mills as founders.; figure added 18 Dec 2026 (Vindication title page); returned from approved to checked; approved by John in chat, 18 Dec 2026"
+radical-feminism,Radical feminism,term,3,12,Feminist philosophy (school),live,,
+de-beauvoir,Simone de Beauvoir,theory,3,12,Feminist philosophy (school),live,,2027 IA2 thinker
+butler,Judith Butler,theory,3,12,Feminist philosophy (school),live,,2027 IA2 thinker
+firestone,Shulamith Firestone,theory,3,12,Feminist philosophy (school),live,,2027 IA2 thinker
+mackinnon,Catharine MacKinnon,theory,3,12,Feminist philosophy (school),live,,2027 IA2 thinker
+nussbaum,Martha Nussbaum,theory,3,12,Feminist philosophy (school),live,,2027 IA2 thinker
+moral-legal-rights,Moral and legal rights,term,4,13,Rights,live,,"Scope approved by John 17 Dec 2026. Merges moral-right, legal-right; holds 'what a right is' for Unit 4 (Section 14 links here)."
+positive-negative-rights,Positive and negative rights,term,4,13,Rights,live,,"Scope approved by John 17 Dec 2026. Merges positive-right, negative-right."
+duty-obligation,Duty and obligation,term,4,13,Rights,live,,Scope approved by John 17 Dec 2026. Replaces obligation; Unit 4 sense of duty; links back to approved duty (Unit 3). Also Unit 4 Topic 2.
+authority-civil-disobedience,Authority and civil disobedience,term,4,13,Rights,live,,"Scope approved by John 17 Dec 2026. Merges authority, civil-disobedience; holds 'Protest and the law in Queensland' (Peaceful Assembly Act 1992), neutral, no application. Also Unit 4 Topic 2."
+human-nature,Human nature,term,4,13,Rights,live,,Scope approved by John 17 Dec 2026. Also Unit 4 Topic 2 (written once here).
+natural-rights,Natural rights and human rights,theory,4,13,Rights,live,,"Scope approved by John 17 Dec 2026. Absorbs non-human-rights (tab); UDHR, Rights of the Child, bills of rights, AI personhood. Questions to explore."
+social-contract-hobbes,Social contract theory: Hobbes,argument,4,13,Rights,live,,Scope approved by John 17 Dec 2026. 2027 IA3 thinker (protest): no application; Questions to explore.; Figure added 17 Dec 2026 (Leviathan frontispiece)
+social-contract-locke,Social contract theory: Locke,argument,4,13,Rights,live,,"Scope approved by John 17 Dec 2026. Absorbs property, labour-theory-of-property. 2027 IA3 thinker (protest): no application; Questions to explore.; figure added 18 Dec 2026 (Two Treatises title page); returned from approved to checked; approved by John in chat, 18 Dec 2026"
+harm-principle,Mill's harm principle,argument,4,13,Rights,live,,"Scope approved by John 17 Dec 2026. Holds competing rights in a pluralistic society. Questions to explore.; figure added 18 Dec 2026 (On Liberty title page); returned from approved to checked; approved by John in chat, 18 Dec 2026"
+veil-of-ignorance,Rawls's veil of ignorance,argument,4,13,Rights,live,,Scope approved by John 17 Dec 2026. Questions to explore. Needs John's PDF of A Theory of Justice.
+positive-negative-freedom,Positive and negative freedom,term,4,14,Political philosophy,live,,"Scope approved with the section (John, 18 Dec 2026). Merges positive-freedom, negative-freedom."
+formal-substantive-equality,Formal and substantive equality,term,4,14,Political philosophy,live,,"Merge requested by John 17 Dec 2026 (formal-equality, substantive-equality). Rest of scope provisional.; Figure added 17 Dec 2026 (equality illustration)"
+justice-equity-fairness,"Justice, equity and fairness",term,4,14,Political philosophy,live,,"Merge requested by John 17 Dec 2026 (justice, equity, fairness); distributive-justice folded in (provisional)."
+democracy,Democracy,term,4,14,Political philosophy,live,,"Scope approved with the section (John, 18 Dec 2026).; figure added 18 Dec 2026 (Considerations title page); returned from approved to checked; approved by John in chat, 18 Dec 2026"
+anarchism,Anarchism,theory,4,14,Political philosophy,live,,"Scope approved with the section (John, 18 Dec 2026). One bubble; Bakunin and Rothbard inside.; Interactive added 18 Dec 2026 (six issues grid); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026; figure added 18 Dec 2026 (Dieu et l'État title page); returned from approved to checked; approved by John in chat, 18 Dec 2026"
+libertarianism,Libertarianism,theory,4,14,Political philosophy,live,,"Scope approved with the section (John, 18 Dec 2026). One bubble; Locke (links to social-contract-locke) and Nozick inside.; Interactive added 18 Dec 2026 (six issues grid); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026"
+social-liberalism,Social liberalism,theory,4,14,Political philosophy,live,,"Scope approved with the section (John, 18 Dec 2026). One bubble; Green and Rawls (links to veil-of-ignorance) inside.; Interactive added 18 Dec 2026 (six issues grid); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026"
+socialism,Socialism,theory,4,14,Political philosophy,live,,"Scope approved with the section (John, 18 Dec 2026). One bubble; Owen and Marx inside.; Interactive added 18 Dec 2026 (six issues grid); returned from approved to checked pending John's re-approval; approved by John in chat, 18 Dec 2026; figure added 18 Dec 2026 (Manifesto title page); returned from approved to checked; approved by John in chat, 18 Dec 2026"

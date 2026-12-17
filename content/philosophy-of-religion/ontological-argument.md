@@ -4,7 +4,7 @@ title: Ontological arguments
 type: argument
 units: [2]
 section: philosophy-of-religion
-status: approved
+status: live
 related: [god, omnipotence, cosmological-argument, teleological-argument, valid, sound, begging-the-question, hidden-premise, faulty-analogy, deductive-vs-inductive]
 sources: [anselm-gaunilo, descartes-meditation-v, kant-ontological, sep-ontological-arguments, aquinas-summa, thinker-dates]
 ---

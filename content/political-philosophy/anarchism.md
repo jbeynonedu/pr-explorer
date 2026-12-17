@@ -4,7 +4,7 @@ title: Anarchism
 type: theory
 units: [4]
 section: political-philosophy
-status: checked
+status: live
 related: [authority-civil-disobedience, human-nature, positive-negative-freedom, libertarianism, socialism, democracy, social-contract-hobbes, modus-ponens, hidden-premise]
 sources: [sep-anarchism, sep-libertarianism, sep-nozick, bakunin-god-and-the-state, rothbard-new-liberty, engels-socialism-utopian-scientific, thinker-dates-pp]
 ---

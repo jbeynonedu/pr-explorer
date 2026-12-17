@@ -4,7 +4,7 @@ title: Socialism
 type: theory
 units: [4]
 section: political-philosophy
-status: checked
+status: live
 related: [human-nature, formal-substantive-equality, justice-equity-fairness, positive-negative-freedom, social-liberalism, libertarianism, anarchism, democracy, hidden-premise]
 sources: [owen-new-view-of-society, marx-engels-manifesto, marx-preface-1859, engels-socialism-utopian-scientific, sep-socialism, sep-marx, sep-anarchism, bakunin-god-and-the-state, thinker-dates-pp]
 ---

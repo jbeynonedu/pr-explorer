@@ -4,7 +4,7 @@ title: Democracy
 type: term
 units: [4]
 section: political-philosophy
-status: checked
+status: live
 related: [authority-civil-disobedience, formal-substantive-equality, positive-negative-freedom, harm-principle, anarchism, socialism, social-liberalism, hidden-premise]
 sources: [sep-democracy, plato-republic, mill-representative-government, mill-on-liberty, bakunin-god-and-the-state, marx-engels-manifesto, aec-compulsory-voting, thinker-dates-pp]
 ---

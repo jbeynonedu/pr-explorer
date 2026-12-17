@@ -4,7 +4,7 @@ title: Cognitive bias
 type: term
 units: [1]
 section: claims-real-world
-status: approved
+status: live
 related: [confirmation-bias, credible, informal-fallacy, gamblers-fallacy, ad-hominem, ad-misericordiam, hasty-generalisation, justification-persuasion, misuse-of-argument]
 sources: [tversky-kahneman-1974, pronin-lin-ross-2002, bland-reason-ch5-charity]
 ---

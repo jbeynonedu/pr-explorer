@@ -4,7 +4,7 @@ title: The use of analogy, generalisation and deduction in science
 type: term
 units: [2]
 section: philosophy-of-science
-status: approved
+status: live
 related: [analogy, generalisation, deduction, induction, hypothetico-deductive, modus-tollens, hypothesis, induction-in-science, affirming-the-consequent]
 sources: [hempel-pns, popper-conjectures-refutations, popper-lsd, sep-henderson]
 ---

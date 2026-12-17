@@ -4,7 +4,7 @@ title: Positive and negative freedom
 type: term
 units: [4]
 section: political-philosophy
-status: approved
+status: live
 related: [positive-negative-rights, formal-substantive-equality, social-liberalism, libertarianism, anarchism, socialism, harm-principle]
 sources: [sep-liberty, green-liberal-legislation, sep-green, sep-libertarianism, rothbard-new-liberty, thinker-dates-pp]
 ---

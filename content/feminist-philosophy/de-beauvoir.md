@@ -4,7 +4,7 @@ title: Simone de Beauvoir
 type: theory
 units: [3]
 section: feminist-philosophy
-status: approved
+status: live
 related: [feminist-philosophy, sex-gender, butler, free-will, patriarchy, liberal-feminism, modus-ponens, valid, sound]
 sources: [beauvoir-parshley, sep-beauvoir, sep-feminism-gender, butler-1999, stock-2021, case-single-sex-spaces]
 ---

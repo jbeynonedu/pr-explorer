@@ -4,7 +4,7 @@ title: Modus ponens
 type: logic-form
 units: [1]
 section: symbolic-logic
-status: approved
+status: live
 related: [modus-tollens, affirming-the-consequent, denying-the-antecedent, hypothetical-syllogism, valid, sound, logical-operators, translating-symbolising]
 sources: [bland-reason-ch2-mp, bland-reason-confusion, forallx-17-4, carroll-1895, carroll-dates]
 ---

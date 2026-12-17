@@ -4,7 +4,7 @@ title: Teleological arguments
 type: argument
 units: [2]
 section: philosophy-of-religion
-status: approved
+status: live
 related: [god, cosmological-argument, ontological-argument, analogy, faulty-analogy, induction, strong-weak, deductive-vs-inductive, hidden-premise, pseudoscience, falsification]
 sources: [paley-natural-theology, hume-dialogues, aquinas-summa, sep-teleological-arguments, religion-and-science, thinker-dates]
 ---

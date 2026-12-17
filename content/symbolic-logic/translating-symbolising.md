@@ -4,7 +4,7 @@ title: Translating and symbolising propositions
 type: term
 units: [1, 2, 3, 4]
 section: symbolic-logic
-status: approved
+status: live
 related: [logical-operators, proposition, standard-form, necessary-sufficient, modus-tollens, searle-chinese-room]
 sources: [bland-reason-dictionary, bland-reason-wordings, bland-reason-chart, bland-reason-brackets, bland-reason-brendon, forallx-ch5-but-although, forallx-5-6-unless, forallx-5-3-neither, forallx-10-2-symbolising-vs-translating, searle-1990-axiom3]
 ---

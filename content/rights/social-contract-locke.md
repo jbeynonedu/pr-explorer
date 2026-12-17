@@ -4,7 +4,7 @@ title: "Social contract theory: Locke"
 type: argument
 units: [4]
 section: rights
-status: checked
+status: live
 related: [natural-rights, social-contract-hobbes, human-nature, authority-civil-disobedience, duty-obligation, moral-legal-rights, positive-negative-rights, modus-ponens, hidden-premise]
 sources: [locke-second-treatise, hobbes-leviathan, sep-locke-political, sep-authority, human-rights-documents, thinker-dates]
 ---

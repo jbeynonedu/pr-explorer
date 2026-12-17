@@ -4,7 +4,7 @@ title: The hypothetico-deductive method
 type: term
 units: [2]
 section: philosophy-of-science
-status: approved
+status: live
 related: [hypothesis, falsification, modus-tollens, affirming-the-consequent, reasoning-in-science, induction-in-science, popper-demarcation, cause, fallibility]
 sources: [hempel-pns, popper-lsd, popper-conjectures-refutations, sep-confirmation]
 ---

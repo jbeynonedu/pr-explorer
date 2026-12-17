@@ -4,7 +4,7 @@ title: Empiricism
 type: term
 units: [2]
 section: philosophy-of-science
-status: approved
+status: live
 related: [proposition, problem-of-induction, hypothetico-deductive, hypothesis, induction-in-science, falsification, reasoning-in-science, realism]
 sources: [sep-rationalism-empiricism, bland-reason-ch1-propositions, popper-conjectures-refutations, hume-enquiry]
 ---

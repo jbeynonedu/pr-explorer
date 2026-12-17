@@ -4,7 +4,7 @@ title: "Mill's harm principle"
 type: argument
 units: [4]
 section: rights
-status: checked
+status: live
 related: [utilitarianism, moral-legal-rights, positive-negative-rights, authority-civil-disobedience, natural-rights, duty-obligation, valid, hidden-premise]
 sources: [mill-on-liberty, mill-utilitarianism-v, sep-mill-brink, thinker-dates]
 ---

@@ -4,7 +4,7 @@ title: Realism
 type: term
 units: [2]
 section: philosophy-of-science
-status: approved
+status: live
 related: [empiricism, hypothesis, fallibility, induction-in-science, problem-of-induction, induction]
 sources: [sep-scientific-realism, sep-constructive-empiricism, sep-realism-theory-change]
 ---

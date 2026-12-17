@@ -4,7 +4,7 @@ title: Hypothesis
 type: term
 units: [2]
 section: philosophy-of-science
-status: approved
+status: live
 related: [hypothetico-deductive, falsification, proof, reasoning-in-science, empiricism, modus-tollens, affirming-the-consequent, teleological-argument, popper-demarcation]
 sources: [hempel-pns, popper-lsd, popper-conjectures-refutations]
 ---

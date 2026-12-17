@@ -4,7 +4,7 @@ title: Fallibility
 type: term
 units: [2]
 section: philosophy-of-science
-status: approved
+status: live
 related: [induction, problem-of-induction, proof, falsification, realism, pseudoscience, hypothesis, hypothetico-deductive, credible, popper-demarcation]
 sources: [iep-fallibilism, bland-reason-science, popper-conjectures-refutations, hempel-pns]
 ---

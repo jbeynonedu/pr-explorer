@@ -4,7 +4,7 @@ title: Positive and negative rights
 type: term
 units: [4]
 section: rights
-status: approved
+status: live
 related: [moral-legal-rights, duty-obligation, natural-rights, harm-principle, duty]
 sources: [sep-rights, rawls-tj, human-rights-documents]
 ---

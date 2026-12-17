@@ -4,7 +4,7 @@ title: Radical feminism
 type: term
 units: [3]
 section: feminist-philosophy
-status: approved
+status: live
 related: [feminist-philosophy, patriarchy, firestone, mackinnon, liberal-feminism, sex-gender, nussbaum, modus-ponens, valid, sound, hasty-generalisation]
 sources: [hanisch-1969, sep-feminist-power, sep-feminist-political-philosophy, firestone-1970, mackinnon-1987, britannica-millett, thinker-dates]
 ---

@@ -4,7 +4,7 @@ title: Virtue ethics
 type: theory
 units: [3]
 section: moral-philosophy
-status: approved
+status: live
 related: [virtue, flourishing, happiness, absolutism, relativism, utilitarianism, kantian-ethics, disjunctive-syllogism, constructive-dilemma, hypothetical-syllogism, valid, sound, plausible, credible]
 sources: [aristotle-ne-chase, sep-virtue-ethics, sep-aristotle-ethics, sep-moral-character, darley-batson-1973, harman-1999, doris-2002, louden-1984, hursthouse-1999, facial-recognition, thinker-dates]
 ---

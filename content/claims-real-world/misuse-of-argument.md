@@ -4,7 +4,7 @@ title: Use and misuse of argument
 type: term
 units: [1]
 section: claims-real-world
-status: approved
+status: live
 related: [justification-persuasion, cognitive-bias, confirmation-bias, credible, straw-man, ad-hominem, slippery-slope, ad-populum, ad-verecundiam, appeal-to-nature, ad-misericordiam, strong-weak]
 sources: [bland-reason-ch4-relevance, bland-reason-ch5-charity, acl-s18, accc-false-misleading, ucsf-bw-1969]
 ---

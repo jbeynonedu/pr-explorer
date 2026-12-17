@@ -4,7 +4,7 @@ title: Natural rights and human rights
 type: theory
 units: [4]
 section: rights
-status: approved
+status: live
 related: [moral-legal-rights, social-contract-locke, social-contract-hobbes, human-nature, harm-principle, veil-of-ignorance, authority-civil-disobedience, positive-negative-rights, suffering, artificial-intelligence, mind, hidden-premise]
 sources: [locke-second-treatise, hobbes-leviathan, bentham-anarchical-fallacies, human-rights-documents, qld-peaceful-assembly-human-rights, sep-rights, rawls-tj, mill-on-liberty, thinker-dates]
 ---

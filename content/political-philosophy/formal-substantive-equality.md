@@ -4,7 +4,7 @@ title: Formal and substantive equality
 type: term
 units: [4]
 section: political-philosophy
-status: approved
+status: live
 related: [justice-equity-fairness, positive-negative-freedom, social-liberalism, socialism, libertarianism, liberal-feminism, moral-legal-rights]
 sources: [sep-equality, sep-justice-distributive, sep-socialism, marx-engels-manifesto, rawls-tj, thinker-dates-pp]
 ---

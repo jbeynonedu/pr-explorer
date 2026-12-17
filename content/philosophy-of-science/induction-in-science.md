@@ -4,7 +4,7 @@ title: The problem of induction and scientific knowledge
 type: argument
 units: [2]
 section: philosophy-of-science
-status: approved
+status: live
 related: [problem-of-induction, falsification, hypothetico-deductive, popper-demarcation, proof, fallibility, empiricism, reasoning-in-science, modus-tollens, sound]
 sources: [popper-conjectures-refutations, popper-lsd, hempel-pns, sep-confirmation, sep-underdetermination, sep-henderson]
 ---

@@ -4,7 +4,7 @@ title: Feminist philosophy
 type: term
 units: [3]
 section: feminist-philosophy
-status: checked
+status: live
 related: [sex-gender, patriarchy, liberal-feminism, radical-feminism, de-beauvoir, butler, firestone, mackinnon, nussbaum, descriptive-normative, hasty-generalisation]
 sources: [hooks-2000, crenshaw-1989, sep-feminist-political-philosophy, sep-liberal-feminism, sep-feminist-power, sep-feminist-ethics, sep-feminism-gender, thinker-dates]
 ---

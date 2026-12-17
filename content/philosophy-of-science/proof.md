@@ -4,7 +4,7 @@ title: Proof
 type: term
 units: [2]
 section: philosophy-of-science
-status: approved
+status: live
 related: [deduction, sound, limits-of-deduction, affirming-the-consequent, problem-of-induction, hypothesis, fallibility, falsification, hypothetico-deductive]
 sources: [bland-reason-science, popper-conjectures-refutations, hempel-pns, australian-context]
 ---

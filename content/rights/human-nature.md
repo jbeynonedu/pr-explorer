@@ -4,7 +4,7 @@ title: Human nature
 type: term
 units: [4]
 section: rights
-status: approved
+status: live
 related: [social-contract-hobbes, social-contract-locke, natural-rights, veil-of-ignorance, descriptive-normative, is-ought]
 sources: [sep-human-nature, hobbes-leviathan, locke-second-treatise, human-rights-documents, thinker-dates]
 ---

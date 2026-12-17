@@ -4,7 +4,7 @@ title: Happiness
 type: term
 units: [3]
 section: moral-philosophy
-status: approved
+status: live
 related: [suffering, flourishing, value, good, utilitarianism, virtue-ethics]
 sources: [mill-utilitarianism, sep-well-being, sep-hedonism, thinker-dates]
 ---

@@ -4,7 +4,7 @@ title: Liberal feminism
 type: term
 units: [3]
 section: feminist-philosophy
-status: checked
+status: live
 related: [feminist-philosophy, nussbaum, mackinnon, radical-feminism, kantian-ethics, utilitarianism, modus-ponens, valid]
 sources: [sep-liberal-feminism, mill-1869, taylor-mill-1851, wollstonecraft-1792, sep-wollstonecraft, okin-1989, nussbaum-1999, mackinnon-1987, thinker-dates]
 ---

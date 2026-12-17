@@ -4,7 +4,7 @@ title: Falsification (falsifiability)
 type: term
 units: [2]
 section: philosophy-of-science
-status: approved
+status: live
 related: [modus-tollens, popper-demarcation, hypothetico-deductive, hypothesis, pseudoscience, proof, religion, induction-in-science, induction]
 sources: [popper-lsd, popper-conjectures-refutations]
 ---

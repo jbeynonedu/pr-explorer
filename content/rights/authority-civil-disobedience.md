@@ -4,7 +4,7 @@ title: Authority and civil disobedience
 type: term
 units: [4]
 section: rights
-status: approved
+status: live
 related: [duty-obligation, moral-legal-rights, social-contract-hobbes, social-contract-locke, harm-principle, veil-of-ignorance, natural-rights]
 sources: [sep-authority, plato-crito, rawls-tj, thoreau-civil-disobedience, king-1963, sep-civil-disobedience, qld-peaceful-assembly-human-rights, thinker-dates]
 ---

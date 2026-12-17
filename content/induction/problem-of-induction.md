@@ -4,7 +4,7 @@ title: Hume's problem of induction
 type: argument
 units: [1, 2]
 section: induction
-status: approved
+status: live
 related: [induction, strong-weak, generalisation, deductive-vs-inductive, limits-of-deduction, hidden-premise, begging-the-question, modus-tollens, modus-ponens, hypothetico-deductive, induction-in-science]
 sources: [hume-enquiry, hume-treatise, sep-henderson, russell-problems, bland-induction, thinker-dates]
 ---

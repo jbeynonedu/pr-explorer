@@ -4,7 +4,7 @@ title: Duty and obligation
 type: term
 units: [4]
 section: rights
-status: approved
+status: live
 related: [duty, moral-legal-rights, positive-negative-rights, authority-civil-disobedience, social-contract-hobbes, social-contract-locke, veil-of-ignorance]
 sources: [mill-utilitarianism-v, rawls-tj, hobbes-leviathan, thinker-dates]
 ---

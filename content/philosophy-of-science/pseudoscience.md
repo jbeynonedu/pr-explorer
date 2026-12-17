@@ -4,7 +4,7 @@ title: Pseudoscience
 type: term
 units: [2]
 section: philosophy-of-science
-status: approved
+status: live
 related: [popper-demarcation, falsification, fallibility, hypothetico-deductive, confirmation-bias, appeal-to-nature, credible, teleological-argument]
 sources: [sep-pseudo-science, popper-conjectures-refutations, kuhn-1970, lakatos-science-pseudoscience, laudan-1983, asimov-perennial-fringe, australian-context, thinker-dates]
 ---
