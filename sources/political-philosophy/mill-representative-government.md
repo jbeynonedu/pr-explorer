@@ -1,7 +1,10 @@
 # Mill, *Considerations on Representative Government* (1861)
 
-- Source: Project Gutenberg #5669 (`5669.txt`, GitHub `GITenberg/Considerations-on-Representative-Government_5669`), cloned 17 Dec 2026. Public domain. EXACT (paragraphs split on blank lines, whitespace normalised). Locator: chapter; Gutenberg paragraph number for checking. Paras 94–97 are in ch. III ("That the ideally best Form of Government is Representative Government"); para. 183 is in ch. VII ("Of True and False Democracy; Representation of All, and Representation of the Majority only") — chapter of para. 183 to confirm at Checked.
+- Source: Project Gutenberg #5669 (`5669.txt`, GitHub `GITenberg/Considerations-on-Representative-Government_5669`), cloned 17 Dec 2026. Public domain. EXACT (paragraphs split on blank lines, whitespace normalised). Locator: chapter; Gutenberg paragraph number for checking. Paras 94–97 are in ch. III ("That the ideally best Form of Government is Representative Government"); para. 86 is in ch. II ("The Criterion of a Good Form of Government", paras 54–86); para. 183 is in ch. VIII ("Of the Extension of the Suffrage", which begins at para. 182). Chapter headings checked by script.
 - First publication year 1861: to confirm (two sources) before use.
+
+para. 86:
+> Of these inquiries, the last does not concern us here, but the first is an essential part of our subject; for we may, without rashness, at once enunciate a proposition, the proofs and illustrations of which will present themselves in the ensuing pages, that this ideally best form of government will be found in some one or other variety of the Representative System.
 
 para. 94:
 > There is no difficulty in showing that the ideally best form of government is that in which the sovereignty, or supreme controlling power in the last resort, is vested in the entire aggregate of the community, every citizen not only having a voice in the exercise of that ultimate sovereignty, but being, at least occasionally, called on to take an actual part in the government by the personal discharge of some public function, local or general.

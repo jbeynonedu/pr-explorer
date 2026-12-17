@@ -9,6 +9,8 @@ Short quotations only, each discussed in the entry. Page numbers from the "[p. N
 ### ch. 2, "The Nonaggression Axiom"
 > The libertarian creed rests upon one central axiom: that no man or group of men may aggress against the person or property of anyone else. This may be called the “nonaggression axiom.” “Aggression” is defined as the initiation of the use or threat of physical violence against the person or property of anyone else. Aggression is therefore synonymous with invasion.
 
+> If no man may aggress against another; if, in short, everyone has the absolute right to be “free” from aggression, then this at once implies that the libertarian stands foursquare for what are generally known as “civil liberties”: the freedom to speak, publish, assemble, and to engage in such “victimless crimes” as pornography, sexual deviation, and prostitution (which the libertarian does not regard as “crimes” at all, since he defines a “crime” as violent invasion of someone else’s person or property). Furthermore, he regards conscription as slavery on a massive scale. And since war, especially modern war, entails the mass slaughter of civilians, the libertarian regards such conflicts as mass murder and therefore totally illegitimate.
+
 > While opposing any and all private or group aggression against the rights of person and property, the libertarian sees that throughout history and into the present day, there has been one central, dominant, and overriding aggressor upon all of these rights: the State. In contrast to all other thinkers, left, right, or in-between, the libertarian refuses to give the State the moral sanction to commit actions that almost everyone agrees would be immoral, illegal, and criminal if committed by any person or group in society. The libertarian, in short, insists on applying the general moral law to everyone, and makes no special exemptions for any person or group. But if we look at the State naked, as it were, we see that it is universally allowed, and even encouraged, to commit all the acts which even nonlibertarians concede are reprehensible crimes. The State habitually commits mass murder, which it calls “war,” or sometimes “suppression of subversion”; the State engages in enslavement into its military forces, which it calls “conscription”; and it lives and has its being in the practice of forcible theft, which it calls “taxation.” The libertarian insists that whether or not such practices are supported by the majority of the population is not germane to their nature: that, regardless of popular sanction, War is Mass Murder, Conscription is [p. 25] Slavery, and Taxation is Robbery. The libertarian, in short, is almost completely the child in the fable, pointing out insistently that the emperor has no clothes.
 
 ### ch. 3, "The State as Aggressor"
@@ -42,8 +44,10 @@ Short quotations only, each discussed in the entry. Page numbers from the "[p. N
 ## Marx, *Critique of the Gotha Programme* (1875)
 - No public-domain English translation fetched. "from each according to … ability, to each according to … needs" is NOT quoted; paraphrase via Wolff and Leopold (SEP ¶66).
 
+
 ## Australian Electoral Commission, "Compulsory voting in Australia" — for `democracy`
-- https://www.aec.gov.au/about_aec/Publications/voting/ ("Updated: 20 November 2023"; the paper is dated "January 2006"). Fetched in the built-in browser, 17 Dec 2026. EXACT. Government publication: short quotations only.
+- https://www.aec.gov.au/about_aec/Publications/voting/ ("Updated: 20 November 2023"; the paper is dated "January 2006"). Fetched in the built-in browser, 17 Dec 2026; page text saved by script. EXACT. Government publication: short quotations only.
+
 > The Commonwealth Electoral Act 1918, under section 245(1), states: "It shall be the duty of every elector to vote at each election".
 
 > Compulsory enrolment for federal elections was introduced in 1911.
@@ -54,4 +58,4 @@ Short quotations only, each discussed in the entry. Page numbers from the "[p. N
 
 > Proponents of compulsory voting argue that a parliament elected by a compulsory vote more accurately reflects the will of the electorate.
 
-- Same page: the AEC states it "does not have an official view" (WebSearch snippet: "Compulsory voting is an issue for the federal parliament. The AEC does not have an official view."). Year compulsory voting was introduced federally: 1924 (AEC backgrounder snippet: "In 1924, to increase voter turnout and reduce party campaign expenditure, the Electoral Act was amended to make voting at federal elections compulsory"; Parliamentary Education Office: "In 1924, the Parliament made a law which made voting in federal elections compulsory").
+- Same page: "The AEC does not have an official view." (WebSearch snippet of the same page: "Compulsory voting is an issue for the federal parliament. The AEC does not have an official view."). Federal compulsory voting introduced 1924 (AEC backgrounder snippet: "In 1924, to increase voter turnout and reduce party campaign expenditure, the Electoral Act was amended to make voting at federal elections compulsory"; Parliamentary Education Office: "In 1924, the Parliament made a law which made voting in federal elections compulsory").
