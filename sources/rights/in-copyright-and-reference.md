@@ -76,3 +76,13 @@ In-copyright works: short quotations only, each discussed in the entry. Referenc
 > We can usefully distinguish theoretical authorities from practical authorities. A theoretical authority’s judgment (e.g., A’s doctor’s judgment about a medical diagnosis) is a reason to adopt the belief expressed by the judgment. By contrast, a practical authority issues directives that are reasons for action rather than belief.
 
 > [...] the following three commonly presupposed concepts: political authority as (1) the justified issuance and coercive enforcement of directives (the liberty to rule); (2) the normative power to impose duties, and (3) the right to rule.
+
+## SEP, "Human Nature" (Roughley) — for `human-nature`
+
+- Neil Roughley, "Human Nature", *Stanford Encyclopedia of Philosophy*, https://plato.stanford.edu/entries/human-nature/ — "First published Mon Mar 15, 2021"; "Copyright © 2021 by Neil Roughley". Copied in the built-in browser, 17 Dec 2026. EXACT.
+
+> Talk of human nature is a common feature of moral and political discourse among people on the street and among philosophers, political scientists and sociologists. This is largely due to the widespread assumption that true descriptive or explanatory claims making use of the concept of human nature have, or would have, considerable normative significance. Some think that human nature excludes the possibility of certain forms of social organisation—for example, that it excludes any broadly egalitarian society. Others make the stronger claim that a true normative ethical theory has to be built on prior knowledge of human nature. Still others believe that there are specific moral prohibitions concerning the alteration of, or interference in, the set of properties that make up human nature. Finally, there are those who argue that the normative significance derives from the fact that merely deploying the concept is typically, or even necessarily, pernicious.
+
+> Alongside such varying and frequently conflicting normative uses of the expression “human nature”, there are serious disagreements concerning the concept’s content and explanatory significance—the starkest being whether the expression “human nature” refers to anything at all. Some reasons given for saying there is no human nature are anthropological, grounded in views concerning the relationship between natural and cultural features of human life. Other reasons given are biological, deriving from the character of the human species as, like other species, an essentially historical product of evolution.
+
+> Examples are that humans are “rational animals” or “political animals”. We can call these claims the traditional slogans.

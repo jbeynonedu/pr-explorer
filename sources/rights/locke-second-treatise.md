@@ -1,7 +1,7 @@
 # Locke, *Second Treatise of Government* — for `social-contract-locke`, `natural-rights`, `human-nature`, `authority-civil-disobedience`
 
 - John Locke, *Two Treatises of Government*, Book II (the *Second Treatise*). The file's title page: "TWO TREATISES OF GOVERNMENT [...] LONDON PRINTED MDCLXXXVIII; REPRINTED, THE SIXTH TIME, BY A. MILLAR, H. WOODFALL [...]" (EXACT from the file). Project Gutenberg #7370 (digitized by Dave Gowan; the file says the text is "only the original words contained in the 1690 Locke text"; publication history to confirm), via the GITenberg mirror https://github.com/GITenberg/Second-Treatise-of-Government_7370 (file `7370.txt`). Fetched by script (git clone), 17 Dec 2026. EXACT; whitespace normalised.
-- First publication: the work appeared anonymously, dated 1690 (to confirm with two sources at drafting; John's unit uses 1689). Do not state either from memory.
+- First publication (WebSearch, 17 Dec 2026): published anonymously in 1689 with 1690 on the title page. Salisbury Cathedral Library catalogue (citing Attig's Locke bibliography): "The date on the title page is inaccurate; the work was licensed on Aug. 23, 1689, and appeared in October"; Laslett's critical edition (Bard College PDF snippet): "the 1st edition appeared with the date 1690 on the title-page"; Wikipedia: "December 1689 (dated 1690)" (month disputed). Entries write "(1689; dated 1690)".
 - Section numbers (§) are Locke's own and are the locator: cite as *Second Treatise* §27. Chapter numbers from the file. File typos noted: "Sect, 10." and "Sec. 219." (normalised for parsing only).
 - Spelling as in the file (e.g. "uncontrouled", "pole-cats").
 - Public domain: Locke died 1704.
