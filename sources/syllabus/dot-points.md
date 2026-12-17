@@ -241,3 +241,64 @@ Topic description: "In this topic, students will explore and demonstrate how the
 - legal and ethical ramifications of determinism.
 
 **Evaluate** claims and arguments inherent in philosophical theories and views about the nature of mind and consciousness, using appropriate criteria such as truth, validity, soundness and/or strength.
+
+## Unit 4, Topic 1: Rights (pp. 22–23)
+
+Copied in full for Section 13 (17 Dec 2026). Topic 1 begins on p. 22 and its last five dot points (Organise to Create) are on p. 23. PDF text-extraction gaps ("righ ts", "an d") corrected against the raw text layer.
+
+Unit 4 description (p. 21): "In Unit 4, students explore the nature of rights, including the potential source and scope of particular rights’ claims. Building on this, students then move to inquire into the principles upon which societies can be constructed to ensure humans flourish."
+
+Topic description: "In this topic, students explore how rights can be understood through a philosophical analysis of the concept, drawing on a range of associated social and political ideas and philosophers. Students apply this knowledge and understanding to a discussion of the contemporary articulation and application of rights."
+
+**Define and use terminology relating to**
+- the origin and nature of rights and responsibilities, including human nature, moral right, legal right, positive right, negative right, duty, obligation, civil disobedience, authority, property
+- the composition, structure, quality and purpose of argument, as listed in Unit 1.
+
+**Explain** the nature, composition and purpose of philosophical arguments about the existence/source of various rights, including
+- natural rights/human rights
+- social contract theory, e.g. Thomas Hobbes, John Locke
+- John Locke’s labour theory of property
+- John Stuart Mill’s harm principle
+- John Rawls’s veil of ignorance.
+
+**Interpret and analyse** philosophical arguments, ideas and information about the existence of rights in order to
+- identify the components of arguments, including premises and conclusions
+- identify hidden premises or assumptions
+- translate and symbolise propositions using logical operators
+- identify and distinguish between any necessary and sufficient conditions
+- classify arguments, e.g. inductive/deductive, argument type
+- identify any formal or informal fallacies
+- determine relationships within and between ideas and arguments.
+
+**Generate questions and theses regarding issues such as**
+- whether there are natural or human rights that exist independently of law, e.g. right to disobey unjust laws
+- the appropriate criteria to assess an emerging rights’ claim, e.g. personhood rights for artificial intelligence
+- the recognition of non-human rights, e.g. animal rights, environmental rights
+- how to balance competing rights’ claims in a pluralistic society
+- the status of documents such as a bill of rights, the Universal Declaration of Human Rights or the Declaration of the Rights of the Child.
+
+**Organise** information in order to
+- arrange premises and conclusions into standard argument form
+- produce a written argument.
+
+**Synthesise** information, ideas and arguments related to rights, including criticisms and counterarguments.
+
+**Evaluate** claims and arguments inherent in philosophical theories and views relating to rights, using appropriate criteria such as truth, validity, soundness and/or strength.
+
+**Evaluate** the role of reason in discourse about rights.
+
+**Create** responses that communicate ideas and arguments relating to rights.
+
+### IA3 specification (p. 34), the assessment for Rights
+"Internal assessment 3: Analytical essay (25%). Students produce an extended philosophical argument in response to a set question, incorporating the explanation, analysis and evaluation of philosophical ideas, arguments and information."
+
+Assessment objectives: "1. Use terminology associated with rights and argumentation in order to demonstrate an understanding of meaning. 2. Explain concepts, methods, principles and theories relating to rights. 3. Interpret and analyse arguments, ideas and information relating to rights. 4. Organise and synthesise ideas and information to understand, engage with and construct an argument relating to rights. 5. Evaluate claims and arguments inherent in theories and views relating to rights. 6. Create an extended written response that communicates an argument using an understanding of rights."
+
+Specifications: "This task requires students to: interpret, analyse and evaluate philosophical arguments, ideas and information relevant to one contemporary issue to which the concept of rights, as in Unit 4 Topic 1, can be applied; arrive at a conclusion about the existence, source or status of a specific right or category of rights; respond in the form of an analytical essay. It is recommended that this task is designed so that students can develop a response in approximately 15 hours of class time."
+
+Stimulus specifications: "The teacher provides stimulus material that: includes key philosophical texts and/or key philosophical arguments and concepts to be used; includes claims, arguments, ideas and/or theories from more than one perspective; includes information on the contemporary issue selected; may be presented in text-based formats (e.g. articles and excerpts) and/or visual forms (e.g. cartoons, diagrams, illustrations, tables); is sufficient to allow students to form a response."
+
+Conditions: "Students can develop their responses in class time and their own time. This is an individual task." Response requirements: "Written: up to 2000 words".
+
+### External assessment (p. 38): Topic 2 only
+The external examination "relates to Unit 4 Topic 2" (two political philosophies, "the relationship between the philosophical assumptions of each theory and its conception of the ideal society"). It does not assess Topic 1, but human nature, duty, obligation and authority are Topic 2 terms too (p. 23), so those key-term entries serve the exam as well.
