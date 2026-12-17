@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" font-family="inherit">
+<rect x="170" y="60" width="220" height="190" rx="8" fill="none" stroke="var(--ink,#151826)" stroke-width="3"/>
+<text x="280" y="50" text-anchor="middle" font-size="17" font-weight="700" fill="var(--ink,#151826)">The room</text>
+<rect x="164" y="105" width="12" height="36" fill="var(--ink,#151826)"/><rect x="384" y="170" width="12" height="36" fill="var(--ink,#151826)"/>
+<circle cx="50" cy="150" r="14" fill="none" stroke="var(--ink,#151826)" stroke-width="2.5"/><path d="M28 198 Q50 168 72 198" fill="none" stroke="var(--ink,#151826)" stroke-width="2.5"/>
+<text x="50" y="222" text-anchor="middle" font-size="15" fill="var(--ink,#151826)">Native speaker</text><text x="50" y="240" text-anchor="middle" font-size="15" fill="var(--ink,#151826)">outside</text>
+<line x1="78" x2="160" y1="123" y2="123" stroke="var(--ink,#151826)" stroke-width="2"/><polygon points="156,117 156,129 166,123" fill="var(--ink,#151826)"/>
+<text x="118" y="104" text-anchor="middle" font-size="22" fill="var(--ink,#151826)">你好吗？</text><text x="118" y="146" text-anchor="middle" font-size="14" fill="var(--mute,#5b6072)">“questions”</text>
+<line x1="400" x2="482" y1="188" y2="188" stroke="var(--ink,#151826)" stroke-width="2"/><polygon points="478,182 478,194 488,188" fill="var(--ink,#151826)"/>
+<text x="450" y="168" text-anchor="middle" font-size="22" fill="var(--ink,#151826)">我很好。</text><text x="450" y="212" text-anchor="middle" font-size="14" fill="var(--mute,#5b6072)">“answers”</text>
+<circle cx="230" cy="130" r="14" fill="none" stroke="var(--ink,#151826)" stroke-width="2.5"/><path d="M208 178 Q230 148 252 178" fill="none" stroke="var(--ink,#151826)" stroke-width="2.5"/>
+<text x="230" y="200" text-anchor="middle" font-size="15" fill="var(--ink,#151826)">Searle</text><text x="230" y="218" text-anchor="middle" font-size="14" fill="var(--mute,#5b6072)">(no Chinese)</text>
+<rect x="290" y="112" width="84" height="84" rx="4" fill="var(--c,#2f55d4)"/><text x="332" y="146" text-anchor="middle" font-size="15" fill="#fff">Rule book</text><text x="332" y="166" text-anchor="middle" font-size="14" fill="#fff">in English</text><text x="332" y="184" text-anchor="middle" font-size="14" fill="#fff">(“program”)</text>
+<text x="280" y="276" text-anchor="middle" font-size="15" fill="var(--ink,#151826)">Symbols are identified by their shapes alone.</text>
+<text x="280" y="298" text-anchor="middle" font-size="15" fill="var(--ink,#151826)">From outside, the answers cannot be told from a native speaker’s.</text>
+</svg>

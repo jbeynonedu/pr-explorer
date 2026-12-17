@@ -4,7 +4,7 @@ title: Religion
 type: term
 units: [2]
 section: philosophy-of-religion
-status: approved
+status: checked
 related: [god, ontological-argument, cosmological-argument, teleological-argument, problem-of-evil, necessary-sufficient, credible, falsification, pseudoscience, morality]
 sources: [sep-concept-of-religion, sep-concepts-of-god, abs-census-2021, kierkegaard-fear-trembling, sep-kierkegaard, pascal-pensees-krailsheimer, sep-pascal-wager, flew-falsification, law-2023]
 ---
@@ -37,6 +37,13 @@ Not every religion centres on a personal [god](god). The Advaita Vedanta traditi
 ## Religion in Australia
 
 In the 2021 Census, the most common responses to the religion question were Christianity (43.9%), no religion (38.9%), Islam (3.2%), Hinduism (2.7%) and Buddhism (2.4%). "No religion" rose from 30.1% in 2016. The question is optional and records *affiliation*: the religion a person names, which may differ from their practice of or participation in a religion.
+
+```fig
+file: abs-religion-2021.svg
+alt: Bar chart of 2021 Census religious affiliation in Australia: Christianity 43.9 per cent, no religion 38.9, Islam 3.2, Hinduism 2.7, Buddhism 2.4. Marks show 2016 values of 52.1 for Christianity and 30.1 for no religion.
+caption: The most common religions reported in the 2021 Census, with the 2016 figure marked by a vertical line for the two largest. Other responses are not shown. Affiliation is not the same as belief or practice.
+credit: Data: Australian Bureau of Statistics, “Religious affiliation in Australia” (CC BY 4.0). Drawn for this Explorer.
+```
 
 <!-- tab: Faith and reason -->
 ## Faith and reason

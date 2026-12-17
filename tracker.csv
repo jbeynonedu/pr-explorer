@@ -33,7 +33,7 @@ post-hoc,Post hoc ergo propter hoc (false cause),fallacy,1,4,Informal fallacies,
 ad-verecundiam,Ad verecundiam (appeal to the wrong authority),fallacy,1,4,Informal fallacies,approved,,Approved by John 26 Nov 2026.
 slippery-slope,Slippery slope,fallacy,1,4,Informal fallacies,approved,,Approved by John 26 Nov 2026.
 faulty-analogy,Faulty analogy,fallacy,1,4,Informal fallacies,approved,,Approved by John 26 Nov 2026.
-ad-misericordiam,Ad misericordiam (illicit appeal to emotion),fallacy,1,4,Informal fallacies,approved,,Approved by John 26 Nov 2026.
+ad-misericordiam,Ad misericordiam (illicit appeal to emotion),fallacy,1,4,Informal fallacies,checked,,Approved by John 26 Nov 2026.; Figure added 17 Dec 2026 (Remember Belgium poster); returned from approved to checked pending John's re-approval
 gamblers-fallacy,Gambler's fallacy,fallacy,1,4,Informal fallacies,approved,,Approved by John 26 Nov 2026.
 composition-division,Composition/division,fallacy,1,4,Informal fallacies,approved,,Approved by John 26 Nov 2026.
 begging-the-question,Begging the question,fallacy,1,4,Informal fallacies,approved,,Approved by John 26 Nov 2026.
@@ -48,11 +48,11 @@ problem-of-induction,Hume's problem of induction,argument,1;2,5,Induction,approv
 true-false,True and false,term,1,6,Claims and reason in the real world,approved,,Approved by John 27 Nov 2026.
 plausible,Plausible,term,1,6,Claims and reason in the real world,approved,,Approved by John 27 Nov 2026.
 credible,Credible,term,1,6,Claims and reason in the real world,approved,,Approved by John 27 Nov 2026.
-justification-persuasion,Justification and persuasion,term,1,6,Claims and reason in the real world,approved,,Approved by John 27 Nov 2026.
+justification-persuasion,Justification and persuasion,term,1,6,Claims and reason in the real world,checked,,Approved by John 27 Nov 2026.; Figure added 17 Dec 2026 (two recruiting posters); returned from approved to checked pending John's re-approval
 cognitive-bias,Cognitive bias,term,1,6,Claims and reason in the real world,approved,,Approved by John 27 Nov 2026.
 confirmation-bias,Confirmation bias,term,1,6,Claims and reason in the real world,approved,,Approved by John 27 Nov 2026.
-misuse-of-argument,"Use and misuse of argument (political discourse, advertising, scientific debate)",term,1,6,Claims and reason in the real world,approved,,Approved by John 27 Nov 2026.
-religion,Religion,term,2,7,Philosophy of religion,approved,,
+misuse-of-argument,"Use and misuse of argument (political discourse, advertising, scientific debate)",term,1,6,Claims and reason in the real world,checked,,Approved by John 27 Nov 2026.; Figure added 17 Dec 2026 (patent-medicine ad); returned from approved to checked pending John's re-approval
+religion,Religion,term,2,7,Philosophy of religion,checked,,Figure added 17 Dec 2026 (ABS census chart); returned from approved to checked pending John's re-approval
 god,"God (god, gods)",term,2,7,Philosophy of religion,approved,,
 omnipotence,Omnipotence,term,2,7,Philosophy of religion,approved,,
 omniscience,Omniscience,term,2,7,Philosophy of religion,approved,,
@@ -62,7 +62,7 @@ evil,Evil,term,2;3,7,Philosophy of religion,approved,,Also a Unit 3 term; one sh
 ontological-argument,Ontological argument(s),argument,2,7,Philosophy of religion,approved,,Approved by John 30 Nov 2026
 cosmological-argument,Cosmological argument(s),argument,2,7,Philosophy of religion,approved,,Approved by John 30 Nov 2026
 teleological-argument,Teleological argument(s),argument,2,7,Philosophy of religion,approved,,Approved by John 30 Nov 2026
-problem-of-evil,The problem of evil/suffering,argument,2,7,Philosophy of religion,approved,,Approved by John 30 Nov 2026
+problem-of-evil,The problem of evil/suffering,argument,2,7,Philosophy of religion,checked,,Approved by John 30 Nov 2026; Figure added 17 Dec 2026 (Lisbon engraving); returned from approved to checked pending John's re-approval
 falsification,Falsification (falsifiability),term,2,8,Philosophy of science,approved,,
 fallibility,Fallibility,term,2,8,Philosophy of science,approved,,
 realism,Realism,term,2,8,Philosophy of science,approved,,
@@ -73,8 +73,8 @@ cause,Cause,term,2,8,Philosophy of science,approved,,
 pseudoscience,Pseudoscience,term,2,8,Philosophy of science,approved,,
 reasoning-in-science,"The use of analogy, generalisation and deduction in science",term,2,8,Philosophy of science,approved,,
 induction-in-science,The problem of induction and scientific knowledge,argument,2,8,Philosophy of science,approved,,Builds on problem-of-induction; avoid repetition
-popper-demarcation,Popper's demarcation problem,argument,2,8,Philosophy of science,approved,,
-hypothetico-deductive,The hypothetico-deductive method,term,2,8,Philosophy of science,approved,,"Type term with tabs (John, 30 Nov 2026)"
+popper-demarcation,Popper's demarcation problem,argument,2,8,Philosophy of science,checked,,Figure added 17 Dec 2026 (1919 eclipse plate); returned from approved to checked pending John's re-approval
+hypothetico-deductive,The hypothetico-deductive method,term,2,8,Philosophy of science,checked,,"Type term with tabs (John, 30 Nov 2026); Figure added 17 Dec 2026 (Semmelweis chart); returned from approved to checked pending John's re-approval"
 mind,"Mind, brain and consciousness",term,2,9,Philosophy of mind,approved,,"Merges the consciousness, mind and brain terms (John, 1 Dec 2026)."
 free-will,Free will,term,2,9,Philosophy of mind,approved,,
 dualism,Dualism,term,2,9,Philosophy of mind,approved,,
@@ -84,7 +84,7 @@ artificial-intelligence,Artificial intelligence (AI),term,2,9,Philosophy of mind
 descartes-dualism,Descartes's mind-body dualism,argument,2,9,Philosophy of mind,approved,,
 jackson-qualia,Jackson's epiphenomenal qualia,argument,2,9,Philosophy of mind,approved,,
 chalmers-zombie,Chalmers's philosophical zombie,argument,2,9,Philosophy of mind,approved,,
-searle-chinese-room,Searle's Chinese room argument,argument,2,9,Philosophy of mind,approved,yes,Approved by John 17 Dec 2026 (for now; may revisit pitch when more Unit 2 sections exist).
+searle-chinese-room,Searle's Chinese room argument,argument,2,9,Philosophy of mind,checked,yes,Approved by John 17 Dec 2026 (for now; may revisit pitch when more Unit 2 sections exist).; Figure added 17 Dec 2026 (Chinese room illustration); returned from approved to checked pending John's re-approval
 morality,Morality and ethics,term,3,10,Moral philosophy,approved,,"Merges the morality and ethics terms (John, 1 Dec 2026)."
 happiness,Happiness,term,3,10,Moral philosophy,approved,,
 suffering,Suffering,term,3,10,Moral philosophy,approved,,
@@ -114,12 +114,12 @@ duty-obligation,Duty and obligation,term,4,13,Rights,checked,,Scope approved by 
 authority-civil-disobedience,Authority and civil disobedience,term,4,13,Rights,checked,,"Scope approved by John 17 Dec 2026. Merges authority, civil-disobedience; holds 'Protest and the law in Queensland' (Peaceful Assembly Act 1992), neutral, no application. Also Unit 4 Topic 2."
 human-nature,Human nature,term,4,13,Rights,checked,,Scope approved by John 17 Dec 2026. Also Unit 4 Topic 2 (written once here).
 natural-rights,Natural rights and human rights,theory,4,13,Rights,checked,,"Scope approved by John 17 Dec 2026. Absorbs non-human-rights (tab); UDHR, Rights of the Child, bills of rights, AI personhood. Questions to explore."
-social-contract-hobbes,Social contract theory: Hobbes,argument,4,13,Rights,checked,,Scope approved by John 17 Dec 2026. 2027 IA3 thinker (protest): no application; Questions to explore.
+social-contract-hobbes,Social contract theory: Hobbes,argument,4,13,Rights,checked,,Scope approved by John 17 Dec 2026. 2027 IA3 thinker (protest): no application; Questions to explore.; Figure added 17 Dec 2026 (Leviathan frontispiece)
 social-contract-locke,Social contract theory: Locke,argument,4,13,Rights,checked,,"Scope approved by John 17 Dec 2026. Absorbs property, labour-theory-of-property. 2027 IA3 thinker (protest): no application; Questions to explore."
 harm-principle,Mill's harm principle,argument,4,13,Rights,checked,,Scope approved by John 17 Dec 2026. Holds competing rights in a pluralistic society. Questions to explore.
 veil-of-ignorance,Rawls's veil of ignorance,argument,4,13,Rights,checked,,Scope approved by John 17 Dec 2026. Questions to explore. Needs John's PDF of A Theory of Justice.
 positive-negative-freedom,Positive and negative freedom,term,4,14,Political philosophy,drafted,,"Provisional scope (17 Dec 2026), not yet approved by John. Merges positive-freedom, negative-freedom."
-formal-substantive-equality,Formal and substantive equality,term,4,14,Political philosophy,drafted,,"Merge requested by John 17 Dec 2026 (formal-equality, substantive-equality). Rest of scope provisional."
+formal-substantive-equality,Formal and substantive equality,term,4,14,Political philosophy,drafted,,"Merge requested by John 17 Dec 2026 (formal-equality, substantive-equality). Rest of scope provisional.; Figure added 17 Dec 2026 (equality illustration)"
 justice-equity-fairness,"Justice, equity and fairness",term,4,14,Political philosophy,drafted,,"Merge requested by John 17 Dec 2026 (justice, equity, fairness); distributive-justice folded in (provisional)."
 democracy,Democracy,term,4,14,Political philosophy,drafted,,"Provisional scope (17 Dec 2026), not yet approved by John."
 anarchism,Anarchism,theory,4,14,Political philosophy,drafted,,"Provisional scope (17 Dec 2026), not yet approved by John. One bubble; Bakunin and Rothbard inside."

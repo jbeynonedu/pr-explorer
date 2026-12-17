@@ -1,0 +1,35 @@
+# Images and drawn figures
+
+Added 17 Dec 2026. Files are in `assets/images/`; entries use a ```` ```fig ```` block (see `scripts/figs.py`). The built site inlines every image, so nothing links outside the page.
+
+## How the files were obtained
+The workspace shell cannot reach Wikimedia, so each image was opened in the cloud browser from its Wikimedia Commons file page and captured at viewport size (roughly 420 to 1,000 px wide), then cropped. They are **display-resolution captures, not the archive originals**. Commons metadata below comes from Commons search snippets and the image itself; the file pages could not be fetched whole. **Every row needs checking against its Commons file page before approval.**
+
+Trove (newspaper advertisements) showed a "verifying you are human" screen; it was not bypassed. A Commons advertisement was used instead (flag for John).
+
+## Public-domain basis (Australian rules, to be confirmed)
+Australia has no general fair use. Working assumption: published works are in the public domain if the creator died before 1955, anonymous published works 70 years after publication have expired, and photographs taken before 1 Jan 1955 are free. Check each row.
+
+| File | What it is | Creator / date (as recorded) | Source | Used in | Flags |
+| --- | --- | --- | --- | --- | --- |
+| `leviathan-frontispiece.jpg` | Frontispiece to *Leviathan* | Abraham Bosse (d. 1676), 1651 | Commons, "Leviathan frontispiece cropped British Museum"; BM 1858,0417.283 | `social-contract-hobbes` | Photograph of a museum print; Bosse is long out of copyright. Check the museum's reproduction terms. |
+| `lisbon-1755-engraving.jpg` | Copper engraving "Destruction de Lisbon" | Unknown | Commons `1755_Lisbon_earthquake.jpg` | `problem-of-evil` | Date of engraving not verified. Commons caption says "Museum of Lisbon". |
+| `eclipse-1919-positive.jpg` | Positive print of the 1919 eclipse plate | Dyson, Eddington and Davidson 1920 | Commons `1919_eclipse_positive.jpg` | `popper-demarcation` | Check that it is from the Sobral plates and that the white dashes mark star positions. |
+| `remember-belgium-poster.jpg` | WWI recruiting poster | Not seen | Commons `0_REMEMBER_BELGIUM_-_ENLIST_TO-DAY.JPG`; AWM collection | `ad-misericordiam` | Creator and date unverified. Check AWM rights statement. |
+| `queenslanders-poster.jpg` | WWI recruiting poster, c. 1915 | For the Queensland Recruiting Committee | Commons `Queenslanders,_your_country_calls!.JPG`; AWM ARTV00033 | `justification-persuasion` | Check AWM rights statement. |
+| `australia-50000-poster.jpg` | WWI recruiting poster, 1915 | Unknown | Commons `Australia_has_promised_Britain_50,000_more_men.JPG`; AWM ARTV00021 | `justification-persuasion` | Check AWM rights statement. |
+| `brandreth-allcock-ad.jpg` | Allcock's Porous Plasters / Brandreth's Pills advertisement | Not seen | Commons `Brandreth's_Pills_ad.jpg` (tagged PD-1923) | `misuse-of-argument` | Date and origin unverified; US tag, not an Australian ad. |
+
+## Drawn for this Explorer (no third-party rights)
+| File | Data source | Used in |
+| --- | --- | --- |
+| `semmelweis-mortality.svg` | Hempel, *Philosophy of Natural Science* (1966), ch. 2; figures as in `sources/philosophy-of-science/hempel-pns.md` (1844 to 1846 and 1848; 1847 not given) | `hypothetico-deductive` |
+| `abs-religion-2021.svg` | ABS, "Religious affiliation in Australia" (2021 Census); `sources/philosophy-of-religion/abs-census-2021.md` | `religion` |
+| `formal-substantive-equality.svg` | The entry's own exam example | `formal-substantive-equality` |
+| `searle-chinese-room.svg` | Searle 1980, as described in the entry | `searle-chinese-room` |
+
+## Checker notes (17 Dec 2026, separate agent)
+- AWM records (found by the checker, unverified by me): ARTV00033 Queenslanders poster, 1915, Brisbane, printed by A. J. Cumming, Government Printer; ARTV00021, 1915, Adelaide, maker's mark "Syno", rights shown as expired / Public Domain Mark 1.0; a "Remember Belgium: Enlist to-day" record ARTV00843 (1914, Parliamentary Recruiting Committee, Henry Jenkinson Ltd) which may or may not be the same item as the Commons file.
+- Credit lines for `remember-belgium-poster`, `brandreth-allcock-ad` and `eclipse-1919-positive` say "to be confirmed": John (or a later chat with browser access) must check the Commons file pages for source, date, maker and licence tag. The eclipse credit must rest on "photograph taken in 1919", not on authors of the 1920 report; whether the plate is Sobral or Principe is unconfirmed.
+- Reproduction conditions of the British Museum and AWM are separate from copyright expiry.
+- Hobbes frontispiece: attribution to Bosse is conventional.

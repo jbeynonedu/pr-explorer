@@ -4,7 +4,7 @@ title: Ad misericordiam (illicit appeal to emotion)
 type: fallacy
 units: [1]
 section: informal-fallacies
-status: approved
+status: checked
 related: [justification-persuasion, ad-populum, misuse-of-argument, cognitive-bias, informal-fallacy]
 sources: [bland-reason-ch4, bland-reason-p72-baculum, sep-fallacies, iep-fallacies]
 ---
@@ -48,6 +48,13 @@ C. Therefore, you should buy this security system.
 ```
 
 This is an appeal to fear. Whether to buy depends on things such as the actual risk to your home, how well the system reduces it, and its cost. The advertisement gives no information about any of these.
+
+```fig
+file: remember-belgium-poster.jpg
+alt: Recruitment poster headed Remember Belgium, with a soldier holding a bayonet, a burning village, and a woman and child walking away; the foot reads Enlist To-day.
+caption: A First World War recruiting poster that appeals through images: a burning village, a woman and child walking away, and the words “Remember Belgium”. Whether an appeal like this gives a relevant reason depends on how the emotion bears on the conclusion.
+credit: Poster, via Wikimedia Commons; maker and date to be confirmed. Rights basis to be confirmed.
+```
 
 A related fallacy uses a threat in place of a reason, as in "You should agree with me, because if you don't, you'll face the consequences." This is usually called *ad baculum*, the appeal to force.
 

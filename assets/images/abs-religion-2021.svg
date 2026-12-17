@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="inherit">
+<line x1="130.0" x2="130.0" y1="20" y2="232" stroke="var(--line,rgba(21,24,38,.25))"/><text x="130.0" y="252" text-anchor="middle" font-size="15" fill="var(--mute,#5b6072)">0</text>
+<line x1="190.0" x2="190.0" y1="20" y2="232" stroke="var(--line,rgba(21,24,38,.25))"/><text x="190.0" y="252" text-anchor="middle" font-size="15" fill="var(--mute,#5b6072)">10</text>
+<line x1="250.0" x2="250.0" y1="20" y2="232" stroke="var(--line,rgba(21,24,38,.25))"/><text x="250.0" y="252" text-anchor="middle" font-size="15" fill="var(--mute,#5b6072)">20</text>
+<line x1="310.0" x2="310.0" y1="20" y2="232" stroke="var(--line,rgba(21,24,38,.25))"/><text x="310.0" y="252" text-anchor="middle" font-size="15" fill="var(--mute,#5b6072)">30</text>
+<line x1="370.0" x2="370.0" y1="20" y2="232" stroke="var(--line,rgba(21,24,38,.25))"/><text x="370.0" y="252" text-anchor="middle" font-size="15" fill="var(--mute,#5b6072)">40</text>
+<line x1="430.0" x2="430.0" y1="20" y2="232" stroke="var(--line,rgba(21,24,38,.25))"/><text x="430.0" y="252" text-anchor="middle" font-size="15" fill="var(--mute,#5b6072)">50</text>
+<text x="280" y="276" text-anchor="middle" font-size="15" fill="var(--mute,#5b6072)">Per cent of the population (affiliation, not practice)</text>
+<text x="120" y="51" text-anchor="end" font-size="16" fill="var(--ink,#151826)">Christianity</text>
+<rect x="130" y="32" width="263.4" height="28" fill="var(--c,#2f55d4)"/>
+<line x1="442.6" x2="442.6" y1="29" y2="63" stroke="var(--ink,#151826)" stroke-width="2.5" style="paint-order:stroke"/>
+<text x="452.6" y="52" font-size="15" font-weight="600" fill="var(--ink,#151826)">43.9 · 2016: 52.1</text>
+<text x="120" y="91" text-anchor="end" font-size="16" fill="var(--ink,#151826)">No religion</text>
+<rect x="130" y="72" width="233.4" height="28" fill="var(--c,#2f55d4)"/>
+<line x1="310.6" x2="310.6" y1="69" y2="103" stroke="var(--ink,#151826)" stroke-width="2.5" style="paint-order:stroke"/>
+<text x="373.4" y="92" font-size="15" font-weight="600" fill="var(--ink,#151826)">38.9 · 2016: 30.1</text>
+<text x="120" y="131" text-anchor="end" font-size="16" fill="var(--ink,#151826)">Islam</text>
+<rect x="130" y="112" width="19.2" height="28" fill="var(--c,#2f55d4)"/>
+<text x="159.2" y="132" font-size="15" font-weight="600" fill="var(--ink,#151826)">3.2</text>
+<text x="120" y="171" text-anchor="end" font-size="16" fill="var(--ink,#151826)">Hinduism</text>
+<rect x="130" y="152" width="16.2" height="28" fill="var(--c,#2f55d4)"/>
+<text x="156.2" y="172" font-size="15" font-weight="600" fill="var(--ink,#151826)">2.7</text>
+<text x="120" y="211" text-anchor="end" font-size="16" fill="var(--ink,#151826)">Buddhism</text>
+<rect x="130" y="192" width="14.4" height="28" fill="var(--c,#2f55d4)"/>
+<text x="154.4" y="212" font-size="15" font-weight="600" fill="var(--ink,#151826)">2.4</text>
+</svg>

@@ -4,7 +4,7 @@ title: Justification and persuasion
 type: term
 units: [1]
 section: claims-real-world
-status: approved
+status: checked
 related: [purposes-of-argument, argument, valid, sound, strong-weak, credible, ad-misericordiam, ad-populum, ad-verecundiam, straw-man, misuse-of-argument]
 sources: [bland-reason-ch4-rhetoric, plato-gorgias-jowett, aristotle-rhetoric-roberts, syllabus-p7]
 ---
@@ -23,6 +23,20 @@ An argument can persuade without justifying, and justify without persuading:
 | **Does not justify** | A catchy slogan, a frightening image, or "everyone is switching to it" | A muddled speech that convinces no one |
 
 A slogan or an appeal to fear can work on an audience while giving no relevant reason; see [ad misericordiam](ad-misericordiam) and [ad populum](ad-populum). A sound argument can fail to convince because the audience is distracted, hostile or unwilling to accept the conclusion.
+
+```fig
+file: queenslanders-poster.jpg
+alt: Recruiting poster headed Queenslanders, your country calls, with a trumpet, a banner reading Enlist, maps of the Balkans and the Gallipoli peninsula, a soldier pointing at the map, and the words We’re coming lads, hold on.
+caption: A 1915 recruiting poster issued by the Queensland Recruiting Committee. It is meant to persuade. Whether it also justifies enlisting is a separate question.
+credit: Poster, 1915, Australian War Memorial collection (ARTV00033), via Wikimedia Commons. Public domain in Australia.
+```
+
+```fig
+file: australia-50000-poster.jpg
+alt: Recruiting poster with a kangaroo and a silhouette of marching soldiers, reading Australia has promised Britain 50,000 more men. Will you help us keep that promise.
+caption: A 1915 recruiting poster that appeals to a promise made by the nation. Ask what, if anything, in it is offered as a reason.
+credit: Poster, 1915; maker’s mark “Syno, Adelaide”; Australian War Memorial collection (ARTV00021), via Wikimedia Commons. Public domain in Australia.
+```
 
 ## The difference in quality of argument
 

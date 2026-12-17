@@ -4,7 +4,7 @@ title: The hypothetico-deductive method
 type: term
 units: [2]
 section: philosophy-of-science
-status: approved
+status: checked
 related: [hypothesis, falsification, modus-tollens, affirming-the-consequent, reasoning-in-science, induction-in-science, popper-demarcation, cause, fallibility]
 sources: [hempel-pns, popper-lsd, popper-conjectures-refutations, sep-confirmation]
 ---
@@ -97,6 +97,13 @@ Critics doubt that Popper's account can do without some notion of support; see [
 The physician Ignaz Semmelweis (1818–1865) worked in the First Maternity Division of the Vienna General Hospital in the 1840s. The example is told by Hempel; the figures are his.
 
 **Observation.** Many women in the First Division died of childbed fever: 8.2 per cent in 1844, 6.8 per cent in 1845 and 11.4 per cent in 1846. In the neighbouring Second Division the rates were 2.3, 2.0 and 2.7 per cent.
+
+```fig
+file: semmelweis-mortality.svg
+alt: Bar chart of childbed fever deaths in two divisions of the Vienna General Hospital: First Division 8.2, 6.8 and 11.4 per cent in 1844 to 1846 and 1.27 per cent in 1848; Second Division 2.3, 2.0, 2.7 and 1.33 per cent.
+caption: Deaths from childbed fever in the two maternity divisions. Hand-washing in chlorinated lime was then required of medical students; the 1848 figures follow it. Hempel gives no figures for 1847.
+credit: Data: Hempel, Philosophy of Natural Science (1966), ch. 2, pp. 3, 5. Drawn for this Explorer.
+```
 
 **Rejected hypotheses.** Some current explanations conflicted with known facts: for example, the Second Division was more crowded, not less. Others he tested. One held that dread at the priest's appearance, preceded by an attendant ringing a bell, made patients ill. *Prediction:* if the priest comes by another route, without the bell, deaths will fall. The priest did so; deaths did not fall, so the hypothesis was rejected (modus tollens). Delivering women on their sides, as in the Second Division, made no difference either.
 

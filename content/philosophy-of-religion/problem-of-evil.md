@@ -4,7 +4,7 @@ title: The problem of evil and suffering
 type: argument
 units: [2]
 section: philosophy-of-religion
-status: approved
+status: checked
 related: [evil, god, omnipotence, omniscience, benevolence, good, valid, sound, modus-tollens, hidden-premise, deductive-vs-inductive, free-will, suffering]
 sources: [hume-dialogues, sep-problem-of-evil, iep-logical-problem-of-evil, iep-evidential-problem-of-evil, aquinas-summa, augustine-privation, thinker-dates]
 ---
@@ -114,6 +114,13 @@ Plantinga calls his response a **defence**: it shows only that God and evil are 
 ## Natural evil
 
 The free will defence explains moral evil. Natural evil, such as disease and earthquakes, is not caused by human choices. Plantinga suggested that natural evil might ultimately be due to the free actions of supernatural beings. Another possible reason sometimes offered is that natural evil entered the world as part of the punishment for the first human sin. Many find such explanations hard to believe. But for the logical problem, defenders point out, a reason need only be *possible*.
+
+```fig
+file: lisbon-1755-engraving.jpg
+alt: Engraving of a burning city seen across stormy water crowded with ships, with the banner Destruction de Lisbon.
+caption: An engraving of the 1755 Lisbon earthquake, titled “Destruction de Lisbon”.
+credit: Engraver unknown; via Wikimedia Commons. Public domain in Australia.
+```
 
 ## Where the debate stands
 

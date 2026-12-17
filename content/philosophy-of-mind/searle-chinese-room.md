@@ -4,7 +4,7 @@ title: Searle's Chinese room argument
 type: argument
 units: [2]
 section: philosophy-of-mind
-status: approved
+status: checked
 related: [artificial-intelligence, mind, physicalism, dualism, modus-tollens, necessary-sufficient, begging-the-question, jackson-qualia, chalmers-zombie, descartes-dualism]
 sources: [searle-1980, searle-1990, sep-chinese-room, bender-koller-2020]
 ---
@@ -25,6 +25,13 @@ Searle attacks only strong AI. The mental feature at issue is *intentionality*, 
 ## The thought experiment
 
 Searle imagines himself locked in a room. He knows no Chinese: "To me, Chinese writing is just so many meaningless squiggles" (p. 418). He is given batches of Chinese writing and a rule book in English. The rules tell him which Chinese symbols to send out in response to the symbols that come in, identifying symbols only by their shapes.
+
+```fig
+file: searle-chinese-room.svg
+alt: Diagram of a room with a slot on each side. Chinese symbols labelled questions enter on the left. Inside, Searle stands beside an English rule book labelled “program”, with “(no Chinese)” under his name. Chinese symbols labelled answers leave on the right to a native speaker outside.
+caption: The set-up of the Chinese room (Searle 1980). “Questions”, “answers” and “program” are the labels used by the people outside. In the thought experiment, the answers cannot be told from a native speaker’s.
+credit: Drawn for this Explorer from Searle’s description; the Chinese sentences are illustrative.
+```
 
 Unknown to him, the people outside call the incoming symbols "questions", the outgoing ones "answers", and the rule book "the program". Searle becomes so good at following the rules that his answers are indistinguishable from a native speaker's. Yet, he says, "I can have any formal program you like, but I still understand nothing" (p. 418).
 

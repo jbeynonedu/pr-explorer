@@ -14,7 +14,7 @@ import csv, glob, html, json, os, re, sys
 import markdown, yaml
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from tt_forms import TT_FORMS, WIDGET
-import tabs
+import tabs, figs
 
 ROOT = __file__.rsplit('/scripts/', 1)[0]
 out = sys.argv[1]
@@ -69,6 +69,7 @@ def render(eid):
     def keep_sf(m):
         sfs.append(m.group(1)); return f'\n\nSFBLOCK{len(sfs)-1}\n\n'
     body = re.sub(r'```sf\n(.*?)```', keep_sf, body, flags=re.S)
+    body, figlist = figs.extract(body)
     body = body.replace('<!-- interactive: coin-sim -->', '\n\nCOINSIM\n\n').replace('<!-- interactive: rule-246 -->', '\n\nRULETASK\n\n')
     tt = re.search(r'<!-- interactive: truth-table; premises: (.*?); conclusion: (.*?) -->', body)
     if tt:
@@ -90,6 +91,7 @@ def render(eid):
             cls = ' class="c"' if lab == 'C.' else ''
             out_rows.append(f'<div{cls}><span>{html.escape(lab)}</span><span>{txt}</span></div>')
         h = h.replace(f'<p>SFBLOCK{i}</p>', '<div class="sf" role="group" aria-label="Standard form">' + ''.join(out_rows) + '</div>')
+    h = figs.insert(h, figlist)
     if tt:  # replace the first static truth table with an interactive one
         want = (tt.group(1).strip(), tt.group(2).strip())
         form = next((k for k, v in TT_FORMS.items() if v == want), None)

@@ -47,6 +47,13 @@ But in the state of nature, a covenant (an agreement to perform later) is void "
 
 The only way out is for everyone to covenant with everyone else, "as if every man should say to every man, 'I authorize and give up my right of governing myself, to this man, or to this assembly of men, on this condition, that thou give up thy right to him, and authorize all his actions in like manner'" (ch. XVII, para. 13). The result is a commonwealth: "that great 'leviathan,' or rather, to speak more reverently, of that 'mortal god'".
 
+```fig
+file: leviathan-frontispiece.jpg
+alt: Engraved frontispiece: a crowned giant, made up of many small human figures, rises above a landscape holding a sword in one hand and a crozier in the other, over a title panel dated 1651.
+caption: The frontispiece of Leviathan (1651). The giant’s body is made of many small human figures.
+credit: Attributed to Abraham Bosse (died 1676), engraving, 1651; British Museum copy, via Wikimedia Commons. Public domain in Australia.
+```
+
 Three features follow:
 
 - **The sovereign is not a party to the contract.** The subjects covenant with each other, not with the sovereign, so "there can happen no breach of covenant on the part of the sovereign" (ch. XVIII, para. 4).

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 330" font-family="inherit">
+<text x="140" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="var(--ink,#151826)">Formal equality</text>
+<text x="140" y="46" text-anchor="middle" font-size="15" fill="var(--mute,#5b6072)">the same rules for everyone</text>
+<rect x="30" y="64" width="220" height="40" rx="6" fill="none" stroke="var(--ink,#151826)" stroke-width="2"/><text x="140" y="89" text-anchor="middle" font-size="16" fill="var(--ink,#151826)">Same exam · same rules</text>
+<line x1="85" x2="85" y1="104" y2="132" stroke="var(--ink,#151826)" stroke-width="2"/><polygon points="79,128 91,128 85,138" fill="var(--ink,#151826)"/>
+<circle cx="85" cy="150" r="14" fill="none" stroke="var(--ink,#151826)" stroke-width="2.5"/><path d="M63 198 Q85 168 107 198" fill="none" stroke="var(--ink,#151826)" stroke-width="2.5"/>
+<text x="85" y="220" text-anchor="middle" font-size="16" fill="var(--ink,#151826)">Student A</text>
+<line x1="195" x2="195" y1="104" y2="132" stroke="var(--ink,#151826)" stroke-width="2"/><polygon points="189,128 201,128 195,138" fill="var(--ink,#151826)"/>
+<circle cx="195" cy="150" r="14" fill="none" stroke="var(--ink,#151826)" stroke-width="2.5"/><path d="M173 198 Q195 168 217 198" fill="none" stroke="var(--ink,#151826)" stroke-width="2.5"/>
+<text x="195" y="220" text-anchor="middle" font-size="16" fill="var(--ink,#151826)">Student B</text>
+<text x="420" y="26" text-anchor="middle" font-size="18" font-weight="700" fill="var(--ink,#151826)">What substantive equality looks at</text>
+<text x="420" y="46" text-anchor="middle" font-size="15" fill="var(--mute,#5b6072)">people’s actual conditions</text>
+<text x="420" y="78" text-anchor="middle" font-size="15" fill="var(--mute,#5b6072)">What each student has</text><text x="420" y="96" text-anchor="middle" font-size="15" fill="var(--mute,#5b6072)">outside the exam room:</text>
+<circle cx="365" cy="150" r="14" fill="none" stroke="var(--ink,#151826)" stroke-width="2.5"/><path d="M343 198 Q365 168 387 198" fill="none" stroke="var(--ink,#151826)" stroke-width="2.5"/>
+<text x="365" y="220" text-anchor="middle" font-size="16" fill="var(--ink,#151826)">Student A</text>
+<rect x="315" y="232" width="100" height="22" rx="4" fill="var(--c,#2f55d4)"/><text x="365" y="248" text-anchor="middle" font-size="14" fill="#fff">tutoring</text>
+<rect x="315" y="258" width="100" height="22" rx="4" fill="var(--c,#2f55d4)"/><text x="365" y="274" text-anchor="middle" font-size="14" fill="#fff">quiet room</text>
+<rect x="315" y="284" width="100" height="22" rx="4" fill="var(--c,#2f55d4)"/><text x="365" y="300" text-anchor="middle" font-size="14" fill="#fff">three meals</text>
+<circle cx="475" cy="150" r="14" fill="none" stroke="var(--ink,#151826)" stroke-width="2.5"/><path d="M453 198 Q475 168 497 198" fill="none" stroke="var(--ink,#151826)" stroke-width="2.5"/>
+<text x="475" y="220" text-anchor="middle" font-size="16" fill="var(--ink,#151826)">Student B</text>
+<rect x="425" y="232" width="100" height="22" rx="4" fill="none" stroke="var(--ink,#151826)" stroke-width="2" stroke-dasharray="5 3"/><text x="475" y="248" text-anchor="middle" font-size="14" fill="var(--ink,#151826)">none of these</text>
+<line x1="280" x2="280" y1="20" y2="318" stroke="var(--line,rgba(21,24,38,.25))" stroke-width="2"/>
+</svg>

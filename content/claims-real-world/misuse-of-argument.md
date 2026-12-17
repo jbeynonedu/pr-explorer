@@ -4,7 +4,7 @@ title: Use and misuse of argument
 type: term
 units: [1]
 section: claims-real-world
-status: approved
+status: checked
 related: [justification-persuasion, cognitive-bias, confirmation-bias, credible, straw-man, ad-hominem, slippery-slope, ad-populum, ad-verecundiam, appeal-to-nature, ad-misericordiam, strong-weak]
 sources: [bland-reason-ch4-relevance, bland-reason-ch5-charity, acl-s18, accc-false-misleading, ucsf-bw-1969]
 ---
@@ -80,6 +80,13 @@ C. Therefore, you should buy it. (HC)
 ```
 
 With the hidden premise written in, the argument is valid, so everything rests on the premises. The first appeals to relevant expertise, which is reasonable as far as it goes, but it does not show that the product works (see [ad verecundiam](ad-verecundiam)). The second is an illicit appeal to popular opinion ([ad populum](ad-populum)). The hidden premise is the weak point: expert involvement and popularity do not show that a product works, or that it suits you.
+
+```fig
+file: brandreth-allcock-ad.jpg
+alt: Colour advertisement showing a child and a dog sitting on a jetty, with an Allcock’s Porous Plaster on the child’s back; text reads Allcock’s Porous Plasters are the best, and Brandreth’s Pills.
+caption: A printed advertisement for plasters and pills. Its text claims that the plasters “are the best”.
+credit: Advertisement for Allcock’s Porous Plasters and Brandreth’s Pills, via Wikimedia Commons; date and maker to be confirmed. Rights basis to be confirmed.
+```
 
 Other common techniques have their own entries: the [illicit appeal to nature](appeal-to-nature) and the illicit appeal to emotion, such as fear ([ad misericordiam](ad-misericordiam)).
 

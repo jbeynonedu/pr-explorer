@@ -4,7 +4,7 @@ title: Popper's demarcation problem
 type: argument
 units: [2]
 section: philosophy-of-science
-status: approved
+status: checked
 related: [falsification, pseudoscience, hypothetico-deductive, modus-tollens, hypothetical-syllogism, necessary-sufficient, induction-in-science, empiricism, reasoning-in-science]
 sources: [popper-conjectures-refutations, popper-lsd, kuhn-1970, lakatos-science-pseudoscience, laudan-1983, sep-pseudo-science, thinker-dates]
 ---
@@ -39,6 +39,13 @@ What struck Popper about the last three was that their admirers found confirmati
 > — Popper, *Conjectures and Refutations*, ch. 1, p. 35
 
 Einstein's theory was different. It predicted that starlight passing near the sun would be bent, which could be checked during an eclipse (see [the use of analogy, generalisation and deduction in science](reasoning-in-science)). If the effect had been definitely absent, Popper says, the theory would have been refuted. (He notes that this is a slight oversimplification, since about half the effect follows from classical theory, "provided we assume a ballistic theory of light".) The prediction was *risky*.
+
+```fig
+file: eclipse-1919-positive.jpg
+alt: Photograph of a total solar eclipse, showing the dark disc and the corona, with a few short white dashes near the edges.
+caption: A photograph of the 1919 total solar eclipse, labelled a “positive” in the source record.
+credit: Via Wikimedia Commons; expedition, photographer and rights basis to be confirmed.
+```
 
 ## The criterion
 

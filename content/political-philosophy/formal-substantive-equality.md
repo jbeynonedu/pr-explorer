@@ -38,6 +38,13 @@ Formal equality can coexist with large differences in how people actually live. 
 
 Gosepath notes that "most egalitarians do not advocate an equality of outcome, but different kinds of equality of opportunity", because they hold that people are responsible for some of their choices. So "substantive equality" does not always mean equal outcomes.
 
+```fig
+file: formal-substantive-equality.svg
+alt: Two panels. Formal equality: Students A and B face the same exam and rules. What substantive equality looks at: outside the exam room, Student A has tutoring, a quiet room and three meals; Student B has none of these. The panel shows unequal conditions, not a remedy.
+caption: The exam example above. Formal equality looks at the rules; substantive equality looks at people’s conditions. Versions of substantive equality differ on what should be equalised, so the diagram shows only the difference in conditions.
+credit: Drawn for this Explorer.
+```
+
 ## Where the philosophies stand
 
 - **Socialists** generally push furthest toward substantive equality. Gilabert and O'Neill (SEP "Socialism") report that socialists have proposed "strong versions of the principle of equality of opportunity", under which everyone should have "broadly equal access to the necessary material and social means to live flourishing lives" (quoting Wright 2010). Marx and Engels argued that under capitalism private property "is already done away with for nine-tenths of the population" (*Manifesto*, 1848, II): equal legal rights to own property mean little to those who own none.
