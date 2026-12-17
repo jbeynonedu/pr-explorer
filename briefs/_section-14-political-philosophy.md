@@ -12,7 +12,30 @@ Points that shape the entry list:
 - **External exam** (not an internal task): an unseen question, analytical essay, two political philosophies, focused on "the relationship between the philosophical assumptions of each theory and its conception of the ideal society", with unseen stimulus; 15 min planning, 120 min working, no notes. So each theory bubble needs a clear **assumptions → ideal society** structure, and short, memorable statements students can carry into a closed-book exam.
 
 ## John's unit material
-**None for Topic 2 in the Project** (checked with `project_info` and `project_search`, 17 Dec 2026). The Project's unit material is the 2026 Rights OneNote (six pages), Science and Religion OneNotes, and the Asimov essays. The Rights pages bear on Section 14 only through Locke (state of nature, labour theory of property: already in `social-contract-locke`) and Rawls (veil of ignorance: already in `veil-of-ignorance`). The entries proceed from the syllabus. Question for John: does he have Topic 2 unit material to add?
+Added to the Project by John on 17 Dec 2026 during this chat: six pages "politics week 1" to "politics week 6" (2026 Topic 2 unit) and `Six_Issues_Poster_Key_Concepts.pdf`. Not committed (the repo is public).
+
+- **Week 1 (toolkits):** concept glossary (human nature; power, authority, legitimacy, the state vs government vs society; negative/positive freedom "FROM"/"TO", with the school-tax example; foundational equality, formal equality, equality of opportunity, substantive equality, equity, justice, distributive justice; rights; duty/obligation; democracy and the majority-rule/rights tension; property (personal vs productive); common good; individual vs collective as "the central axis"). The term-long **comparison grid**: five questions (why government; source of power; limits; individual or collective; property) × four philosophies. Reasoning toolkit; worked example "taxation is theft" in standard form; fallacies (incl. equivocation on "freedom").
+- **Week 2 (socialism: Owen, Marx):** core themes (community, cooperation, equality (substantive), class politics, common ownership); Owen: character formed by environment (quote), New Lanark, villages of cooperation, "utopian"; Marx: historical materialism (1859 Preface quote), class struggle, surplus value, alienation, revolution and communism (Manifesto "grave-diggers"; Gotha "from each…"); roads to socialism; grid column; argument from human nature in standard form.
+- **Week 3 (social liberalism: Green, Rawls):** core themes (positive freedom, enabling state, equality of opportunity, justice as fairness, individualism retained); Green quote (1881); self-realisation and common good; Rawls paraphrase box (veil, two principles); grid; difference-principle argument (P1–P3) with maximin as the weak premise.
+- **Week 4 (libertarianism: Locke, Nozick):** core themes (self-ownership, negative freedom, natural rights, minimal state, voluntary exchange); three Locke quotes; Nozick entitlement theory, Wilt Chamberlain, taxation and forced labour (paraphrase); grid; argument against redistribution (P1–P3); the Tale of the Slave (pp. 290–292).
+- **Week 5 (anarchism: Bakunin, Rothbard):** core themes (anti-statism, natural order, optimistic human nature, anti-clericalism, rejection of the transitional state); two Bakunin quotes; "abolish him"; Rothbard non-aggression and market protection (paraphrase); "two roads to no state" table; grid; core anarchist argument (P1–P3).
+- **Weeks 6–7 (exam technique):** criteria marked per philosophy; four-step planning method; evaluation criteria list (justice, wellbeing, human nature, cohesion, peace, prosperity, practicality, autonomy); worked response (2024 tax question, libertarianism vs social liberalism); past questions 2020–2024 (central concepts: equality, distributive justice, human nature, fairness, obligation to others); practice prompts.
+- **Poster:** "Eight Thinkers: The Key Concepts" (2–3 key concepts per thinker) and "Six Issues, Four Ideologies, Eight Thinkers": one thesis per thinker for each of the six Generate-questions issues (need and source; optimal form; limits; individual vs collective; property; principles), each anchored in a quote or central concept.
+
+**What the entries should line up with:** the four philosophies, each through its two thinkers; John's key concepts per thinker (poster p. 1); the six issues as the organising frame for "assumptions → ideal society" (they are the syllabus's Generate-questions dot points); one central argument per philosophy in standard form with its load-bearing premise; the paired-terms glossary.
+
+**Points the entries cannot adopt as written (checked against the packs):**
+1. **Owen quote** (Week 2, poster): from the Third Essay, not "1813"; John's text has "chiefly, created" and "can, form"; Avalon reads "chiefly created" and "can,form" (Avalon typo). Quote the Avalon text without the typo-affected words, or the essays' first edition if John has it.
+2. **Marx 1859 Preface**: John's line reads "their social existence that determines their consciousness"; the Stone translation (1904) reads "their social existence determines their consciousness". Stone's translation may still be in copyright in Australia (short quotation only).
+3. **Gotha ("From each according to his ability…")**: no public-domain translation fetched; paraphrased via SEP.
+4. **Bakunin, "I am truly free only when…" and "Liberty without socialism…"**: not in *God and the State*; the Week 5 attribution "God and the State (1882)" cannot be confirmed. Left out until sourced.
+5. **"Scientific" socialism; "withers away"; "dictatorship of the proletariat"**: the Manifesto (Moore tr.) has none of these phrases. "Utopian and scientific" is Engels's (title of his work); the Aveling translation has the state that "dies out". Entries attribute each to its source.
+6. **Rawls quotes on the poster** ("first virtue", "inviolability", "common asset", "property-owning democracy") and the paraphrase that the veil hides "race, sex": not in the Rawls pack; John's PDF needed. Entries use only pp. 11, 53, 118, 133, 266.
+7. **Green "hinder hindrances"**: not in LPPO; not used as Green's words.
+8. **Nozick**: no copy; quotations only as quoted in SEP. "From each as they choose…", Tale of the Slave: not used until John supplies the book.
+9. **Rothbard "taxation is theft"**: his own wording is "Taxation is Robbery" (pp. 24–25); used as written.
+10. **Terminology**: "cogent/uncogent", "worthless" are not Explorer terms (as noted in Sections 12 and 13); entries use strong/weak only.
+11. **Who prizes what** ("negative freedom … Prized by libertarians"; "substantive equality … Prized by socialists"): broadly right, but the key-term entries attribute each view to named thinkers rather than to whole ideologies, to avoid overgeneralising (e.g. Bakunin is a socialist who rejects the state; some egalitarians reject equality of outcome: Gosepath).
 
 ## Entry list (provisional; 8 entries replace 13 rows), clockwise order
 
@@ -30,7 +53,7 @@ Linked, not duplicated (Section 13): `human-nature`, `moral-legal-rights` (right
 7. `social-liberalism`: Green and Rawls (builds on `veil-of-ignorance`: the two principles and the difference principle are stated, the veil itself is linked).
 8. `socialism`: Owen and Marx (Owen's environment-shapes-character argument and New Lanark; Marx and Engels on class, private property and the classless society).
 
-Tabs for each theory bubble (Section 10/13 model, adapted to the exam focus): **Key ideas** (the two thinkers) · **Assumptions and ideal society** (the exam link, with a standard form) · **Objections and replies** · **Evaluating it** (premise by premise; Questions to explore).
+Tabs for each theory bubble (Section 10/13 model, adapted to the exam focus and John's unit): **Key ideas** (core themes, then the two thinkers' key concepts as on John's poster) · **Six issues** (assumptions → ideal society, organised by the six Generate-questions issues, matching John's grid and poster) · **The argument** (one central argument in standard form, tested for validity, with its load-bearing premise) · **Objections and replies** · **Evaluating it** (premise by premise; Questions to explore).
 
 ## Decisions (for John to confirm)
 1. **(John, 17 Dec 2026, in chat)** Formal and substantive equality combined into one entry; justice, equity and fairness combined into one entry, "so it's less daunting, a set of concepts".
@@ -39,7 +62,7 @@ Tabs for each theory bubble (Section 10/13 model, adapted to the exam focus): **
 4. **(Provisional)** Democracy kept on its own. "Platonic aristocracy" (a Generate questions example) is covered inside `democracy` as the classic case against it, not as a separate entry.
 5. **(Provisional)** One theory bubble per political philosophy (four), not split into thinker sub-entries; both "e.g." thinkers in each. Locke is summarised in `libertarianism` with a link to `social-contract-locke` (not restated); Rawls likewise via `veil-of-ignorance`.
 6. **(Provisional)** Key-term order: freedom, equality, justice, democracy (each builds on the one before; justice uses equality; democracy uses all three). Theory order: syllabus order.
-7. **(Provisional)** A theory tab "Assumptions and ideal society" replaces "The argument", because the exam asks for exactly that relationship. Each still contains a standard-form argument tested for validity.
+7. **(Provisional)** Each theory bubble adds a "Six issues" tab (the syllabus's six Generate-questions issues, as in John's poster and grid) before "The argument", because the exam asks for the relationship between assumptions and the ideal society.
 8. **(Provisional)** Party-political neutrality: no Australian party or politician is linked to any philosophy. Australian examples are limited to institutions (the Constitution, the AEC, anti-discrimination statutes) and are stated neutrally.
 
 ## Sourcing plan
