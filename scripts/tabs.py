@@ -74,7 +74,7 @@ def build(h, labels, eid):
     return before + _group(middle, 'TABMARK', labels, eid, 'Parts of this entry', 'tabs') + after
 
 CSS = """.tabs{margin:20px 0}
-.tabs [role=tablist]{display:flex;flex-wrap:wrap;gap:6px;border-bottom:2px solid rgba(127,127,127,.3);margin-bottom:8px;position:sticky;top:var(--crumbs-h,0px);background:var(--glass);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);border-radius:10px 10px 0 0;z-index:3;padding-top:6px}
+.tabs [role=tablist]{display:flex;flex-wrap:wrap;gap:6px;border-bottom:2px solid rgba(127,127,127,.3);margin-bottom:8px;position:sticky;top:var(--crumbs-h,0px);background:var(--glass,var(--bg));-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);border-radius:10px 10px 0 0;z-index:3;padding-top:6px}
 .tabs [role=tab]{font:inherit;font-weight:600;padding:8px 14px;border:0;border-bottom:3px solid transparent;margin-bottom:-2px;background:none;color:var(--mute);cursor:pointer;border-radius:8px 8px 0 0}
 .tabs [role=tab][aria-selected=true]{color:var(--ink);border-bottom-color:currentColor}
 .tabs [role=tab]:hover{color:var(--ink)}
