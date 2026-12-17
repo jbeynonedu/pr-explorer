@@ -161,3 +161,18 @@ In-copyright works: short quotations only, each discussed in the entry. Referenc
 > Once the principles of justice are decided, they apply in perpetuity, and there is no opportunity to renegotiate or escape the situation.
 
 > (Nozick agrees and says the OP is incapable of yielding historical entitlement principles, but only patterned end-state principles instead. Nozick 1974, 198–204. Rawls replies that the difference principle does not conform to any observable pattern but grounds fair distributions in a fair social process that must actually be carried out. PL, 282–83)
+
+> The original position is designed to be a fair and impartial point of view that is to be adopted in our reasoning about fundamental principles of justice. [...] To ensure complete impartiality of judgment, the parties are deprived of all knowledge of their personal characteristics and conceptions of the good, and of social and historical circumstances. They do know of certain fundamental interests they all have in exercising their moral powers, plus general facts about psychology, economics, political sociology, biology, and other social and natural sciences.
+(Freeman, "Original Position", opening paragraph; EXACT apart from the marked omission.)
+
+## Bentham, "Anarchical Fallacies" (Bowring edn, *Works*, vol. 2, 1843) — for `natural-rights` (PD)
+
+- Jeremy Bentham (1748–1832), "Anarchical Fallacies; being an examination of the Declarations of Rights issued during the French Revolution", in *The Works of Jeremy Bentham*, ed. John Bowring, vol. 2 (Edinburgh, 1843) (edition details per Cambridge *Utilitas* abstract and the Utah PDF header, WebSearch 17 Dec 2026). Text copied in the built-in browser from the University of Wisconsin open textbook *ADEF: Bill of Rights & the American Constitution*, ch. G "The Utilitarian Critique of Rights" (https://wisc.pb.unizin.org/adefbillofrights/chapter/d-the-utilitarian-critique-of-rights/), whose source link is the Online Library of Liberty, Works vol. 2. EXACT. Commentary on Article II of the French *Declaration of the Rights of Man and of the Citizen* (1789).
+- Written 1795–96; Bentham's *Collected Works* edition (2002) titles it "Nonsense upon Stilts" (Cambridge *Utilitas* abstract). Wenar's SEP entry cites it as "Bentham 1796".
+
+> In proportion to the want of happiness resulting from the want of rights, a reason exists for wishing that there were such things as rights. But reasons for wishing there were such things as rights, are not rights;—a reason for wishing that a certain right were established, is not that right—want is not supply—hunger is not bread.
+
+> That which has no existence cannot be destroyed—that which cannot be destroyed cannot require anything to preserve it from destruction. Natural rights is simple nonsense: natural and imprescriptible rights, rhetorical nonsense,—nonsense upon stilts.
+
+- Context from a WebSearch snippet of the same Bentham text (fee.org): "natural, as applied to rights, if it mean anything, is meant to stand in opposition to legal". Verify against OLL before quoting.
+- Cambridge *Utilitas* "most read" snippet: "Bentham had no objection to the notion of a right which expressed a moral claim founded on the principle of utility." (secondary; attribution only.)

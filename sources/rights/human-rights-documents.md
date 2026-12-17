@@ -142,3 +142,17 @@ Source: Wikisource, https://en.wikisource.org/wiki/Declaration_of_the_Rights_of_
 > In those cases of severe or permanent environmental impact, including those caused by the exploitation of nonrenewable natural resources, the State shall establish the most effective mechanisms to achieve the restoration and shall adopt adequate measures to eliminate or mitigate harmful environmental consequences.
 
 - Placement confirmed from the page's table of contents: "TITLE II: RIGHTS [...] Chapter seven: rights of nature". All quoted lines verified by script against the page, 17 Dec 2026.
+
+## 5. Bills of rights in Australia (WebSearch snippets, 17 Dec 2026; EXACT)
+
+- Australian Human Rights Commission, "How are human rights protected in Australian law?" (explainer, 27 March 2019), humanrights.gov.au: "Australia lacks a Bill of Rights, but there are safeguards through the Constitution and legislation."
+- ACT Human Rights Commission, "How are human rights protected in the ACT?", hrc.act.gov.au: "While the ACT, Victoria and Queensland have human rights laws expressly protecting human rights, there is no national Australian human rights act or bill. The Commission strongly supports the campaign to introduce a Federal Charter of Human Rights."
+- Parliament of Australia, Parliamentary Joint Committee on Human Rights, Inquiry into Australia's Human Rights Framework, ch. 2: "Queensland became the most recent jurisdiction to pass a HRA with the passage of the Human Rights Act 2019 (Qld) (the Queensland HRA). Based on the Charter, the QLD HRA protects 23 civil, political, social and cultural rights."; also "The Australian Bill of Rights Bill 1985 [...] passed the House of Representatives but encountered difficulties in the Senate, eventually being withdrawn in 1986."
+- Australian Human Rights Commission, *Human rights – what do I need to know?* (2008): the guide lists objections to a national Human Rights Act that it answers, including "Power will be transferred from the democratically-elected Parliament to unelected judges", "There is no historical basis for national human rights law in Australia" and "A federal Human Rights Act is constitutionally flawed". (The AHRC and ACT HRC advocate a national Act: attribute positions to them; do not state their view as fact.)
+
+## 6. Christopher Stone, "Should Trees Have Standing?" (1972) (WebSearch snippets, 17 Dec 2026)
+
+- Citation: Christopher D. Stone, "Should Trees Have Standing?—Toward Legal Rights for Natural Objects", *Southern California Law Review* 45 (1972), pp. 450–501 (Taylor & Francis reprint record; also cited as 45 S. Cal. L. Rev. 450 (1972) by Babcock).
+- USC Gould School of Law obituary (8 Dec 2021): Stone "argued that the natural environment had legal rights"; his 1972 article "argued that as corporations and ships, among other things, were sometimes considered by the law to have rights, the env[ironment ...]" (snippet cut). Stone died in 2021 (USC: "Professor Christopher D. Stone, 83").
+- *Reason* review (1975) of the book version: Stone "wants trees, animals, waterways, kelp, deserts, bogs, and other natural phenomena to be permitted to bring legal actions to enforce their own interests; i.e., to have standing in the courts." The reviewer objects: "what interests—let alone rights—does a tree have?"
+- Paraphrase only; no quotation from the article itself unless fetched.
