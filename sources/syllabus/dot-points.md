@@ -302,3 +302,59 @@ Conditions: "Students can develop their responses in class time and their own ti
 
 ### External assessment (p. 38): Topic 2 only
 The external examination "relates to Unit 4 Topic 2" (two political philosophies, "the relationship between the philosophical assumptions of each theory and its conception of the ideal society"). It does not assess Topic 1, but human nature, duty, obligation and authority are Topic 2 terms too (p. 23), so those key-term entries serve the exam as well.
+
+## Unit 4, Topic 2: Political philosophy (pp. 23–24)
+
+Copied in full for Section 14 (17 Dec 2026) from the syllabus PDF (v1.3, January 2026) text layer (`pdftotext`; printed page = PDF page − 3). Topic 2 begins on p. 23; the Generate questions dot point and everything after it are on p. 24.
+
+Topic description (p. 23): "In this topic, students investigate how best to arrange our collective life. This includes an analysis of political institutions, economic systems and social practices based on a philosophical understanding of ideas such as rights, obligation, fairness and justice."
+
+**Define and use terminology relating to**
+- political philosophy, including human nature, fairness, formal equality, substantive equality, equity, justice, positive freedom, negative freedom, rights, duty, obligation, distributive justice, democracy, authority
+- the composition, structure, quality and purpose of argument, as listed in Unit 1.
+
+**Explain** the nature, composition and purpose of arguments relating to political philosophies, including
+- anarchism, e.g. Mikhail Bakunin, Murray Rothbard
+- libertarianism, e.g. John Locke, Robert Nozick
+- social liberalism, e.g. John Rawls, TH Green
+- socialism, e.g. Karl Marx, Robert Owen.
+
+**Interpret and analyse** philosophical arguments, ideas and information about political systems in order to
+- identify the components of arguments, including premises and conclusions
+- identify hidden premises or assumptions
+- translate and symbolise propositions using logical operators
+- identify and distinguish between any necessary and sufficient conditions
+- classify arguments, e.g. inductive/deductive, argument type
+- identify any formal or informal fallacies
+- determine relationships within and between ideas and arguments.
+
+**Generate questions and theses regarding issues such as** (p. 24)
+- the need for government and source of governmental power
+- the optimal form of government, e.g. democracy, Platonic aristocracy
+- what limits, if any, should be placed on governmental power
+- the proper balance between the needs of the individual and the needs of the collective
+- the distribution of property
+- the content of principles upon which society should be organised, e.g. freedom, equality, obligation, justice.
+
+**Organise** information in order to
+- arrange premises and conclusions into standard argument form
+- produce a written argument.
+
+**Synthesise** information, ideas and arguments related to political philosophy, including criticisms and counterarguments.
+
+**Evaluate** claims and arguments inherent in philosophical theories and views about political systems, using appropriate criteria such as truth, validity, soundness and/or strength.
+
+**Evaluate** the role of reason in discourse about political philosophy.
+
+**Create** responses that communicate ideas and arguments relating to political philosophy.
+
+### External assessment specification (pp. 38–39), the assessment for Topic 2
+"External assessment: Examination — extended response (25%)". "External assessment is developed and marked by the QCAA. The external assessment in Philosophy & Reason is common to all schools and administered under the same conditions, at the same time, on the same day."
+
+Assessment objectives: "1. Use terminology associated with political philosophy and argumentation in order to demonstrate an understanding of meaning. 2. Explain concepts, methods, principles and theories relating to political philosophy. 3. Interpret and analyse arguments, ideas and information relating to political philosophy. 4. Organise and synthesise ideas and information to understand, engage with and construct an argument relating to political philosophy. 5. Evaluate claims and arguments inherent in theories and views relating to political philosophy. 6. Create an extended written response that communicates an argument using an understanding of political philosophy."
+
+Specifications: "This examination: relates to Unit 4 Topic 2; requires students to respond to an unseen problem, question or hypothesis using an extended response in the form of an analytical essay; requires students to – analyse and evaluate two political philosophies that have been studied in Unit 4 Topic 2: Political philosophy – focus their analysis and evaluation on the relationship between the philosophical assumptions of each theory and its conception of the ideal society – use unseen stimulus materials provided with the examination paper."
+
+Stimulus specifications: "The QCAA will provide stimulus materials that: reflect the subject matter within Unit 4 Topic 2; are succinct enough to allow students sufficient time to engage with them; are presented in text-based formats (e.g. excerpts from reference books, journals, media articles) and/or visual forms (e.g. cartoons, diagrams, graphical representations, illustrations, tables)."
+
+Conditions (p. 39): "Mode: written"; "Planning time: 15 minutes"; "Working time: 120 minutes"; "Students must not bring notes into the examination."

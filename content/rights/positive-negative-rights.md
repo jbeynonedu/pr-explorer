@@ -45,7 +45,7 @@ These positions shape larger political theories, such as [libertarianism](libert
 
 ## Not to be confused with
 
-- **Positive and negative freedom.** A separate distinction, between freedom as the absence of interference and freedom as the capacity to act or govern oneself (see [negative freedom](negative-freedom) and [positive freedom](positive-freedom)).
+- **Positive and negative freedom.** A separate distinction, between freedom as the absence of interference and freedom as the capacity to act or govern oneself (see [positive and negative freedom](positive-negative-freedom)).
 - **Moral and legal rights.** That distinction concerns where a right comes from (see [moral and legal rights](moral-legal-rights)). A positive right, such as a right to education, can be moral, legal or both.
 
 ## Related concepts

@@ -118,16 +118,11 @@ social-contract-hobbes,Social contract theory: Hobbes,argument,4,13,Rights,check
 social-contract-locke,Social contract theory: Locke,argument,4,13,Rights,checked,,"Scope approved by John 17 Dec 2026. Absorbs property, labour-theory-of-property. 2027 IA3 thinker (protest): no application; Questions to explore."
 harm-principle,Mill's harm principle,argument,4,13,Rights,checked,,Scope approved by John 17 Dec 2026. Holds competing rights in a pluralistic society. Questions to explore.
 veil-of-ignorance,Rawls's veil of ignorance,argument,4,13,Rights,checked,,Scope approved by John 17 Dec 2026. Questions to explore. Needs John's PDF of A Theory of Justice.
-fairness,Fairness,term,4,14,Political philosophy,not-started,,
-formal-equality,Formal equality,term,4,14,Political philosophy,not-started,,
-substantive-equality,Substantive equality,term,4,14,Political philosophy,not-started,,
-equity,Equity,term,4,14,Political philosophy,not-started,,
-justice,Justice,term,4,14,Political philosophy,not-started,,
-positive-freedom,Positive freedom,term,4,14,Political philosophy,not-started,,
-negative-freedom,Negative freedom,term,4,14,Political philosophy,not-started,,
-distributive-justice,Distributive justice,term,4,14,Political philosophy,not-started,,
-democracy,Democracy,term,4,14,Political philosophy,not-started,,
-anarchism,"Anarchism (e.g. Bakunin, Rothbard)",theory,4,14,Political philosophy,not-started,,Split into sub-entries
-libertarianism,"Libertarianism (e.g. Locke, Nozick)",theory,4,14,Political philosophy,not-started,,Split into sub-entries
-social-liberalism,"Social liberalism (e.g. Rawls, Green)",theory,4,14,Political philosophy,not-started,,Split into sub-entries
-socialism,"Socialism (e.g. Marx, Owen)",theory,4,14,Political philosophy,not-started,,Split into sub-entries
+positive-negative-freedom,Positive and negative freedom,term,4,14,Political philosophy,briefed,,"Provisional scope (17 Dec 2026), not yet approved by John. Merges positive-freedom, negative-freedom."
+formal-substantive-equality,Formal and substantive equality,term,4,14,Political philosophy,briefed,,"Merge requested by John 17 Dec 2026 (formal-equality, substantive-equality). Rest of scope provisional."
+justice-equity-fairness,"Justice, equity and fairness",term,4,14,Political philosophy,briefed,,"Merge requested by John 17 Dec 2026 (justice, equity, fairness); distributive-justice folded in (provisional)."
+democracy,Democracy,term,4,14,Political philosophy,briefed,,"Provisional scope (17 Dec 2026), not yet approved by John."
+anarchism,Anarchism,theory,4,14,Political philosophy,briefed,,"Provisional scope (17 Dec 2026), not yet approved by John. One bubble; Bakunin and Rothbard inside."
+libertarianism,Libertarianism,theory,4,14,Political philosophy,briefed,,"Provisional scope (17 Dec 2026), not yet approved by John. One bubble; Locke (links to social-contract-locke) and Nozick inside."
+social-liberalism,Social liberalism,theory,4,14,Political philosophy,briefed,,"Provisional scope (17 Dec 2026), not yet approved by John. One bubble; Green and Rawls (links to veil-of-ignorance) inside."
+socialism,Socialism,theory,4,14,Political philosophy,briefed,,"Provisional scope (17 Dec 2026), not yet approved by John. One bubble; Owen and Marx inside."
