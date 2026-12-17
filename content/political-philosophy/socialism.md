@@ -4,7 +4,7 @@ title: Socialism
 type: theory
 units: [4]
 section: political-philosophy
-status: approved
+status: checked
 related: [human-nature, formal-substantive-equality, justice-equity-fairness, positive-negative-freedom, social-liberalism, libertarianism, anarchism, democracy, hidden-premise]
 sources: [owen-new-view-of-society, marx-engels-manifesto, marx-preface-1859, engels-socialism-utopian-scientific, sep-socialism, sep-marx, sep-anarchism, bakunin-god-and-the-state, thinker-dates-pp]
 ---
@@ -70,6 +70,8 @@ In the Third Essay he states that "the character of man is, without a single exc
 **6. Principles for organising society.** "Socialists have deployed ideals and principles of equality, democracy, individual freedom, self-realization, and community or solidarity" (Gilabert and O'Neill).
 
 **Human nature.** Socialism assumes that human character is largely shaped by social conditions (Owen), and that humans are by nature productive and social, so that creative work is part of flourishing (Marx, as summarised by Wolff and Leopold). These are the assumptions its critics most often challenge (see [human nature](human-nature)).
+
+<!-- interactive: six-grid -->
 
 <!-- tab: The argument -->
 ## Standard form: Marx's case against capitalism

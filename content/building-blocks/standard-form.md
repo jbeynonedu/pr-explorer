@@ -4,7 +4,7 @@ title: Standard form
 type: term
 units: [1]
 section: building-blocks
-status: approved
+status: checked
 related: [argument, premise, conclusion, hidden-premise, translating-symbolising, deduction, induction]
 sources: [bland-reason-ch1-sf, bland-reason-ch3-mistakes, syllabus-p7, forallx-calgary-ch1]
 ---
@@ -60,6 +60,8 @@ flowchart TD
 
 - **Names in premises.** "Jeremy Bentham (1748–1832) states that if an action results in the greatest happiness for the greatest number, then it is morally correct" only reports what Bentham said, so it no longer links to the other premises. Unless the attribution is itself the point, write the principle itself, and attribute it in your evaluation.
 - **Shifting wording.** If premise 1 says "donate to charity" and premise 2 says "give money to charity", the link between them may fail. Keep wording consistent; a [dictionary of propositions](translating-symbolising) helps.
+
+<!-- interactive: sf-tagger -->
 
 ## Related concepts
 [Argument](argument) · [Premise](premise) · [Conclusion](conclusion) · [Hidden premise](hidden-premise) · [Translating and symbolising propositions](translating-symbolising) · [Deduction](deduction) · [Induction](induction)

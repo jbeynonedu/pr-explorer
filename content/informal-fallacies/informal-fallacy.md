@@ -4,7 +4,7 @@ title: Informal fallacies
 type: term
 units: [1, 2, 3, 4]
 section: informal-fallacies
-status: approved
+status: checked
 related: [argument, valid, strong-weak, affirming-the-consequent, denying-the-antecedent, descriptive-normative, cognitive-bias]
 sources: [bland-reason-ch4, bland-reason-4-2-intro, bland-reason-is-ought-refs, sep-fallacies, iep-fallacies]
 ---
@@ -62,6 +62,8 @@ The is-ought fallacy does not sit neatly in these families. It draws a normative
 - **Read charitably first.** Ask whether a shaky argument could reasonably be strengthened before condemning it.
 - **Expect judgement calls.** Inductive arguments sit on a spectrum of [strength](strong-weak). Deciding whether evidence is "too thin" is often a matter of degree.
 - **Justify the charge.** Naming a fallacy is not enough; explain what goes wrong in this argument. You do not have to name a fallacy to evaluate an argument well.
+
+<!-- interactive: spot-fallacy -->
 
 ## Related concepts
 [Argument](argument) · [Deductively valid and invalid](valid) · [Inductively strong and weak](strong-weak) · [Affirming the consequent](affirming-the-consequent) · [Denying the antecedent](denying-the-antecedent) · [Descriptive and normative claims](descriptive-normative) · [Cognitive bias](cognitive-bias)

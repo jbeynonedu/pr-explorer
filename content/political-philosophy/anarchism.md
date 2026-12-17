@@ -4,7 +4,7 @@ title: Anarchism
 type: theory
 units: [4]
 section: political-philosophy
-status: approved
+status: checked
 related: [authority-civil-disobedience, human-nature, positive-negative-freedom, libertarianism, socialism, democracy, social-contract-hobbes, modus-ponens, hidden-premise]
 sources: [sep-anarchism, sep-libertarianism, sep-nozick, bakunin-god-and-the-state, rothbard-new-liberty, engels-socialism-utopian-scientific, thinker-dates-pp]
 ---
@@ -86,6 +86,8 @@ The exam asks how a philosophy's assumptions shape its ideal society. These are 
 **6. Principles for organising society.** Shared: voluntary cooperation and the rejection of imposed authority. Then: equality and solidarity (Bakunin) or self-ownership and nonaggression (Rothbard).
 
 **Human nature.** Both roads assume that people can live in order without being ruled. Bakunin's humans develop through "thought" and "rebellion"; Rothbard's are rational agents who will pay for protection and resolve disputes by contract. Critics, following Hobbes, deny this assumption (see the Objections tab and [human nature](human-nature)).
+
+<!-- interactive: six-grid -->
 
 <!-- tab: The argument -->
 ## Standard form: the case against the state

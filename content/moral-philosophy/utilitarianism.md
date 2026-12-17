@@ -4,7 +4,7 @@ title: Utilitarianism
 type: theory
 units: [3]
 section: moral-philosophy
-status: approved
+status: checked
 related: [happiness, suffering, value, right, good, kantian-ethics, virtue-ethics, hypothetical-syllogism, modus-ponens, is-ought, composition-division, valid, sound, plausible, credible]
 sources: [bentham-ipml, bentham-rationale-of-reward, mill-utilitarianism, harsanyi-1977, singer-practical-ethics, nozick-1974, rawls-1971, foot-1967, thomson-1976-1985, williams-1973, sep-consequentialism, sep-rule-consequentialism, iep-experience-machine, sep-mill, iep-mill-ethics, sep-well-being, sep-bernard-williams, facial-recognition, thinker-dates]
 ---
@@ -78,6 +78,8 @@ For Bentham only the *amount* of pleasure matters, not its source:
 > — Bentham, *The Rationale of Reward* (1825), Book III, ch. I (Bowring edition, *Works*, vol. II, 1843)
 
 (The English text was prepared from Étienne Dumont's French edition of Bentham's manuscripts. The familiar version "push-pin is as good as poetry" is Mill's paraphrase, not the text of *The Rationale of Reward*.)
+
+<!-- interactive: bentham-calc -->
 
 ## Mill: quality as well as quantity
 

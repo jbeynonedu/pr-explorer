@@ -133,6 +133,26 @@ th{font-weight:700;border-bottom:2px solid var(--ink)}
 .map pre{margin:0;background:none;font-family:inherit}
 .empty{border:2px dashed var(--line);border-radius:14px;padding:22px;color:var(--mute);margin-top:22px}
 /* truth table widget */
+.drill{border:1px solid var(--line);border-radius:14px;padding:16px;margin:16px 0;background:var(--panel)}
+.drill .dtitle{font-weight:700;margin:0 0 6px}.drill .dkey{font-size:14px;color:var(--mute);margin:4px 0 10px}
+.drill button{font:inherit;font-weight:600;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 14px;min-height:44px;cursor:pointer}
+.drill .dbtns{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0}
+.drill .dcard{border-top:1px solid var(--line);padding:10px 0}
+.drill .dsf{background:var(--bg);border-radius:8px;padding:8px 12px;margin:6px 0}.drill .dsf div{display:grid;grid-template-columns:2.6em 1fr}.drill .dsf .c{border-top:1.5px solid var(--ink);padding-top:2px;margin-top:2px}
+.drill .dopts{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:6px;margin:8px 0}.drill .dopts button{border-radius:10px;text-align:left;font-weight:500}
+.drill .right{border:2px solid light-dark(#1d7a3e,#7fd99c)}.drill .wrong{border:2px solid light-dark(#b3261e,#ff9a92)}
+.drill .dfb{margin:8px 0;padding:10px 12px;border-radius:8px;font-size:15px}.drill .dfb.ok{background:light-dark(#e6f4ea,#173322);color:light-dark(#165c2f,#9fe5b4)}.drill .dfb.bad{background:light-dark(#fce8e6,#3a1a18);color:light-dark(#8c1d16,#ffb3ad)}
+.drill .dfb a{color:inherit}.drill .dscore{font-size:14px;color:var(--mute);font-weight:600}.drill .dex{font-size:17px}
+.drill canvas{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+.drill .dsl{display:grid;grid-template-columns:7.5em 1fr 3em;gap:8px;align-items:center}.drill .dradio{display:flex;flex-wrap:wrap;gap:4px 16px;margin:6px 0}
+.drill .dwrap{overflow-x:auto}.drill .dtab{border-collapse:collapse;width:100%;font-size:15px}.drill .dtab th,.drill .dtab td{border:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left}
+.drill .dpick{display:flex;flex-wrap:wrap;gap:4px 16px;margin-bottom:8px}
+.drill .dlabels button[aria-pressed=true]{background:var(--c);border-color:var(--c);color:light-dark(#fff,#10131b)}
+.drill .dpass{line-height:2.4}.drill .dseg{border-radius:6px;font-weight:400;border-style:dashed;padding:2px 8px;min-height:36px;text-align:left}
+.drill .dseg.t-c{border:2px solid var(--c)}.drill .dseg.t-p{border:2px solid var(--ink)}.drill .dseg.t-s{border:2px dotted var(--ink)}.drill .dseg.t-i{border:2px double var(--ink);font-style:italic}
+.drill .dseg[data-tag]::after{content:" · " attr(data-tag);font-size:12px;color:var(--mute)}
+.drill .dbent input[type=number]{width:4.2em;font:inherit}.drill .dbent input[type=text]{width:100%;min-width:9em;font:inherit}.drill .dbent select{font:inherit}
+.drill .dnote{border-left:4px solid var(--c);padding:6px 10px;margin:6px 0 10px;background:var(--bg)}.drill .dres{font-weight:700;font-size:17px}
 .coinsim{border:1px solid var(--line);border-radius:14px;padding:16px;margin:14px 0;background:var(--panel)}
 .coinsim .simtitle{font-weight:700;margin:0 0 8px}
 .coinsim .simbtns{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
@@ -307,7 +327,7 @@ function entry(n){
  if(n.stub){main.innerHTML=`<article class="entry" style="${col(n)}"><div class="tags">${tags}</div><h2>${esc(n.t)}</h2><div class="empty">This entry hasn’t been written yet.</div></article>`;window.scrollTo({top:0});return}
  main.innerHTML=`<article class="entry" style="${col(n)}"><div class="tags">${tags}</div><h2 style="view-transition-name:v-${n.id}">${esc(n.tf||n.t)}</h2><div class="body">${n.html}</div></article>`;
  main.querySelectorAll('.tt').forEach(truthTable);
- main.querySelectorAll('.coinsim').forEach(coinSim);main.querySelectorAll('.ruletask').forEach(ruleTask);
+ main.querySelectorAll('.coinsim').forEach(coinSim);main.querySelectorAll('.drill').forEach(drill);main.querySelectorAll('.ruletask').forEach(ruleTask);
  const maps=[...main.querySelectorAll('pre.mermaid')].filter(m=>!m.closest('[hidden]'));if(maps.length)runMermaid(maps);
  window.scrollTo({top:0});
 }

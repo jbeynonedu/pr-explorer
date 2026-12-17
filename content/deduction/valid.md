@@ -4,7 +4,7 @@ title: Deductively valid and invalid
 type: term
 units: [1]
 section: deduction
-status: approved
+status: checked
 related: [deduction, sound, modus-ponens, modus-tollens, affirming-the-consequent, denying-the-antecedent, logical-operators, classifying-arguments, hidden-premise]
 sources: [bland-reason-validity, forallx-ch2-validity]
 ---
@@ -69,6 +69,8 @@ Form: `R ⊃ W, W ∴ R`. This is the formal fallacy of [affirming the consequen
 | 0 | 0 | 1 | 0 | 0 |
 
 In the third row (in bold: R false, W true), both premises are true and the conclusion is false. The oval is wet, but it is not raining (the sprinklers were on). That counterexample makes the argument invalid. The other formal fallacy, [denying the antecedent](denying-the-antecedent) (`R ⊃ W, ~R ∴ ~W`), fails in the same row.
+
+<!-- interactive: name-form -->
 
 ## All or nothing
 

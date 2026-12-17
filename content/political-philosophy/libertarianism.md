@@ -4,7 +4,7 @@ title: Libertarianism
 type: theory
 units: [4]
 section: political-philosophy
-status: approved
+status: checked
 related: [social-contract-locke, natural-rights, positive-negative-freedom, positive-negative-rights, justice-equity-fairness, formal-substantive-equality, social-liberalism, anarchism, socialism, veil-of-ignorance, hidden-premise]
 sources: [locke-second-treatise, sep-libertarianism, sep-nozick, sep-justice-distributive, sep-equality, rothbard-new-liberty, rawls-tj, thinker-dates-pp]
 ---
@@ -76,6 +76,8 @@ A third principle, **rectification**, corrects past injustice. The theory is **h
 **6. Principles for organising society.** Self-ownership, negative freedom, property rights and voluntary exchange.
 
 **Human nature.** Libertarianism assumes that people are separate individuals with their own ends, able to direct their own lives, and responsible for their choices. It does not need to assume that people are selfish. On van der Vossen and Christmas's account, self-ownership finds nothing wrong with helping others; what it rejects is "using force to get people to provide such assistance".
+
+<!-- interactive: six-grid -->
 
 <!-- tab: The argument -->
 ## Standard form: the argument against redistribution

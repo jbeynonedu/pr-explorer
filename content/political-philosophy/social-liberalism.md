@@ -4,7 +4,7 @@ title: Social liberalism
 type: theory
 units: [4]
 section: political-philosophy
-status: approved
+status: checked
 related: [veil-of-ignorance, positive-negative-freedom, formal-substantive-equality, justice-equity-fairness, libertarianism, socialism, harm-principle, liberal-feminism, hidden-premise]
 sources: [green-liberal-legislation, green-political-obligation, sep-green, sep-liberty, rawls-tj, sep-equality, sep-justice-distributive, sep-nozick, sep-socialism, thinker-dates-pp]
 ---
@@ -79,6 +79,8 @@ Why is this liberal *and* social? The first principle protects individual libert
 **6. Principles for organising society.** Positive freedom, the common good, fair equality of opportunity, justice as fairness.
 
 **Human nature.** Social liberals assume that people have capacities that need social conditions to develop (Green's "faculties"), and that they are reasonable enough to agree on fair terms of cooperation (Rawls). They do not assume, as some socialists do, that character is wholly formed by circumstances.
+
+<!-- interactive: six-grid -->
 
 <!-- tab: The argument -->
 ## Standard form: Green's argument for the enabling state

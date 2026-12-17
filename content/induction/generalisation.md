@@ -4,7 +4,7 @@ title: Generalisation
 type: term
 units: [1, 2]
 section: induction
-status: approved
+status: checked
 related: [induction, strong-weak, analogy, hasty-generalisation, composition-division, problem-of-induction, hypothetico-deductive]
 sources: [bland-reason-5-3, bland-reason-5-1, sep-henderson]
 ---
@@ -58,6 +58,8 @@ Much scientific reasoning generalises from samples. A medical trial tests a trea
 ## A generalisation as a premise
 
 An argument that merely *uses* a general claim as a premise is not an argument by generalisation. The generalising happens only when the argument itself moves from a sample to the group. See [hasty generalisation](hasty-generalisation).
+
+<!-- interactive: sample-sim -->
 
 ## Related concepts
 [Induction](induction) · [Inductively strong and weak](strong-weak) · [Analogy](analogy) · [Hasty generalisation](hasty-generalisation) · [Composition/division](composition-division) · [Hume's problem of induction](problem-of-induction) · [Hypothetico-deductive method](hypothetico-deductive)

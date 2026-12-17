@@ -4,7 +4,7 @@ title: The distinction between deductive and inductive arguments
 type: term
 units: [1]
 section: deduction
-status: approved
+status: checked
 related: [deduction, induction, valid, sound, strong-weak, classifying-arguments, limits-of-deduction, problem-of-induction, hypothetico-deductive]
 sources: [bland-reason-1-4, iep-shanahan-general-specific, forallx-ch2-inductive]
 ---
@@ -68,6 +68,8 @@ This is inductive, but it moves from particular cases to another particular case
 ## Is one kind better?
 
 Neither is better in general. A sound deductive argument guarantees its conclusion, but its premises usually have to be established some other way, often by induction (see [limitations of deduction](limits-of-deduction)). Mathematics relies mainly on deduction; building knowledge of the world relies heavily on induction. Science uses both: see the [hypothetico-deductive method](hypothetico-deductive). Induction has limitations of its own, raised most famously by David Hume (1711–1776): see [Hume's problem of induction](problem-of-induction).
+
+<!-- interactive: sort-di -->
 
 ## Related concepts
 [Deduction](deduction) · [Induction](induction) · [Deductively valid and invalid](valid) · [Sound and unsound](sound) · [Inductively strong and weak](strong-weak) · [Classifying arguments](classifying-arguments) · [Limitations of deduction](limits-of-deduction) · [Hume's problem of induction](problem-of-induction)

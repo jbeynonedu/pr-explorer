@@ -71,6 +71,7 @@ def render(eid):
     body = re.sub(r'```sf\n(.*?)```', keep_sf, body, flags=re.S)
     body, figlist = figs.extract(body)
     body = body.replace('<!-- interactive: coin-sim -->', '\n\nCOINSIM\n\n').replace('<!-- interactive: rule-246 -->', '\n\nRULETASK\n\n')
+    body = re.sub(r'<!-- interactive: (sort-di|name-form|spot-fallacy|sample-sim|six-grid|sf-tagger|bentham-calc) -->', r'\n\nDRILL_\1\n\n', body)
     tt = re.search(r'<!-- interactive: truth-table; premises: (.*?); conclusion: (.*?) -->', body)
     if tt:
         body = body.replace(tt.group(0), '\n\nTTMARK\n\n', 1)
@@ -79,6 +80,7 @@ def render(eid):
     h = markdown.markdown(body, extensions=['tables'])
     h = tabs.build(h, tablabels, eid)
     h = re.sub(r'<(/?)h([2-5])', lambda m: f'<{m.group(1)}h{int(m.group(2))+1}', h)  # title is the only h2
+    h = re.sub(r'<p>DRILL_([a-z0-9-]+)</p>', lambda m: f'<div class="drill" data-k="{m.group(1)}" data-here="{eid}"></div>', h)
     h = h.replace('<p>COINSIM</p>', '<div class="coinsim"></div>').replace('<p>RULETASK</p>', '<div class="ruletask"></div>')
     for i, code in enumerate(mermaid):
         h = h.replace(f'<p>MERMAID{i}</p>', f'<div class="map"><button type="button" class="map-expand" aria-label="Open the argument map full screen">⤢ Full screen</button><pre class="mermaid">{html.escape(code)}</pre></div>')
@@ -151,7 +153,22 @@ missing = set(files) - {r['id'] for r in rows}
 if missing:
     print('warning: content files not in tracker:', sorted(missing))
 
+def drills_data():
+    T = {r['id']: r['title'] for r in rows}
+    fal = []
+    for f in sorted(glob.glob(f'{ROOT}/content/informal-fallacies/*.md')):
+        i = os.path.basename(f)[:-3]
+        if i in ('informal-fallacy', 'is-ought') or (i not in published): continue  # is-ought examples are borderline by design (the entry shows they need a premise, not that they are fallacious)
+        m = re.search(r'## Examples\n\n(.+)', open(f, encoding='utf-8').read())
+        if m: fal.append({'id': i, 't': T[i], 'ex': re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', re.sub(r'^\*\*[^*]+\.\*\* ', '', m.group(1).strip())).replace('*', '')})
+    six = {}
+    for i in ('social-liberalism', 'libertarianism', 'socialism', 'anarchism'):
+        if i not in published: continue
+        seg = open(f'{ROOT}/content/political-philosophy/{i}.md', encoding='utf-8').read().split('<!-- tab: Six issues -->')[1].split('<!-- tab:')[0]
+        six[i] = {'t': T[i], 'i': [[t, re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', x).replace('*', '')] for _, t, x in re.findall(r'\*\*(\d)\. (.+?)\*\* (.+)', seg)]}
+    return json.dumps({'fal': fal, 'six': six}, ensure_ascii=False).replace('</', '<\\/')
+DRILLJS = open(f'{ROOT}/scripts/drills.js', encoding='utf-8').read() + '\nconst DRILLS=' + drills_data() + ';\n'
 data = json.dumps({'tree': tree, 'preview': not public}, ensure_ascii=False).replace('</', '<\\/')
-page = open(f'{ROOT}/scripts/site_template.html', encoding='utf-8').read().replace('{{DATA}}', data).replace('{{TT_WIDGET}}', WIDGET).replace('{{TABS_CSS}}', tabs.CSS).replace('{{TABS_JS}}', tabs.JS)
+page = open(f'{ROOT}/scripts/site_template.html', encoding='utf-8').read().replace('{{DATA}}', data).replace('{{TT_WIDGET}}', WIDGET + '\n' + DRILLJS).replace('{{TABS_CSS}}', tabs.CSS).replace('{{TABS_JS}}', tabs.JS)
 open(out, 'w', encoding='utf-8').write(page)
 print('wrote', out, len(page), 'bytes;', len(published), 'of', len(rows), 'entries published', '(public)' if public else '(preview)')
