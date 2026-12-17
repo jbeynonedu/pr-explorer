@@ -4,7 +4,7 @@ title: "Social contract theory: Hobbes"
 type: argument
 units: [4]
 section: rights
-status: drafted
+status: approved
 related: [human-nature, social-contract-locke, authority-civil-disobedience, duty-obligation, natural-rights, moral-legal-rights, veil-of-ignorance, hypothetical-syllogism, hidden-premise]
 sources: [hobbes-leviathan, locke-second-treatise, sep-authority, thinker-dates]
 ---

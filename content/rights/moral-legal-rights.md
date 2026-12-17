@@ -4,7 +4,7 @@ title: Moral and legal rights
 type: term
 units: [4]
 section: rights
-status: drafted
+status: approved
 related: [positive-negative-rights, duty-obligation, natural-rights, authority-civil-disobedience, harm-principle, right]
 sources: [mill-utilitarianism-v, hobbes-leviathan, qld-peaceful-assembly-human-rights, human-rights-documents, thinker-dates]
 ---

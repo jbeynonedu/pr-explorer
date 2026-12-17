@@ -4,7 +4,7 @@ title: Natural rights and human rights
 type: theory
 units: [4]
 section: rights
-status: drafted
+status: approved
 related: [moral-legal-rights, social-contract-locke, social-contract-hobbes, human-nature, harm-principle, veil-of-ignorance, authority-civil-disobedience, positive-negative-rights, suffering, artificial-intelligence, mind, hidden-premise]
 sources: [locke-second-treatise, hobbes-leviathan, bentham-anarchical-fallacies, human-rights-documents, qld-peaceful-assembly-human-rights, sep-rights, rawls-tj, mill-on-liberty, thinker-dates]
 ---
@@ -34,11 +34,11 @@ Locke offers two grounds: reason (anyone who "will but consult it" can know the 
 1. All human beings are equal and independent, and share the same natural faculties, including reason.
 2. Reason shows that no one ought to harm another in their life, health, liberty or possessions.
 3. (HP) If everyone ought not to harm others in some respect, then each person has a right not to be harmed in that respect.
-4. Any requirement that reason shows holds whether or not any government or law recognises it.
+4. If reason shows that something is morally required, it is required whether or not any government or law recognises it.
 C. Every human being has rights not to be harmed in their life, health, liberty or possessions that hold independently of any government or law.
 ```
 
-**Classification.** Deductive. Premise 3 is a [hidden premise](hidden-premise): it turns a duty into a matching right (see [duty and obligation](duty-obligation)). With it the argument is valid as reconstructed. The questions are about soundness. Is premise 1 true, and in what sense are humans equal? Does reason really reveal one moral law to everyone (premise 2)? And does premise 4 smuggle in what "natural" means?
+**Classification.** Deductive. Premise 3 is a [hidden premise](hidden-premise): it turns a duty into a matching right (see [duty and obligation](duty-obligation)). With it the argument is valid as reconstructed. The questions are about soundness. Is premise 1 true, and in what sense are humans equal? Does reason really reveal one moral law to everyone (premise 2)? And is premise 4 true? It says that what reason shows to be required does not depend on governments: no law can make it acceptable to harm another person. Those who deny natural rights, such as Bentham (see Objections and replies), reject it.
 
 ## Hobbes's different sense
 

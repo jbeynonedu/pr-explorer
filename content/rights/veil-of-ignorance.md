@@ -4,7 +4,7 @@ title: "Rawls's veil of ignorance"
 type: argument
 units: [4]
 section: rights
-status: drafted
+status: approved
 related: [social-contract-hobbes, social-contract-locke, natural-rights, positive-negative-rights, authority-civil-disobedience, duty-obligation, utilitarianism, liberal-feminism, social-liberalism, hidden-premise]
 sources: [rawls-tj, sep-original-position, okin-1989, thinker-dates]
 ---

@@ -4,9 +4,9 @@ title: "Social contract theory: Locke"
 type: argument
 units: [4]
 section: rights
-status: drafted
+status: approved
 related: [natural-rights, social-contract-hobbes, human-nature, authority-civil-disobedience, duty-obligation, moral-legal-rights, positive-negative-rights, modus-ponens, hidden-premise]
-sources: [locke-second-treatise, hobbes-leviathan, sep-locke-political, sep-authority, pateman-1988, human-rights-documents, thinker-dates]
+sources: [locke-second-treatise, hobbes-leviathan, sep-locke-political, sep-authority, human-rights-documents, thinker-dates]
 ---
 
 # Social contract theory: Locke
@@ -145,13 +145,7 @@ Once land is scarce, the condition that "enough, and as good" be left for others
 
 Locke says that "several nations of the Americans" are "rich in land, and poor in all the comforts of life", "for want of improving it by labour", so that "a king of a large and fruitful territory there, feeds, lodges, and is clad worse than a day-labourer in England" (§41). Tully and Barbara Arneil point out that Locke was involved in the affairs of the American colonies, and that his theory implied Native Americans owned only the animals they caught, not the land on which they hunted (as summarised by Tuckness). Mark Goldie cautions that English politics was still Locke's main focus (Tuckness). Whether the labour theory can recognise forms of ownership that are collective and relational, rather than individual, is a live question for the theory.
 
-## 5. The contract excludes women
-
-Carole Pateman argues that the classic contract stories hide a "sexual contract": "The social contract is a story of freedom; the sexual contract is a story of subjection. The original contract constitutes both freedom and domination" (*The Sexual Contract*, 1988, p. 2). On her account, the contract "establishes men's political right over women" (p. 2). If so, the free and equal parties of Locke's story are men.
-
-Does this show that Locke applied his principle of natural equality inconsistently, so that the theory can be repaired, or that the idea of a founding contract is itself flawed? Pateman holds the second view (see [liberal feminism](liberal-feminism) for the first).
-
-## 6. Who is to judge? (Hobbes)
+## 5. Who is to judge? (Hobbes)
 
 Thomas Hobbes (1588–1679) would object that if each person may judge whether the government has broken its trust, there is "no judge to decide the controversy; it returns therefore to the sword again" (*Leviathan*, ch. XVIII, para. 4).
 
@@ -182,6 +176,5 @@ Thomas Hobbes (1588–1679) would object that if each person may judge whether t
 - Locke, J., *Second Treatise of Government* (1689; dated 1690), §§4, 6, 7, 25, 27, 31, 32, 40, 41, 50, 87, 95–97, 119, 123–126, 131, 135, 149, 202, 222, 225, 228, 240, 242. Project Gutenberg #7370.
 - Tuckness, A., "Locke's Political Philosophy", *Stanford Encyclopedia of Philosophy* (rev. 6 Oct 2020): Nozick's tomato juice; Tully; Waldron; Simmons; Tully and Arneil on the colonies; Goldie.
 - Christiano, T., "Authority", *Stanford Encyclopedia of Philosophy* (rev. 7 Oct 2025), §§2.1–2.2 (Simmons; Hume's ship; Beran; tacit consent).
-- Pateman, C., *The Sexual Contract* (Stanford: Stanford University Press, 1988), p. 2.
 - Hobbes, T., *Leviathan* (1651), ch. XVIII, para. 4 (Standard Ebooks edition).
 - United Nations, Universal Declaration of Human Rights (1948), Article 17.
