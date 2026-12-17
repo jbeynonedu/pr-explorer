@@ -109,7 +109,7 @@ Peter Singer's principle of equal consideration of interests holds that "we give
 
 ## The environment
 
-In 1972 the legal scholar Christopher Stone argued in "Should Trees Have Standing?" that natural objects should be able to bring legal actions in their own name, pointing out that the law already treated corporations and ships as having rights. Laws now do something like this:
+In 1972 the legal scholar Christopher Stone argued in "Should Trees Have Standing?" that natural objects should be able to bring legal actions in their own name, pointing out that the law sometimes treated corporations and ships as having rights. Laws now do something like this:
 
 - New Zealand's *Te Awa Tupua (Whanganui River Claims Settlement) Act 2017* declares: "Te Awa Tupua is a legal person and has all the rights, powers, duties, and liabilities of a legal person" (s 14(1)). Its rights are exercised "by Te Pou Tupua on behalf of, and in the name of, Te Awa Tupua" (s 14(2)). The Act describes the river as "an indivisible and living whole" (s 12), and lists among its intrinsic values "Ko au te Awa, ko te Awa ko au: I am the River and the River is me" (s 13(c)).
 - Ecuador's Constitution (2008) states that "Nature, or Pacha Mama, where life is reproduced and occurs, has the right to integral respect for its existence" and that "Nature has the right to be restored" (Articles 71–72, English translation from the Political Database of the Americas).

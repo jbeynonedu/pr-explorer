@@ -49,3 +49,25 @@ Theory bubbles (tabs, 1,200–2,000 words): `natural-rights` (theory; non-human 
 7. **Shared Unit 4 terms written once here.** Section 14's `rights` row removed (Section 14 links to `moral-legal-rights`); human nature, duty, obligation and authority already had a single row each, in Section 13.
 
 **Sourcing order:** PD primary texts (Hobbes, Locke, Mill, Thoreau, *Crito*, Bentham, Hume, Stephen) → statute and human-rights documents → in-copyright and reference works (Rawls from John's PDF, King, Singer, Stone, Honoré, Nozick, SEP) → thinker dates. Drafting order = tracker order.
+
+## Drafted (17 Dec 2026)
+All 10 entries in `content/rights/`, in tracker order. Sources added at drafting are in `sources/rights/` (Rawls *TJ* rev. edn from John's PDF, book pages; SEP Rights, Authority, Civil Disobedience, Human Nature, Locke's Political Philosophy, Mill's Moral and Political Philosophy, Original Position; Bentham; Stone; Australian bill-of-rights statements; UDHR arts 5, 25, 26).
+
+**Decisions taken at drafting (for John to confirm):**
+1. Hobbes and Locke bubbles: no "In his words" tab; quotations sit in Key ideas. Tabs: Key ideas · The argument · Objections and replies · Evaluating it (+ Questions to explore). Locke has the property definition and labour theory as sections 2–3 of Key ideas, with its own standard form.
+2. Mill: an extra "Competing rights" tab (decision 5). Natural rights: tabs Natural rights · Human rights · Objections · Who can have rights? · Evaluating it.
+3. Protest: no application anywhere. The statute is set out in `authority-civil-disobedience` only; Questions to explore in Hobbes, Locke and Mill point towards the issue. Hobbes's own text on "protestation" (XVIII.5) and on "speaking to multitudes" (XVIII.9), Mill's corn-dealer and offences against decency, and King's permit passage are reported as the thinkers' own claims.
+4. Duty: the Unit 4 entry uses Mill's "perfect/imperfect obligation" (correlative rights) and says explicitly that it differs from Kant's sense in the approved `duty`. The narrow duty/obligation distinction is sourced to Rawls (drawing on Hart), matching John's Week 1 definition.
+5. Property: no Honoré "bundle of rights" (not sourced); defined plainly in the Locke bubble, with UDHR Article 17.
+
+**Lengths (words incl. front matter and sources):** moral-legal-rights 847; positive-negative-rights 789; duty-obligation 1,007; authority-civil-disobedience 1,744 (over the 900 target because of the statute section); human-nature 887; natural-rights 2,420; Hobbes 2,719; Locke 2,837; Mill 2,409; Rawls 2,036. The theory bubbles are over the 2,000 target. Trim at Checked if John wants.
+
+**Flags for Checked:**
+- Every quotation against its pack (Hobbes and Mill paragraph numbers: index minus 1 in the parsed files; Rawls page = PDF page minus 23).
+- Validity: Hobbes's hypothetical-syllogism chain and Locke's modus ponens verified by truth table at drafting; checkers re-verify, and check the non-symbolised standard forms (natural rights, labour theory, Mill, Rawls) for the hidden premises claimed.
+- Secondary attributions ("as summarised by Wenar/Christiano/Tuckness/Brink/Freeman") must match the SEP extracts.
+- *Crito* Stephanus numbers not added (entry cites "the speech of the Laws").
+- Declaration of the Rights of the Child: only the preamble line is quoted (Principles not verified against the UN PDF).
+- Te Awa Tupua lines to re-verify against legislation.govt.nz.
+- King: one version (UPenn) quoted; John's unit version differs.
+- Stone described from secondary sources only.
