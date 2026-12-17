@@ -86,3 +86,25 @@ In-copyright works: short quotations only, each discussed in the entry. Referenc
 > Alongside such varying and frequently conflicting normative uses of the expression “human nature”, there are serious disagreements concerning the concept’s content and explanatory significance—the starkest being whether the expression “human nature” refers to anything at all. Some reasons given for saying there is no human nature are anthropological, grounded in views concerning the relationship between natural and cultural features of human life. Other reasons given are biological, deriving from the character of the human species as, like other species, an essentially historical product of evolution.
 
 > Examples are that humans are “rational animals” or “political animals”. We can call these claims the traditional slogans.
+
+### SEP "Authority", §§2.1–2.2 Consent Theory and Tacit Consent (EXACT extracts; same fetch, 17 Dec 2026)
+
+> A. John Simmons (2001) and Leslie Green (1989) assert that all persons possess a right not to be subjected to another’s imposition of duties and that this right can be waived only by way of consent. Locke’s natural right argument is a historical antecedent of this view.
+
+> However, the Lockean natural right thesis combined with the further premise that persons rarely consent to the authority of political institutions implies a kind of philosophical anarchism. This variant of anarchism holds that no state is legitimate and perhaps no state can ever be legitimate because the state rarely receives the requisite consent to its authority, and it is difficult to see how the state might be set up in a way that would systematically secure such consent from the population it governs (see Simmons 2001: ch. 6).
+
+> Locke (1690), in part desiring to avoid the obvious difficulties of philosophical anarchism, introduced the notion of tacit consent.
+
+> The main problem with tacit consent is the problem of interpretation. How does one interpret the actions of another so as to think of them as consenting though they did not explicitly do so?
+
+> David Hume (1965) criticized this interpretive move. He argued that given the extraordinary costs to most people of moving out of the country of their birth, no one can sensibly interpret the voluntary continued residence of a person in a state as a case of tacit consent. He draws an analogy with a person who has been carried involuntarily onto a ship by others and who now finds himself on the ship subject to the commands of the captain and his only alternative is to throw himself into a stormy sea. Hume argues that such a person’s remaining on the ship cannot be interpreted to be consenting to the authority of the captain.
+
+> Hume argues that they should know, but he thinks that this shows that the argument from consent is an idle wheel. He thinks people are obligated because of the public benefit the state brings and the importance of compliance to the production of that benefit.
+
+> Hume’s argument also challenges the voluntariness of tacit consent to state authority, but it is not conclusive. In many cases, persons undertake commitments to avoid some terrible cost, but they nonetheless seem to be bound by those commitments. Consider that people commonly consent to pay insurance premiums to ensure that they will have health care when they most need it, and combatants promise to lay down arms on the condition that the opponent will not harm them. We do not think that these undertakings are invalid or that they fail to obligate. So, the fact that the alternative would be terrible is not a reason to think that persons could not undertake commitments to the state by remaining within its borders (see Beran 1987).
+
+> An important objection to the idea of tacit consent is that it begs the question about how a state gets its authority.
+
+> First, it is not a criticism of Locke since he clearly thinks that tacit consent only legitimates and obligates under conditions where there is a duly constituted authority.
+
+- Hume's own text ("Of the Original Contract", 1748, PD) not yet fetched: attribute the ship analogy "as summarised by Christiano" unless the PD text is fetched.
