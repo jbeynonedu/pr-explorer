@@ -92,7 +92,11 @@ p. 328 (third condition, opening):
 
 > If a certain minority is justified in engaging in civil disobedience, then any other minority in relevantly similar circumstances is likewise justified.
 
-(The third condition, continuing on pp. 328–329, concerns the risk that too many justified groups disobeying at once could cause serious disorder: summarise from the PDF if used; not yet copied.)
+p. 328 (third condition, continued; EXACT):
+> It is conceivable, however, even if it is unlikely, that there should be many groups with an equally sound case (in the sense just defined) for being civilly disobedient; but that, if they were all to act in this way, serious disorder would follow which might well undermine the efficacy of the just constitution.
+
+p. 329 (EXACT):
+> They can meet their duty to democratic institutions by coordinating their actions so that while each has an opportunity to exercise its right, the limits on the degree of civil disobedience are not exceeded.
 
 ## p. 326: civil disobedience and conscientious refusal (EXACT)
 > It should be noted that there is, of course, in actual situations no sharp distinction between civil disobedience and conscientious refusal.
