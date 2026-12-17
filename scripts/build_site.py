@@ -110,8 +110,13 @@ def render(eid):
     return h, lead
 
 # ---------- tree ----------
+# Shorter labels for bubbles, cards and search; the entry page keeps the full syllabus title (John, 17 Dec 2026).
+SHORT = {'misuse-of-argument': 'Use and misuse of argument'}
+
 def leaf(r):
-    n = {'id': r['id'], 't': r['title'], 'u': [int(x) for x in r['units'].split(';')], 'ty': r['type']}
+    n = {'id': r['id'], 't': SHORT.get(r['id'], r['title']), 'u': [int(x) for x in r['units'].split(';')], 'ty': r['type']}
+    if r['id'] in SHORT:
+        n['tf'] = r['title']
     if r['id'] in published:
         n['html'], n['def'] = render(r['id'])
         n['st'] = status[r['id']]
