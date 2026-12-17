@@ -26,6 +26,11 @@ The extract joins p. 11 (§3, "The Main Idea of the Theory", ch. I, not ch. III)
 > First: each person is to have an equal right to the most extensive scheme of equal basic liberties compatible with a similar scheme of liberties for others.
 > Second: social and economic inequalities are to be arranged so that they are both (a) reasonably expected to be to everyone’s advantage, and (b) attached to positions and offices open to all.
 
+## pp. 53–54 (§11): priority of the first principle (EXACT)
+> These principles are to be arranged in a serial order with the first principle prior to the second. This ordering means that infringements of the basic equal liberties protected by the first principle cannot be justified, or compensated for, by greater social and economic advantages.
+
+> Since they may be limited when they clash with one another, none of these liberties is absolute; but however they are adjusted to form one system, this system is to be the same for all.
+
 ## p. 266 (§46): final statement (EXACT; first two principles only)
 > FIRST PRINCIPLE Each person is to have an equal right to the most extensive total system of equal basic liberties compatible with a similar system of liberty for all.
 > SECOND PRINCIPLE Social and economic inequalities are to be arranged so that they are both: (a) to the greatest benefit of the least advantaged, consistent with the just savings principle, and (b) attached to offices and positions open to all under conditions of fair equality of opportunity.

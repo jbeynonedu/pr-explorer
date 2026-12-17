@@ -143,3 +143,21 @@ In-copyright works: short quotations only, each discussed in the entry. Referenc
 > Second, even the exercise of basic liberties is limited by the harm principle, which justifies restricting liberty to prevent harm to others. Even expressive liberties can be restricted when their exercise poses a “clear and present danger” to others.
 
 > But Mill does not in fact accept a blanket prohibition on paternalism. He allows paternalistic restrictions on selling oneself into slavery (V 11).
+
+## SEP, "Original Position" (Freeman) — for `veil-of-ignorance`
+
+- Samuel Freeman, "Original Position", *Stanford Encyclopedia of Philosophy*, https://plato.stanford.edu/entries/original-position/ — "First published Sat Dec 20, 2008; substantive revision Tue Oct 24, 2023"; "Copyright © 2023 by Samuel Freeman". Copied in the built-in browser, 17 Dec 2026. EXACT. Freeman is broadly sympathetic to Rawls: use for structure and attributions; give each critic's case in its own terms.
+
+> Many criticisms have been leveled against Rawls’s veil of ignorance. Among the more common criticisms are that the parties’ choice in the original position is indeterminate (Sen, 2009, 11–12, 56–58), or would result in choice of the principle of (average) utility (Harsanyi, 1975), or a principle of relative prioritarianism that gives greater weight to but does not maximize the least advantaged position (Buchak, 2017)
+
+> Or they are incapable of making a rational choice, since we cannot decide upon ethical principles without knowing our primary purposes in life, the values of community, or certain other final ends and commitments. (MacIntyre, 1981; Sandel 1982)
+
+> Or they may argue that the state or nature, not the original position, is the appropriate perspective from which to ascertain fundamental principles of justice, since individuals moral and property rights are pre-social and not dependent upon social cooperation. (Nozick, 1974, 183–231).
+
+> It is often claimed that Rawls’s parties are “risk-averse;” otherwise they would never follow the maximin rule but would take a chance on riskier but more rewarding outcomes provided by the principle of utility. Thus, John Harsanyi contends that it is more rational under conditions of complete uncertainty always to choose according to the principle of insufficient reason and assume an equal probability of occupying any position in society. When the equiprobability assumption is made, the parties in the original position would choose the principle of average utility instead of the principles of justice (Harsanyi 1975).
+
+> Rawls denies that the parties have a psychological disposition to risk-aversion. They have no knowledge of their attitudes towards risk. He argues however that it is rational to choose as if one were risk averse under the highly exceptional circumstances of the original position.
+
+> Once the principles of justice are decided, they apply in perpetuity, and there is no opportunity to renegotiate or escape the situation.
+
+> (Nozick agrees and says the OP is incapable of yielding historical entitlement principles, but only patterned end-state principles instead. Nozick 1974, 198–204. Rawls replies that the difference principle does not conform to any observable pattern but grounds fair distributions in a fair social process that must actually be carried out. PL, 282–83)

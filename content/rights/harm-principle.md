@@ -159,7 +159,7 @@ If utility is "the ultimate appeal", interference with self-regarding conduct mi
 
 <!-- tabs-end -->
 ## Related concepts
-[Utilitarianism](utilitarianism) · [Moral and legal rights](moral-legal-rights) · [Positive and negative rights](positive-negative-rights) · [Authority and civil disobedience](authority-civil-disobedience) · [Natural rights and human rights](natural-rights) · [Duty and obligation](duty-obligation) · [Validity](valid) · [Hidden premise](hidden-premise)
+[Utilitarianism](utilitarianism) · [Moral and legal rights](moral-legal-rights) · [Positive and negative rights](positive-negative-rights) · [Authority and civil disobedience](authority-civil-disobedience) · [Natural rights and human rights](natural-rights) · [Duty and obligation](duty-obligation) · [Deductively valid and invalid](valid) · [Hidden premise](hidden-premise)
 
 ## Sources
 - Mill, J. S., *On Liberty* (1859), chs. I–V. Standard Ebooks edition; paragraphs counted in that edition (the count matches the locators used by Brink).
