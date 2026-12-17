@@ -83,7 +83,7 @@ C. The state should secure health, education and fair conditions of work for all
 
 **Where the weight falls.**
 
-- **Premise 2** is Green's definition of freedom. A libertarian would reject it and use the negative definition, so the argument risks [equivocation](equivocation) if "freedom" shifts sense between premises 1 and 2.
+- **Premise 2** is Green's definition of freedom. A libertarian would reject it and use the negative definition, so the argument risks equivocation if "freedom" shifts sense between premises 1 and 2.
 - **Premise 3** is partly empirical: how much health and education do people need, and need the *state* provide them?
 - **Hidden premise 4** links aims to means. It is plausible, but it may ask too much: could the state then secure *anything* freedom depends on, including people's beliefs?
 

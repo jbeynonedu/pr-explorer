@@ -70,3 +70,29 @@ Tabs for each theory bubble (Section 10/13 model, adapted to the exam focus and 
 - **In copyright** (short quotations only): Rawls (reuse `sources/rights/rawls-tj.md`); Nozick, *Anarchy, State, and Utopia* (1974); Berlin, "Two Concepts of Liberty" (1958); Rothbard, *For a New Liberty* (1973). No PDFs in the Project for Nozick, Berlin or Rothbard: quote only what an SEP entry quotes (attributed "quoted in"), and ask John for PDFs.
 - **Reference** (SEP, structure and attribution): Positive and Negative Liberty; Equality; Justice / Distributive Justice; Democracy; Anarchism; Libertarianism; Nozick's Political Philosophy; Green; Socialism; Marx; Plato's Republic or ethics and politics.
 - **Thinker dates**: reuse existing files; two sources each for Bakunin, Rothbard, Green, Owen, Marx, Engels, Berlin, Plato (exists).
+
+## Sourced (17 Dec 2026)
+Packs in `sources/political-philosophy/` (index and "Not sourced" list: its README.md). Every pack extract was produced by script from cloned texts or saved page text; `/home/claude/tools/build_packs.py` (not committed) rebuilt them.
+
+## Drafted (17 Dec 2026)
+All 8 entries in `content/political-philosophy/` (tracker `drafted`). Every quotation was checked by script against the packs at drafting (remaining "missing" hits are nested-quote or scare-quote artefacts of the checker, listed for the Checked stage). Validity verified at drafting: anarchism and socialism symbolic forms by truth table; Plato (in `democracy`) by brute-force finite model; libertarianism and social-liberalism forms checked by hand (predicate structure) — checkers to re-verify all.
+
+Draft preview for John (drafted entries only; not the review preview): https://claude.ai/artifact/Hkc6jqEEmpg35atfYcroSg (slug `87a8d4c6-e117-4be5-9e65-21ec942b4981`; rebuild with `python3 scripts/build_preview.py .work/s14.html <ids>`).
+
+**Decisions taken at drafting (for John to confirm):**
+8. Theory tabs: Key ideas · Six issues · The argument · Objections and replies · Evaluating it (Questions to explore inside Evaluating it). "Six issues" follows John's poster and the syllabus's Generate-questions list, with a short "Human nature" paragraph at the end of each.
+9. One central standard-form argument per philosophy: anarchism (case against the state; load-bearing premise 5, a stateless just order is possible); libertarianism (against redistribution; John's Week 4 argument extended with IC1/IC2 and a hidden premise); social liberalism (Green's argument for the enabling state; Rawls's argument left to `veil-of-ignorance`); socialism (Marx's case against capitalism, symbolised; Owen's argument summarised in prose).
+10. Plato's argument for rule by philosophers set out in standard form inside `democracy` (the syllabus's "Platonic aristocracy").
+11. Australian example: compulsory voting (AEC paper, s 245(1)), stated neutrally with the AEC's for-and-against summary. No statute example for equality (AustLII refused automated access; SDA s 7D not fetched).
+12. Nozick quoted only as quoted in the SEP (Mack; Lamont and Favor). Berlin only via Carter and Huseynli. Rothbard quoted directly (short quotations, Mises Institute online edition).
+13. Not used from John's notes (unsourced or wording differs): Bakunin "truly free…" and "Liberty without socialism…"; Gotha wording; "withers away"; "dictatorship of the proletariat"; Rawls "first virtue", "common asset", "property-owning democracy"; Green "hinder hindrances"; Nozick "From each as they choose…" and the Tale of the Slave; Owen date "1813" for the Third Essay quotation.
+14. `equivocation` has no entry: mentioned in plain text in `positive-negative-freedom` and `social-liberalism` (no link).
+
+**Lengths (words, body incl. sources):** positive-negative-freedom 997; formal-substantive-equality 859; justice-equity-fairness 1,030; democracy 1,201; anarchism 2,545; libertarianism 2,437; social-liberalism 2,242; socialism 2,474. Key terms run over the 500–900 target and theory bubbles over 2,000 (as in Section 13). John asked for "detailed but not exhaustive": candidates to trim are listed in the questions for John.
+
+**Flags for Checked:**
+- Every quotation against its pack (Owen: avoid Avalon typos; Stone translation of the 1859 Preface: short quotation only; Rothbard page numbers: cite chapters only).
+- Secondary attributions ("as summarised by Mack/Gosepath/Fiala/van der Vossen and Christmas/Gilabert and O'Neill/Wolff and Leopold/Carter and Huseynli/Brink/Christiano and Bajaj") must match `sep-extracts.md`.
+- Unsourced general statements to check or cut: the retributive/rectificatory/distributive division of justice (`justice-equity-fairness`); ramp and exam-time examples (constructed); "Engels later wrote that the state 'dies out'" (Aveling translation; date of the work not given).
+- Thinker dates: Marx and Berlin need a second source; Owen's essays "1813–1816" (two sources disagree on a single year); Mill *Considerations* 1861 to confirm.
+- Nozick's minimal state and taxation: Mack says Nozick's minimal state "does not impose taxation"; John's notes and poster speak of taxation as forced labour (redistributive taxation). The entries keep both claims distinct.

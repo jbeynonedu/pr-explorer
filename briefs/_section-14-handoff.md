@@ -51,3 +51,6 @@ John is offline until tomorrow morning and wants this chat to **use the time to 
 ## End of chat
 
 Update `tracker.csv` statuses, add a README item, commit and push after each stage, and finish with: what was drafted, the provisional scope decisions for John to confirm, the questions for John, and where the next chat picks up.
+
+## Status at the end of the 17 Dec 2026 chat
+Briefed (provisional), Sourced and Drafted: see README item 38 and `briefs/_section-14-political-philosophy.md` (decisions 1–14, lengths, flags for Checked). All 8 rows `drafted`. The next chat starts from John's answers to the end-of-chat questions, applies any scope changes, then runs Checked. The SEP and Owen/Green/Rothbard page texts were saved outside the repo in this chat's workspace; the next chat must re-fetch them (built-in browser, as described in `sources/political-philosophy/README.md` and the pack headers) if a checker needs more than the extracts.

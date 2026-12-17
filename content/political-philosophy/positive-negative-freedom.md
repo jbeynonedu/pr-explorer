@@ -5,7 +5,7 @@ type: term
 units: [4]
 section: political-philosophy
 status: drafted
-related: [positive-negative-rights, formal-substantive-equality, social-liberalism, libertarianism, anarchism, socialism, harm-principle, equivocation]
+related: [positive-negative-rights, formal-substantive-equality, social-liberalism, libertarianism, anarchism, socialism, harm-principle]
 sources: [sep-liberty, green-liberal-legislation, sep-green, sep-libertarianism, rothbard-new-liberty, thinker-dates-pp]
 ---
 
@@ -55,10 +55,10 @@ A third view, republican freedom, holds that freedom is "non-domination": a slav
 
 ## Freedom in argument
 
-Because "freedom" has more than one meaning, arguments that use it can [equivocate](equivocation), sliding from one sense to the other between premises. When a political argument appeals to freedom, ask which sense each premise uses. A libertarian and a socialist may both claim to defend freedom and mean opposite things.
+Because "freedom" has more than one meaning, arguments that use it can equivocate, sliding from one sense to the other between premises. When a political argument appeals to freedom, ask which sense each premise uses. A libertarian and a socialist may both claim to defend freedom and mean opposite things.
 
 ## Related concepts
-[Positive and negative rights](positive-negative-rights) · [Formal and substantive equality](formal-substantive-equality) · [Social liberalism](social-liberalism) · [Libertarianism](libertarianism) · [Anarchism](anarchism) · [Socialism](socialism) · [Mill's harm principle](harm-principle) · [Equivocation](equivocation)
+[Positive and negative rights](positive-negative-rights) · [Formal and substantive equality](formal-substantive-equality) · [Social liberalism](social-liberalism) · [Libertarianism](libertarianism) · [Anarchism](anarchism) · [Socialism](socialism) · [Mill's harm principle](harm-principle)
 
 ## Sources
 - Carter, I. and Huseynli, I., "Positive and Negative Liberty", *Stanford Encyclopedia of Philosophy* (rev. 28 Jun 2026): definitions; Berlin's two questions (Berlin 1969, pp. 121–122); authoritarianism; Christman; Cohen; MacCallum; Pettit.
