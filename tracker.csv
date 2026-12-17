@@ -108,22 +108,16 @@ butler,Judith Butler,theory,3,12,Feminist philosophy (school),approved,,2027 IA2
 firestone,Shulamith Firestone,theory,3,12,Feminist philosophy (school),approved,,2027 IA2 thinker
 mackinnon,Catharine MacKinnon,theory,3,12,Feminist philosophy (school),approved,,2027 IA2 thinker
 nussbaum,Martha Nussbaum,theory,3,12,Feminist philosophy (school),approved,,2027 IA2 thinker
-human-nature,Human nature,term,4,13,Rights,not-started,,Also Unit 4 Topic 2 term
-moral-right,Moral right,term,4,13,Rights,not-started,,
-legal-right,Legal right,term,4,13,Rights,not-started,,
-positive-right,Positive right,term,4,13,Rights,not-started,,
-negative-right,Negative right,term,4,13,Rights,not-started,,
-obligation,Obligation,term,4,13,Rights,not-started,,Also Unit 4 Topic 2 term
-civil-disobedience,Civil disobedience,term,4,13,Rights,not-started,,
-authority,Authority,term,4,13,Rights,not-started,,Also Unit 4 Topic 2 term
-property,Property,term,4,13,Rights,not-started,,
-natural-rights,Natural rights/human rights,argument,4,13,Rights,not-started,,
-social-contract-hobbes,Social contract theory: Hobbes,argument,4,13,Rights,not-started,,
-social-contract-locke,Social contract theory: Locke,argument,4,13,Rights,not-started,,
-labour-theory-of-property,Locke's labour theory of property,argument,4,13,Rights,not-started,,
-harm-principle,Mill's harm principle,argument,4,13,Rights,not-started,,Syllabus dot point; missing from plan's section map
-veil-of-ignorance,Rawls's veil of ignorance,argument,4,13,Rights,not-started,,Syllabus dot point; missing from plan's section map
-non-human-rights,Non-human rights,term,4,13,Rights,not-started,,Syllabus issue (Generate questions); in plan
+moral-legal-rights,Moral and legal rights,term,4,13,Rights,briefed,,"Scope approved by John 17 Dec 2026. Merges moral-right, legal-right; holds 'what a right is' for Unit 4 (Section 14 links here)."
+positive-negative-rights,Positive and negative rights,term,4,13,Rights,briefed,,"Scope approved by John 17 Dec 2026. Merges positive-right, negative-right."
+duty-obligation,Duty and obligation,term,4,13,Rights,briefed,,Scope approved by John 17 Dec 2026. Replaces obligation; Unit 4 sense of duty; links back to approved duty (Unit 3). Also Unit 4 Topic 2.
+authority-civil-disobedience,Authority and civil disobedience,term,4,13,Rights,briefed,,"Scope approved by John 17 Dec 2026. Merges authority, civil-disobedience; holds 'Protest and the law in Queensland' (Peaceful Assembly Act 1992), neutral, no application. Also Unit 4 Topic 2."
+human-nature,Human nature,term,4,13,Rights,briefed,,Scope approved by John 17 Dec 2026. Also Unit 4 Topic 2 (written once here).
+natural-rights,Natural rights and human rights,theory,4,13,Rights,briefed,,"Scope approved by John 17 Dec 2026. Absorbs non-human-rights (tab); UDHR, Rights of the Child, bills of rights, AI personhood. Questions to explore."
+social-contract-hobbes,Social contract theory: Hobbes,argument,4,13,Rights,briefed,,Scope approved by John 17 Dec 2026. 2027 IA3 thinker (protest): no application; Questions to explore.
+social-contract-locke,Social contract theory: Locke,argument,4,13,Rights,briefed,,"Scope approved by John 17 Dec 2026. Absorbs property, labour-theory-of-property. 2027 IA3 thinker (protest): no application; Questions to explore."
+harm-principle,Mill's harm principle,argument,4,13,Rights,briefed,,Scope approved by John 17 Dec 2026. Holds competing rights in a pluralistic society. Questions to explore.
+veil-of-ignorance,Rawls's veil of ignorance,argument,4,13,Rights,briefed,,Scope approved by John 17 Dec 2026. Questions to explore. Needs John's PDF of A Theory of Justice.
 fairness,Fairness,term,4,14,Political philosophy,not-started,,
 formal-equality,Formal equality,term,4,14,Political philosophy,not-started,,
 substantive-equality,Substantive equality,term,4,14,Political philosophy,not-started,,
@@ -131,7 +125,6 @@ equity,Equity,term,4,14,Political philosophy,not-started,,
 justice,Justice,term,4,14,Political philosophy,not-started,,
 positive-freedom,Positive freedom,term,4,14,Political philosophy,not-started,,
 negative-freedom,Negative freedom,term,4,14,Political philosophy,not-started,,
-rights,Rights,term,4,14,Political philosophy,not-started,,
 distributive-justice,Distributive justice,term,4,14,Political philosophy,not-started,,
 democracy,Democracy,term,4,14,Political philosophy,not-started,,
 anarchism,"Anarchism (e.g. Bakunin, Rothbard)",theory,4,14,Political philosophy,not-started,,Split into sub-entries

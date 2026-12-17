@@ -5,7 +5,7 @@ type: term
 units: [3]
 section: moral-philosophy
 status: approved
-related: [good, duty, morality, utilitarianism, kantian-ethics, virtue-ethics, absolutism, moral-right]
+related: [good, duty, morality, utilitarianism, kantian-ethics, virtue-ethics, absolutism, moral-legal-rights]
 sources: [sep-supererogation, sep-deontological-ethics, sep-consequentialism, sep-virtue-ethics]
 ---
 
@@ -40,10 +40,10 @@ Example: a lifeguard tells a frightened swimmer that the shore is close when it 
 
 ## "Right" and "a right"
 
-This entry is about rightness, a property of actions. "A right", something a person *has*, such as the right to free speech, is a different idea: see [moral right](moral-right).
+This entry is about rightness, a property of actions. "A right", something a person *has*, such as the right to free speech, is a different idea: see [moral right](moral-legal-rights).
 
 ## Related concepts
-[Good](good) · [Duty](duty) · [Morality and ethics](morality) · [Utilitarianism](utilitarianism) · [Kantian ethics](kantian-ethics) · [Virtue ethics](virtue-ethics) · [Absolutism](absolutism) · [Moral right](moral-right)
+[Good](good) · [Duty](duty) · [Morality and ethics](morality) · [Utilitarianism](utilitarianism) · [Kantian ethics](kantian-ethics) · [Virtue ethics](virtue-ethics) · [Absolutism](absolutism) · [Moral right](moral-legal-rights)
 
 ## Sources
 - Heyd, D., "Supererogation", *Stanford Encyclopedia of Philosophy* (rev. 4 Mar 2024), opening and §1 (supererogation; axiological and deontic judgements; doubts about optional good acts).

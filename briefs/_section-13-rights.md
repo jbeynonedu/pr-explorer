@@ -1,6 +1,6 @@
 # Section 13: Rights — section-wide brief notes
 
-Briefed stage, 17 Dec 2026. **Scope not yet approved.** Every name, date, edition and attribution here is a planning note, checked at Sourced; none goes into an entry unsourced.
+Briefed stage, 17 Dec 2026. **Scope approved by John, 17 Dec 2026** (decisions 1–7 below). Entry briefs: `briefs/<id>.md`. Every name, date, edition and attribution here is a planning note, checked at Sourced; none goes into an entry unsourced.
 
 ## Syllabus dot points (verbatim, Unit 4 Topic 1, pp. 22–23)
 Full text, with the IA3 specification (p. 34) and a note on the external assessment (p. 38, Topic 2 only): `sources/syllabus/dot-points.md`, "Unit 4, Topic 1". Checked against the syllabus PDF (v1.3, January 2026), 17 Dec 2026.
@@ -15,7 +15,7 @@ Points that shape the entry list:
 Six OneNote pages (2026 unit, "Week 1 Rights" to "week 6 rights") in the Project; not committed (the repo is public).
 
 **2026 IA3:** non-human rights (rivers, animals, AI); students evaluate two of Hobbes, Locke, Mill, Rawls.
-**2027 IA3 (John, 17 Dec 2026):** the limits of public protest. Sources include a Queensland statute (which one: to confirm), with Hobbes and Locke as the two main thinkers.
+**2027 IA3 (John, 17 Dec 2026):** the limits of public protest. Sources include the *Peaceful Assembly Act 1992* (Qld), with Hobbes and Locke as the two main thinkers.
 
 - **Week 1 (terms; natural rights; civil disobedience):** river-personhood hook; definitions of duty (correlate of rights; perfect/imperfect), obligation (incurred by a voluntary act: promise, contract, consent), authority (legitimate power; grounds: consent, expertise, tradition, office), property (a bundle of rights, Locke and Honoré); rights-sorting activity (moral/legal, positive/negative). UDHR preamble in standard form (P1–P8). Natural rights theory; Locke *Second Treatise* ch. II extract and a deductive reconstruction. Civil disobedience: Thoreau (1849); King, *Letter from Birmingham Jail* (1963), long extract and a standard form (just/unjust law, Augustine, Aquinas).
 - **Week 2 (Hobbes, Locke, labour theory):** *Leviathan* extract (right of nature; war of all against all; second law of nature; contract as "the mutual transferring of right"); Hobbes standard form; Hobbes–Locke comparison table (human nature, state of nature, purpose of government, rebellion, who can hold rights); Hobbes–Locke dialogue on a river's right to exist; Stone, "Should Trees Have Standing?" (1972) summary; Locke §27 and the labour theory in standard form (self-ownership, mixing labour, the proviso); provocations (beavers, rivers, Indigenous land, AI authorship).
@@ -43,3 +43,9 @@ Theory bubbles (tabs, 1,200–2,000 words): `natural-rights` (theory; non-human 
 1. **Authentication:** the 2027 IA3 is on the limits of public protest (Queensland statute; Hobbes and Locke). Entries state the relevant statute elements neutrally but do no application; open Questions to explore point students in the right direction. No shared worked case.
 2. **Depth of rights theory:** moral/legal, positive/negative, duty and obligation only. No Hohfeld, no claim/liberty analysis.
 3. **Questions to explore:** in `natural-rights` and each of the four argument bubbles.
+4. **Statute:** the *Peaceful Assembly Act 1992* (Qld). Its relevant elements go in a short, neutral "Protest and the law in Queensland" part of `authority-civil-disobedience`.
+5. **Competing rights in a pluralistic society** sits in `harm-principle`; UDHR, Rights of the Child, bills of rights, AI personhood and non-human rights in `natural-rights`.
+6. **Entry list approved** as proposed (10 entries, clockwise order above). Tracker rows merged: `moral-right`, `legal-right` → `moral-legal-rights`; `positive-right`, `negative-right` → `positive-negative-rights`; `obligation` → `duty-obligation`; `authority`, `civil-disobedience` → `authority-civil-disobedience`; `property`, `labour-theory-of-property` → `social-contract-locke`; `non-human-rights` → `natural-rights`. Link in approved `right` repointed from `moral-right` to `moral-legal-rights`.
+7. **Shared Unit 4 terms written once here.** Section 14's `rights` row removed (Section 14 links to `moral-legal-rights`); human nature, duty, obligation and authority already had a single row each, in Section 13.
+
+**Sourcing order:** PD primary texts (Hobbes, Locke, Mill, Thoreau, *Crito*, Bentham, Hume, Stephen) → statute and human-rights documents → in-copyright and reference works (Rawls from John's PDF, King, Singer, Stone, Honoré, Nozick, SEP) → thinker dates. Drafting order = tracker order.
