@@ -127,3 +127,19 @@ In-copyright works: short quotations only, each discussed in the entry. Referenc
 > Tully (1993) and Barbara Arneil (1996) point out that Locke was interested in and involved in the affairs of the American colonies and that Locke’s theory of labor led to the convenient conclusion that the labor of Native Americans generated property rights only over the animals they caught, not the land on which they hunted which Locke regarded as vacant and available for the taking. David Armitage (2004) even argues that there is evidence that Locke was actively involved in revising the Fundamental Constitutions of Carolina at the same time he was drafting the chapter on property for the Second Treatise. Mark Goldie (1983), however, cautions that we should not miss the fact that political events in England were still Locke’s primary focus in writing the Second Treatise.
 
 > On the other end of the spectrum, more scholars have adopted the view of Dunn (1969), Tully (1980), and Ashcraft (1986) that it is natural law, not natural rights, that is primary.
+
+## SEP, "Mill's Moral and Political Philosophy" (Brink) — for `harm-principle`
+
+- David Brink, "Mill's Moral and Political Philosophy", *Stanford Encyclopedia of Philosophy*, https://plato.stanford.edu/entries/mill-moral-political/ — "First published Tue Oct 9, 2007; substantive revision Sun Oct 4, 2026"; "Copyright © 2026 by David Brink". Copied in the built-in browser, 17 Dec 2026. EXACT. Brink's paragraph locators for *On Liberty* (e.g. IV 3, IV 8) match the count in `mill-on-liberty.md`.
+
+> Later, Mill distinguishes between genuine harm and mere offense. In order to satisfy the harm principle, an action must violate or risk violation of those important interests of others in which they have a right (I 12; III 1; IV 3, 10; IV 12; V 5).
+
+> These distinctions allow Mill to defend a categorical approach to liberal rights. To decide whether an individual’s liberty ought to be protected, we must ascertain to which category the potential restriction of liberty belongs: offense, moralism, paternalism, and harm prevention.
+
+> This means that the harm principle is not in fact Mill’s only principle, because we cannot decide whether regulations that would prevent harm should be adopted without appealing to the principle of utility. But even if harm prevention is not sufficient to justify restricting liberty, Mill does appear to claim that it is necessary.
+
+> But, as Mill himself concedes, very little conduct is purely self-regarding (IV 8). Some other-regarding conduct causes mere offense, not genuine harm (IV 3; IV 12). So Mill cannot equate harmful behavior and other-regarding behavior and cannot think that all other-regarding behavior may be regulated.
+
+> Second, even the exercise of basic liberties is limited by the harm principle, which justifies restricting liberty to prevent harm to others. Even expressive liberties can be restricted when their exercise poses a “clear and present danger” to others.
+
+> But Mill does not in fact accept a blanket prohibition on paternalism. He allows paternalistic restrictions on selling oneself into slavery (V 11).
