@@ -4,7 +4,7 @@ title: Justice, equity and fairness
 type: term
 units: [4]
 section: political-philosophy
-status: drafted
+status: approved
 related: [formal-substantive-equality, veil-of-ignorance, social-liberalism, libertarianism, socialism, utilitarianism, moral-legal-rights]
 sources: [sep-equality, sep-justice-distributive, sep-marx, rawls-tj, thinker-dates-pp]
 ---

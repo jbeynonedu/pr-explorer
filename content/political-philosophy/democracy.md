@@ -4,7 +4,7 @@ title: Democracy
 type: term
 units: [4]
 section: political-philosophy
-status: drafted
+status: approved
 related: [authority-civil-disobedience, formal-substantive-equality, positive-negative-freedom, harm-principle, anarchism, socialism, social-liberalism, hidden-premise]
 sources: [sep-democracy, plato-republic, mill-representative-government, mill-on-liberty, bakunin-god-and-the-state, marx-engels-manifesto, aec-compulsory-voting, thinker-dates-pp]
 ---
@@ -38,7 +38,7 @@ Plato (429?–347 BCE) argued in the *Republic* that ruling well requires knowle
 >
 > — Plato, *Republic*, Book V, tr. Benjamin Jowett
 
-On Christiano and Bajaj's summary, Plato holds that democracy "tends to undermine the expertise necessary to the proper governance of societies", so the state should be ruled by philosopher-kings. This is the "Platonic aristocracy" (rule by the best) named in the syllabus. In standard form:
+On Christiano and Bajaj's summary, Plato holds that democracy "tends to undermine the expertise necessary to the proper governance of societies", so the state should be ruled by philosopher-kings. This is the "Platonic aristocracy" (rule by the best). In standard form:
 
 ```sf
 1. A state should be ruled only by those who know how to rule well.

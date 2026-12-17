@@ -4,7 +4,7 @@ title: Socialism
 type: theory
 units: [4]
 section: political-philosophy
-status: drafted
+status: approved
 related: [human-nature, formal-substantive-equality, justice-equity-fairness, positive-negative-freedom, social-liberalism, libertarianism, anarchism, democracy, hidden-premise]
 sources: [owen-new-view-of-society, marx-engels-manifesto, marx-preface-1859, engels-socialism-utopian-scientific, sep-socialism, sep-marx, sep-anarchism, bakunin-god-and-the-state, thinker-dates-pp]
 ---
@@ -138,12 +138,6 @@ Mikhail Bakunin (1814–1876) shared the aim of ending class rule but held that 
 Gilabert and O'Neill note that history "has not moved smoothly in the direction many socialists predicted": no large, unified working class has taken power and built a socialist economy as expected.
 
 *Reply:* Socialists today often present socialism as a set of values and institutional proposals rather than as a historical prediction (Gilabert and O'Neill).
-
-## 6. Owen was utopian (Marx and Engels)
-
-Marx and Engels argued that appeals to the goodwill of the powerful ignore class interests.
-
-*Reply:* Owen's defenders can point to what he achieved: Engels credits him with forcing through "the first law limiting the hours of labor of women and children in factories".
 
 <!-- tab: Evaluating it -->
 ## How to evaluate socialism

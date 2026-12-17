@@ -4,7 +4,7 @@ title: Libertarianism
 type: theory
 units: [4]
 section: political-philosophy
-status: drafted
+status: approved
 related: [social-contract-locke, natural-rights, positive-negative-freedom, positive-negative-rights, justice-equity-fairness, formal-substantive-equality, social-liberalism, anarchism, socialism, veil-of-ignorance, hidden-premise]
 sources: [locke-second-treatise, sep-libertarianism, sep-nozick, sep-justice-distributive, sep-equality, rothbard-new-liberty, rawls-tj, thinker-dates-pp]
 ---
@@ -42,7 +42,7 @@ Whatever a person "hath mixed his labour with" becomes their property, "at least
 
 ## Nozick: rights, entitlement and the minimal state
 
-Nozick's *Anarchy, State, and Utopia* (1974) "opens with the famously bold claim that 'Individuals have rights, and there are things no person or group may do to them (without violating their rights)'" (Mack, SEP "Robert Nozick's Political Philosophy"). (Nozick's book is in copyright; quotations here are as quoted in the SEP.)
+Nozick's *Anarchy, State, and Utopia* (1974) "opens with the famously bold claim that 'Individuals have rights, and there are things no person or group may do to them (without violating their rights)'" (Mack, SEP "Robert Nozick's Political Philosophy").
 
 **Rights as side constraints.** Rights are not goals to be maximised but limits on what anyone may do to a person, even for a good end. Nozick grounds this in the separateness of persons: "The moral side constraints upon what we may do, I claim reflect the fact of our separate existences" (quoted in Mack). Using one person for others' benefit "does not sufficiently respect and take account of the fact that he is a separate person" (quoted in Mack).
 
@@ -95,16 +95,16 @@ C. The state may not impose redistributive taxation. (IC2, 5)
 
 **Where the weight falls.**
 
-- **Premise 2** (self-ownership extends to property) depends on a theory of just acquisition, which is where the Lockean proviso and its problems enter.
+- **Premise 2** (self-ownership extends to property) depends on a theory of just acquisition, which is where the Lockean proviso enters: once land is scarce, can anyone acquire it while leaving "enough, and as good" for others?
 - **Premise 4** assumes no consent has been given. Locke himself allowed tacit consent (see [social contract theory: Locke](social-contract-locke)).
 - **Premise 5** expresses Nozick's view of rights as side constraints: even a good goal, such as helping the poor, cannot justify crossing them.
 
 <!-- tab: Objections and replies -->
-## 1. The proviso cannot be met
+## 1. Freedom needs more than non-interference (positive freedom)
 
-Once land is scarce, how can anyone acquire it while leaving "enough, and as good" for others? Nozick weakens the proviso: appropriation is unjust only "if the position of others no longer at liberty to use the thing is thereby worsened" (quoted in Lamont and Favor). Critics find this "unacceptably weak": on G. A. Cohen's example, someone could acquire a beach and charge a dollar for entry, provided they compensate users with a service they value, even though the users "would have been even better off" had someone else acquired it more cheaply (Lamont and Favor).
+Libertarians define freedom negatively, as the absence of coercion. Social liberals such as T. H. Green (1836–1882) reply that "the mere removal of compulsion, the mere enabling a man to do as he likes, is in itself no contribution to true freedom"; freedom is "a positive power or capacity of doing or enjoying something worth doing or enjoying" ("Liberal Legislation and Freedom of Contract", 1881). On this view, a person with no money, education or health is not made free by being left alone, and taxes that fund schools and hospitals can increase freedom overall (see [positive and negative freedom](positive-negative-freedom)).
 
-*Reply:* Libertarians disagree among themselves here. Some accept no proviso at all; others read it as a guarantee of an "adequate share of natural resources" (van der Vossen and Christmas).
+*Reply:* Libertarians answer that this changes the subject: lacking the means to do something is not the same as being prevented by others, and calling it "unfreedom" risks justifying coercion in freedom's name. Berlin warned that positive conceptions of liberty carry "a danger of authoritarianism" (as summarised by Carter and Huseynli, SEP "Positive and Negative Liberty"). Some theorists of negative liberty, however, argue that lacking money does limit negative freedom, because others will stop you if you take what you cannot pay for (Carter and Huseynli).
 
 ## 2. Talents are a matter of luck (social liberals)
 
@@ -161,5 +161,7 @@ Murray Rothbard (1926–1995) argued that every state, however limited, is an ag
 - Mack, E., "Robert Nozick's Political Philosophy", *Stanford Encyclopedia of Philosophy* (rev. 3 Jun 2026), §§1–5.
 - van der Vossen, B. and Christmas, B., "Libertarianism", *Stanford Encyclopedia of Philosophy* (rev. 7 Aug 2023), §§1–5.
 - Lamont, J. and Favor, C., "Distributive Justice", *Stanford Encyclopedia of Philosophy* (rev. 26 Sep 2017), §7.
+- Green, T. H., "Liberal Legislation and Freedom of Contract" (1881), in *Works of T. H. Green*, ed. R. L. Nettleship, vol. III (1888), pp. 370–376; text from A. Bullock and M. Shock (eds), *The Liberal Tradition*, Mises Institute online edition.
+- Carter, I. and Huseynli, I., "Positive and Negative Liberty", *Stanford Encyclopedia of Philosophy* (rev. 28 Jun 2026).
 - Gosepath, S., "Equality", *Stanford Encyclopedia of Philosophy* (rev. 26 Apr 2021), §3.2.
 - Rothbard, M. N., *For a New Liberty*, rev. edn (1978), Mises Institute online edition.

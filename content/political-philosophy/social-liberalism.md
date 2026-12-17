@@ -4,7 +4,7 @@ title: Social liberalism
 type: theory
 units: [4]
 section: political-philosophy
-status: drafted
+status: approved
 related: [veil-of-ignorance, positive-negative-freedom, formal-substantive-equality, justice-equity-fairness, libertarianism, socialism, harm-principle, liberal-feminism, hidden-premise]
 sources: [green-liberal-legislation, green-political-obligation, sep-green, sep-liberty, rawls-tj, sep-equality, sep-justice-distributive, sep-nozick, sep-socialism, thinker-dates-pp]
 ---
@@ -46,6 +46,18 @@ Rawls's *A Theory of Justice* (1971; rev. edn 1999) asks what principles free an
 
 > FIRST PRINCIPLE Each person is to have an equal right to the most extensive total system of equal basic liberties compatible with a similar system of liberty for all.
 > SECOND PRINCIPLE Social and economic inequalities are to be arranged so that they are both: (a) to the greatest benefit of the least advantaged, consistent with the just savings principle, and (b) attached to offices and positions open to all under conditions of fair equality of opportunity.
+
+Leif Wenar's summary of the basic liberties protected by the first principle (SEP "John Rawls"):
+
+- liberty of conscience
+- freedom of association
+- freedom of speech
+- liberty of the person
+- the right to vote
+- the right to hold public office
+- the right to be treated in accordance with the rule of law
+
+Wenar's list ends "and so on": it gives the familiar examples, not a complete list.
 
 Part (a) is the **difference principle**. The first principle has priority: "infringements of the basic equal liberties protected by the first principle cannot be justified, or compensated for, by greater social and economic advantages" (p. 54).
 
@@ -114,10 +126,6 @@ Some socialists argue that private ownership of the means of production gives ow
 
 *Reply:* Social liberals reply that their first principle, and the priority of liberty, set limits that socialist proposals may breach.
 
-## 5. Is the common good really common?
-
-Brink asks whether there are "any genuinely noncompetitive goods", and suggests that the good of one person and the good of others "will overlap but not coincide perfectly". If so, Green's state will sometimes have to choose between people.
-
 <!-- tab: Evaluating it -->
 ## How to evaluate social liberalism
 
@@ -142,6 +150,7 @@ Brink asks whether there are "any genuinely noncompetitive goods", and suggests 
 - Green, T. H., "Liberal Legislation and Freedom of Contract" (1881), in *Works of T. H. Green*, ed. R. L. Nettleship, vol. III (1888), pp. 370–376; text from A. Bullock and M. Shock (eds), *The Liberal Tradition*, Mises Institute online edition.
 - Green, T. H., *Lectures on the Principles of Political Obligation*, in *Works*, vol. II, ed. Nettleship, §210 and heading G. Project Gutenberg #61889.
 - Brink, D., "Thomas Hill Green", *Stanford Encyclopedia of Philosophy* (rev. 28 Oct 2026), §§3.3, 4.
+- Wenar, L., "John Rawls", *Stanford Encyclopedia of Philosophy* (rev. 3 Sep 2025), §4.
 - Rawls, J., *A Theory of Justice*, rev. edn (Cambridge, MA: Harvard University Press, 1999), pp. 53–54, 266.
 - Gosepath, S., "Equality", *Stanford Encyclopedia of Philosophy* (rev. 26 Apr 2021), §3.
 - Lamont, J. and Favor, C., "Distributive Justice", *Stanford Encyclopedia of Philosophy* (rev. 26 Sep 2017), §3.
