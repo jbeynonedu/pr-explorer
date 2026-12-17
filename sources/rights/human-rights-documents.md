@@ -1,6 +1,6 @@
 # Human rights documents and non-human rights law — for `natural-rights` (and `moral-legal-rights`, `authority-civil-disobedience`)
 
-All copied from page text in the built-in browser, 17 Dec 2026. EXACT unless marked; whitespace normalised; non-breaking spaces converted to spaces. UDHR and Ecuador lines verified by script against the live pages; Te Awa Tupua lines to re-verify at Checked.
+All copied from page text in the built-in browser, 17 Dec 2026. EXACT unless marked; whitespace normalised; non-breaking spaces converted to spaces. UDHR, Ecuador and Te Awa Tupua lines verified by script against the live pages (Te Awa Tupua re-verified 17 Dec 2026).
 
 ## 1. Universal Declaration of Human Rights (1948)
 
