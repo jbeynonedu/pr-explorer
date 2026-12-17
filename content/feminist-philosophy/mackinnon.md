@@ -4,16 +4,16 @@ title: Catharine MacKinnon
 type: theory
 units: [3]
 section: feminist-philosophy
-status: checked
+status: approved
 related: [radical-feminism, feminist-philosophy, liberal-feminism, patriarchy, sex-gender, firestone, constructive-dilemma, valid, sound]
-sources: [mackinnon-1987, sep-feminist-power, sep-sex-markets, hudnut-1985, case-single-sex-spaces]
+sources: [mackinnon-1987, sep-feminist-power, case-single-sex-spaces]
 ---
 
 # Catharine MacKinnon
 
 **Catharine MacKinnon, an American legal scholar, argues that sex equality is not a question of sameness and difference but of power. The law's usual approach asks whether women are the same as men or different from them; either way, she argues, men are the measure. Her alternative, the *dominance approach*, asks whether a practice keeps women subordinate.** She is a leading figure of [radical feminism](radical-feminism) and of feminist legal theory; her book *Sexual Harassment of Working Women: A Case of Sex Discrimination* (1979) argued that sexual harassment is a form of sex discrimination.
 
-Quotations are from "Difference and Dominance: On Sex Discrimination", chapter 2 of *Feminism Unmodified* (1987). The essay has been reprinted elsewhere with some differences of wording.
+Quotations are from "Difference and Dominance: On Sex Discrimination", chapter 2 of *Feminism Unmodified* (1987).
 
 <!-- tab: Key ideas -->
 ## 1. The difference approach
@@ -47,7 +47,7 @@ MacKinnon's alternative:
 >
 > — *Feminism Unmodified*, p. 40
 
-On this view, difference does not come first and dominance after. Dominance comes first, and the social meaning of sex difference is built to sustain it: "if gender is an inequality first, constructed as a socially relevant differentiation in order to keep that inequality in place, then sex inequality questions are questions of systematic dominance" (p. 42). The dominance approach therefore focuses on abuses that happen almost only to women, such as rape and battery, and (as she characterises them) prostitution and pornography. Because these are done "almost uniquely to women", she argues, they have been "implicitly treated as a difference, the sex difference, when in fact it is the socially situated subjection of women" (p. 41).
+On this view, difference does not come first and dominance after. Dominance comes first, and the social meaning of sex difference is built to sustain it: "if gender is an inequality first, constructed as a socially relevant differentiation in order to keep that inequality in place, then sex inequality questions are questions of systematic dominance" (p. 42). The dominance approach therefore focuses on abuses that happen almost only to women, such as rape and battery. Because these are done "almost uniquely to women", she argues, they have been "implicitly treated as a difference, the sex difference, when in fact it is the socially situated subjection of women" (p. 41).
 
 <!-- tab: The argument -->
 ## A constructive dilemma
@@ -94,17 +94,7 @@ Intersectional critics argue that MacKinnon's model of power is too simple: a tw
 Critics, including Wendy Brown and Judith Butler, argue that MacKinnon's account denies women's political agency and presents them as helpless victims, especially in sexuality.
 *Reply:* MacKinnon's stated aim is the opposite: the dominance approach "proposes to expose that which women have had little choice but to be confined to, in order to change it" (p. 40). Whether her analysis leaves enough room for women's own choices is the point in dispute.
 
-## 3. Pornography and speech
-
-MacKinnon and the writer Andrea Dworkin (1946–2005) drafted civil-rights ordinances against pornography. The Minneapolis ordinance was vetoed by the city's mayor (1984); the Indianapolis version was held unconstitutional as a violation of freedom of speech (*American Booksellers Ass'n v. Hudnut*, 1984; affirmed on appeal, 1985). The ordinances would have allowed people harmed by pornography to bring civil claims against those who make and sell it. The other side of the debate:
-
-- **Free speech.** In *Hudnut*, affirmed by the US Supreme Court in 1986, Judge Easterbrook accepted that depictions of subordination tend to perpetuate subordination, but held that this "simply demonstrates the power of pornography as speech".
-- **Sex-positive feminism.** Feminists such as Carole Vance and Gayle Rubin argued that the anti-pornography position was repressive and denied women's sexual agency; the Feminist Anti-Censorship Task Force opposed the Indianapolis ordinance in *Hudnut*.
-- **Harm versus subordination.** Some philosophers argue that pornography can cause harm without itself constituting subordination.
-
-*Reply:* MacKinnon and Dworkin treat pornography as a practice of sex discrimination, not only as expression, so that the question is what it does, not just what it says. Whether it does what they claim is the empirical and legal core of the debate.
-
-## 4. Equality without a standard?
+## 3. Equality without a standard?
 
 Critics ask whether the dominance approach gives courts a usable test. MacKinnon accepts that it is not a formula: its task "is not to formulate abstract standards that will produce determinate outcomes in particular cases" (p. 40).
 *Reply:* she argues that its substantive question (does this practice subordinate women?) expresses "the reason equality law exists in the first place" (p. 40).
@@ -131,8 +121,5 @@ Critics ask whether the dominance approach gives courts a usable test. MacKinnon
 - MacKinnon, C. A., "Difference and Dominance: On Sex Discrimination", in *Feminism Unmodified: Discourses on Life and Law* (Cambridge, MA: Harvard University Press, 1987), ch. 2, pp. 32–45 (quotations pp. 32–34, 40–42).
 - Allen, A., "Feminist Perspectives on Power", *Stanford Encyclopedia of Philosophy* (rev. 28 Oct 2021), §3.2 (dyadic model; critics Brown and Butler; agency objection).
 - MacKinnon, C. A., *Sexual Harassment of Working Women: A Case of Sex Discrimination* (New Haven: Yale University Press, 1979).
-- Minneapolis ordinance and veto: MNopedia (Minnesota Historical Society), "Minneapolis Anti-pornography Ordinance".
 - Fawcett Society, "Sex and gender identity: finding a way forward" (28 February 2020).
-- *American Booksellers Ass'n, Inc. v. Hudnut*, 771 F.2d 323 (7th Cir. 1985), aff'd mem., 475 U.S. 1001 (1986).
-- Watson, L., "Feminist Perspectives on Sex Markets", *Stanford Encyclopedia of Philosophy* (2026), §1 (the pornography debate).
 - *Giggle for Girls Pty Ltd v Tickle* [2026] FCAFC 64.

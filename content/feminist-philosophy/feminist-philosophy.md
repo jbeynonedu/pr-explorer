@@ -4,8 +4,8 @@ title: Feminist philosophy
 type: term
 units: [3]
 section: feminist-philosophy
-status: checked
-related: [sex-gender, patriarchy, public-private, liberal-feminism, radical-feminism, de-beauvoir, butler, firestone, mackinnon, nussbaum, descriptive-normative, hasty-generalisation]
+status: approved
+related: [sex-gender, patriarchy, liberal-feminism, radical-feminism, de-beauvoir, butler, firestone, mackinnon, nussbaum, descriptive-normative, hasty-generalisation]
 sources: [hooks-2000, crenshaw-1989, sep-feminist-political-philosophy, sep-liberal-feminism, sep-feminist-power, sep-feminist-ethics, sep-feminism-gender, thinker-dates]
 ---
 
@@ -13,7 +13,7 @@ sources: [hooks-2000, crenshaw-1989, sep-feminist-political-philosophy, sep-libe
 
 **Feminist philosophy is philosophy that examines the subordination of women and asks how ideas about sex and gender shape our theories, institutions and knowledge.** It is not a single doctrine. It is a family of positions that agree women have been treated unjustly and disagree, sometimes sharply, about why, about what justice for women requires, and even about who counts as a woman.
 
-Start here. This entry gives the shared core and a map of the school; the other key terms give the concepts that the thinkers covered here rely on.
+Start here. This entry gives the shared core and a map of the school. The other key terms, read clockwise from the top, give the concepts that the thinkers rely on.
 
 ## Two kinds of core claim
 
@@ -33,16 +33,6 @@ The definition is deliberately broad: it leaves open what counts as sexism and h
 ## A brief history
 
 In the English-speaking world, a "first wave" of feminism is usually dated from the 1840s to the 1920s. It developed a language of equal rights and won women the vote, though its campaigns for political, educational and economic reform focused mainly on middle-class white women. A "second wave" from the 1960s drew on the civil rights movements and on consciousness-raising among women. Earlier writers such as Mary Wollstonecraft (1759–1797), author of *A Vindication of the Rights of Woman* (1792), are often treated as forerunners (see [liberal feminism](liberal-feminism)).
-
-## Reading this section
-
-The key terms, in order:
-
-1. **Feminist philosophy** (this entry).
-2. **[Sex and gender](sex-gender):** biological sex and the social roles, norms and identities associated with it, and the dispute over how the two relate. It also sets out the case this section applies, *Giggle v Tickle*.
-3. **[Patriarchy and oppression](patriarchy):** male dominance understood as a social system rather than as individual attitudes.
-4. **[The public/private distinction](public-private):** the line liberal theory draws between politics and the household, the claim that "the personal is political", and the feminist critique of the social contract.
-5. **[Liberal feminism](liberal-feminism)** and 6. **[Radical feminism](radical-feminism):** the two strands most of the thinkers below build on or argue against.
 
 ## Where the thinkers fit
 
@@ -71,7 +61,7 @@ Other strands include these two. The **ethics of care**, associated with Carol G
 - How far should law and policy be shaped by feminist philosophy when feminists themselves disagree?
 
 ## Related concepts
-[Sex and gender](sex-gender) · [Patriarchy and oppression](patriarchy) · [The public/private distinction](public-private) · [Liberal feminism](liberal-feminism) · [Radical feminism](radical-feminism) · [Simone de Beauvoir](de-beauvoir) · [Judith Butler](butler) · [Shulamith Firestone](firestone) · [Catharine MacKinnon](mackinnon) · [Martha Nussbaum](nussbaum) · [Descriptive and normative claims](descriptive-normative)
+[Sex and gender](sex-gender) · [Patriarchy and oppression](patriarchy) · [Liberal feminism](liberal-feminism) · [Radical feminism](radical-feminism) · [Simone de Beauvoir](de-beauvoir) · [Judith Butler](butler) · [Shulamith Firestone](firestone) · [Catharine MacKinnon](mackinnon) · [Martha Nussbaum](nussbaum) · [Descriptive and normative claims](descriptive-normative)
 
 ## Sources
 - hooks, b., *Feminism Is for Everybody: Passionate Politics* (Cambridge, MA: South End Press, 2000), ch. 1.

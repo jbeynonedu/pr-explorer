@@ -4,8 +4,8 @@ title: Patriarchy and oppression
 type: term
 units: [3]
 section: feminist-philosophy
-status: checked
-related: [feminist-philosophy, radical-feminism, firestone, mackinnon, public-private, sex-gender]
+status: approved
+related: [feminist-philosophy, radical-feminism, firestone, mackinnon, sex-gender]
 sources: [frye-1983, sep-feminist-power, hooks-2000, pateman-1988]
 ---
 
@@ -34,7 +34,7 @@ In other words, each wire on its own (a dress code, a pay gap, an expectation ab
 - Equity feminists, who call themselves feminists in a classical-liberal sense, attribute remaining differences in outcomes between women and men mainly to women's own preferences rather than to a system of male power. Whether the concept of patriarchy explains the evidence is a question each use of it has to answer.
 
 ## Related concepts
-[Feminist philosophy](feminist-philosophy) · [Radical feminism](radical-feminism) · [Shulamith Firestone](firestone) · [Catharine MacKinnon](mackinnon) · [The public/private distinction](public-private) · [Sex and gender](sex-gender)
+[Feminist philosophy](feminist-philosophy) · [Radical feminism](radical-feminism) · [Shulamith Firestone](firestone) · [Catharine MacKinnon](mackinnon) · [Sex and gender](sex-gender)
 
 ## Sources
 - Frye, M., "Oppression", in *The Politics of Reality: Essays in Feminist Theory* (Trumansburg, NY: Crossing Press, 1983), pp. 1–16; birdcage pp. 4–5.

@@ -4,8 +4,8 @@ title: Liberal feminism
 type: term
 units: [3]
 section: feminist-philosophy
-status: checked
-related: [feminist-philosophy, nussbaum, mackinnon, radical-feminism, public-private, kantian-ethics, utilitarianism, modus-ponens, valid]
+status: approved
+related: [feminist-philosophy, nussbaum, mackinnon, radical-feminism, kantian-ethics, utilitarianism, modus-ponens, valid]
 sources: [sep-liberal-feminism, mill-1869, taylor-mill-1851, wollstonecraft-1792, sep-wollstonecraft, okin-1989, nussbaum-1999, mackinnon-1987, thinker-dates]
 ---
 
@@ -53,14 +53,14 @@ In other words: we cannot tell what women are capable of by observing women whos
 ## Liberal feminism today
 
 - **Classical-liberal feminists**, some of whom are called *equity feminists*, see themselves as heirs to Wollstonecraft and the Mills. They hold that feminism's political task is to secure women's rights against coercion, that in countries such as the United States this task has largely been achieved, and that remaining differences in outcomes are mainly due to women's own choices.
-- **Egalitarian-liberal feminists** argue that equal rights on paper are not enough: women's autonomy depends on social conditions, which the state should help secure. Susan Moller Okin (1946–2004) argued that justice must reach into the family (see [the public/private distinction](public-private)). [Martha Nussbaum](nussbaum) argues that justice should be measured by what each person is actually able to do and to be, treating each person as an end, "rather than as a means to the ends of others" (*Sex and Social Justice*, 1999, p. 10).
+- **Egalitarian-liberal feminists** argue that equal rights on paper are not enough: women's autonomy depends on social conditions, which the state should help secure. Susan Moller Okin (1946–2004) argued that the family must be just "if we are to have a just society" (*Justice, Gender, and the Family*, 1989, p. 14). She criticised the most influential liberal theory of justice, that of John Rawls (1921–2002), for leaving the family out: "since those in the original position are the heads or representatives of families, they are not in a position to determine questions of justice within families" (p. 94). [Martha Nussbaum](nussbaum) argues that justice should be measured by what each person is actually able to do and to be, treating each person as an end, "rather than as a means to the ends of others" (*Sex and Social Justice*, 1999, p. 10).
 
 Some egalitarian-liberal feminists, Nussbaum among them, draw on [Kantian ethics](kantian-ethics) and its idea of persons as ends. Mill, by contrast, was a utilitarian (see [utilitarianism](utilitarianism)).
 
 ## Criticisms
 
 - **Equality on male terms.** Radical feminists argue that liberal equality measures women against men. Catharine MacKinnon writes that under the "sameness" standard, "women are measured according to our correspondence with man, our equality judged by our proximity to his measure" (*Feminism Unmodified*, 1987, p. 34). See [radical feminism](radical-feminism) and [MacKinnon](mackinnon).
-- **Neglect of dependency and care.** Care ethicists such as Virginia Held and Eva Feder Kittay argue that liberalism pictures people as independent, self-sufficient adults, and neglects the dependency of children, the sick and the old, and the care work, mostly done by women, that meets it. Okin's work offers a reply: liberal principles, properly applied, require justice in the family, including "the facilitation and encouragement of equally shared parenting" (*Justice, Gender, and the Family*, 1989, p. 175).
+- **Neglect of dependency and care.** Care ethicists such as Virginia Held and Eva Feder Kittay argue that liberalism pictures people as independent, self-sufficient adults, and neglects the dependency of children, the sick and the old, and the care work, mostly done by women, that meets it. Okin's work offers a reply: liberal principles, properly applied, require justice in the family, including "the facilitation and encouragement of equally shared parenting" (p. 175).
 - **Against equity feminism.** Egalitarian feminists argue that the classical-liberal view underestimates continuing sex discrimination, and that treating men and women identically can disadvantage women whose situations differ.
 
 ## Questions to explore
@@ -69,7 +69,7 @@ Some egalitarian-liberal feminists, Nussbaum among them, draw on [Kantian ethics
 - How much of the observed difference between women and men is due to nature, and how much to upbringing and circumstance? Can that question be answered?
 
 ## Related concepts
-[Feminist philosophy](feminist-philosophy) · [Radical feminism](radical-feminism) · [Martha Nussbaum](nussbaum) · [Catharine MacKinnon](mackinnon) · [The public/private distinction](public-private) · [Kantian ethics](kantian-ethics) · [Utilitarianism](utilitarianism) · [Modus ponens](modus-ponens)
+[Feminist philosophy](feminist-philosophy) · [Radical feminism](radical-feminism) · [Martha Nussbaum](nussbaum) · [Catharine MacKinnon](mackinnon) · [Kantian ethics](kantian-ethics) · [Utilitarianism](utilitarianism) · [Modus ponens](modus-ponens)
 
 ## Sources
 - Baehr, A. R., "Liberal Feminism", *Stanford Encyclopedia of Philosophy* (rev. 31 Dec 2020) (egalitarian and classical versions; equity feminism; critics).
@@ -77,6 +77,6 @@ Some egalitarian-liberal feminists, Nussbaum among them, draw on [Kantian ethics
 - Tomaselli, S., "Mary Wollstonecraft", *Stanford Encyclopedia of Philosophy* (rev. 22 Feb 2025) (dates; Rousseau's *Emile*).
 - Mill, J. S., *The Subjection of Women* (1869), ch. I (Standard Ebooks).
 - Taylor Mill, H., "Enfranchisement of Women", *Westminster and Foreign Quarterly Review* 55 (July 1851): 289–311 (Project Gutenberg #73404; wording checked against the utilitarianism.net transcription).
-- Okin, S. M., *Justice, Gender, and the Family* (New York: Basic Books, 1989), p. 175.
+- Okin, S. M., *Justice, Gender, and the Family* (New York: Basic Books, 1989), pp. 14, 94, 175.
 - Nussbaum, M. C., *Sex and Social Justice* (New York: Oxford University Press, 1999), p. 10.
 - MacKinnon, C. A., *Feminism Unmodified* (Cambridge, MA: Harvard University Press, 1987), p. 34.

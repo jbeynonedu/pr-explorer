@@ -4,8 +4,8 @@ title: Shulamith Firestone
 type: theory
 units: [3]
 section: feminist-philosophy
-status: checked
-related: [radical-feminism, feminist-philosophy, patriarchy, sex-gender, public-private, analogy, faulty-analogy, strong-weak, mackinnon]
+status: approved
+related: [radical-feminism, feminist-philosophy, patriarchy, sex-gender, analogy, faulty-analogy, strong-weak, mackinnon]
 sources: [firestone-1970, hanisch-1969, case-single-sex-spaces, thinker-dates]
 ---
 
@@ -99,7 +99,7 @@ One objection is that the vision of ending the biological family and the sex dis
 
 <!-- tabs-end -->
 ## Related concepts
-[Radical feminism](radical-feminism) · [Feminist philosophy](feminist-philosophy) · [Patriarchy and oppression](patriarchy) · [Sex and gender](sex-gender) · [The public/private distinction](public-private) · [Argument by analogy](analogy) · [Faulty analogy](faulty-analogy) · [Strong and weak arguments](strong-weak) · [Catharine MacKinnon](mackinnon)
+[Radical feminism](radical-feminism) · [Feminist philosophy](feminist-philosophy) · [Patriarchy and oppression](patriarchy) · [Sex and gender](sex-gender) · [Argument by analogy](analogy) · [Faulty analogy](faulty-analogy) · [Strong and weak arguments](strong-weak) · [Catharine MacKinnon](mackinnon)
 
 ## Sources
 - Firestone, S., *The Dialectic of Sex: The Case for Feminist Revolution* (New York: William Morrow, 1970), ch. 1. Quoted from the transcription of ch. 1 at marxists.org (London: Women's Press, 1979 edition), compared with the 1970 edition, pp. 8–11.

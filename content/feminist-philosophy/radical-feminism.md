@@ -4,9 +4,9 @@ title: Radical feminism
 type: term
 units: [3]
 section: feminist-philosophy
-status: checked
-related: [feminist-philosophy, patriarchy, firestone, mackinnon, public-private, liberal-feminism, sex-gender, nussbaum, modus-ponens, valid, sound, hasty-generalisation]
-sources: [sep-feminist-power, sep-feminist-political-philosophy, firestone-1970, mackinnon-1987, britannica-millett, thinker-dates]
+status: approved
+related: [feminist-philosophy, patriarchy, firestone, mackinnon, liberal-feminism, sex-gender, nussbaum, modus-ponens, valid, sound, hasty-generalisation]
+sources: [hanisch-1969, sep-feminist-power, sep-feminist-political-philosophy, firestone-1970, mackinnon-1987, britannica-millett, thinker-dates]
 ---
 
 # Radical feminism
@@ -20,7 +20,7 @@ Radical feminism emerged from the women's liberation movement of the late 1960s 
 Where many [liberal feminists](liberal-feminism) focus on unequal rights and unfair barriers, radical feminism sees a system of power ([patriarchy](patriarchy)). Three ideas are central:
 
 - **Sex as a class.** Women's subordination is a relation between groups, not a set of individual misfortunes. Firestone speaks of "sexual classes", by analogy with Marx's economic classes.
-- **The personal is political.** Power operates in the home, in relationships and in sexuality, not only in public institutions (see [the public/private distinction](public-private)). Millett's *Sexual Politics* extended the idea of politics to all power-structured relationships, including those between the sexes.
+- **The personal is political.** Power operates in the home, in relationships and in sexuality, not only in public institutions. The activist Carol Hanisch wrote that "One of the first things we discover in these groups is that personal problems are political problems" (in a paper written in 1969 and published in 1970 under the title "The Personal Is Political"). Millett's *Sexual Politics* extended the idea of politics to all power-structured relationships, including those between the sexes.
 - **Gender as an effect of domination.** For MacKinnon, the difference between the sexes is not a neutral fact on which inequality is later built; the social meaning of that difference is itself produced by dominance. She names her view: "I call this the dominance approach, and it is the ground I have been standing on in criticizing mainstream law" (*Feminism Unmodified*, 1987, p. 40).
 
 ## The core argument
@@ -52,10 +52,6 @@ Firestone traced the first division of labour to reproduction: before birth cont
 
 MacKinnon argues that both of the law's standard routes to sex equality, being treated the same as men or being treated differently, take men as the measure. Sex inequality questions, she argues, "are questions of systematic dominance" (p. 42), so the law should ask whether a practice keeps women subordinate. See [MacKinnon](mackinnon).
 
-## The pornography debate
-
-The most public application of radical feminism concerned pornography. MacKinnon and the writer Andrea Dworkin (1946–2005) argued that pornography is not merely offensive but a practice of sex discrimination, and drafted civil-rights ordinances allowing people harmed by it to bring civil claims against those who make and sell it. Critics replied on grounds of free speech, and sex-positive feminists argued that the position denied women's sexual agency. The debate is set out in [MacKinnon](mackinnon).
-
 ## Criticisms
 
 **Universalising women's experience.** Intersectional critics argue that radical feminism generalised from some women's experience, treating sex as the most basic oppression when for many women race and class are inseparable from it (see [feminist philosophy](feminist-philosophy)). In effect, the charge is one of [hasty generalisation](hasty-generalisation).
@@ -72,12 +68,13 @@ The most public application of radical feminism concerned pornography. MacKinnon
 - If choices are made under unequal conditions, how far should they be respected?
 
 ## Related concepts
-[Feminist philosophy](feminist-philosophy) · [Patriarchy and oppression](patriarchy) · [Shulamith Firestone](firestone) · [Catharine MacKinnon](mackinnon) · [The public/private distinction](public-private) · [Liberal feminism](liberal-feminism) · [Sex and gender](sex-gender) · [Modus ponens](modus-ponens) · [Hasty generalisation](hasty-generalisation)
+[Feminist philosophy](feminist-philosophy) · [Patriarchy and oppression](patriarchy) · [Shulamith Firestone](firestone) · [Catharine MacKinnon](mackinnon) · [Liberal feminism](liberal-feminism) · [Sex and gender](sex-gender) · [Modus ponens](modus-ponens) · [Hasty generalisation](hasty-generalisation)
 
 ## Sources
 - Allen, A., "Feminist Perspectives on Power", *Stanford Encyclopedia of Philosophy* (rev. 28 Oct 2021), §3.2 (radical feminism; MacKinnon).
 - Howard, K. B., "Feminist Political Philosophy", *Stanford Encyclopedia of Philosophy* (rev. 15 Dec 2023), §2.2.
 - Firestone, S., *The Dialectic of Sex: The Case for Feminist Revolution* (1970), ch. 1.
+- Hanisch, C., "The Personal Is Political" (February 1969; published in *Notes from the Second Year: Women's Liberation*, 1970).
 - MacKinnon, C. A., *Feminism Unmodified* (Cambridge, MA: Harvard University Press, 1987), ch. 2, pp. 32–45.
 - MacKinnon, C. A., *Sexual Harassment of Working Women: A Case of Sex Discrimination* (New Haven: Yale University Press, 1979).
 - *Encyclopaedia Britannica*, "Kate Millett" (*Sexual Politics*, 1970).

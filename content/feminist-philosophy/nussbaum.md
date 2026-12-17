@@ -4,7 +4,7 @@ title: Martha Nussbaum
 type: theory
 units: [3]
 section: feminist-philosophy
-status: checked
+status: approved
 related: [liberal-feminism, feminist-philosophy, butler, flourishing, kantian-ethics, utilitarianism, relativism, modus-ponens, valid, sound]
 sources: [nussbaum-1999, nussbaum-1999b, nussbaum-ilr-1999, sep-liberal-feminism, sep-capability-approach, case-single-sex-spaces]
 ---
@@ -36,7 +36,22 @@ Why not simply ask women what they want? Because preferences adjust to circumsta
 
 ## 4. Universal capabilities
 
-Nussbaum proposes a list of central human capabilities. Politics, she argues, should get "as many people as possible into a state of capability to function" (p. 42), and "moving all citizens above a basic threshold of capability should be taken as a central social goal" (p. 43). The capabilities include life, bodily health, bodily integrity, the use of the senses, imagination and thought, emotions, practical reason, affiliation, and control over one's environment. For example:
+Nussbaum proposes a list of central human capabilities. Politics, she argues, should get "as many people as possible into a state of capability to function" (p. 42), and "moving all citizens above a basic threshold of capability should be taken as a central social goal" (p. 43). Her list has ten items (pp. 41–42). The names are hers; the summaries are paraphrased.
+
+| Capability | In brief |
+| --- | --- |
+| 1. Life | Living a human life of normal length, not dying prematurely. |
+| 2. Bodily health and integrity | Good health, including reproductive health; adequate nourishment and shelter. |
+| 3. Bodily integrity | Moving freely; security against violent assault, including sexual assault and domestic violence; choice in matters of reproduction. |
+| 4. Senses, imagination, thought | Using the senses, imagining, thinking and reasoning, informed by an adequate education; freedom of expression and of religious exercise. |
+| 5. Emotions | Attachments to people and things; love, grief, gratitude and justified anger, without being blighted by fear or anxiety. |
+| 6. Practical reason | Forming a conception of the good and reflecting critically on the planning of one's own life. |
+| 7. Affiliation | Living with and for others, with concern for them; the social bases of self-respect; being treated as a person of equal worth. |
+| 8. Other species | Living with concern for animals, plants and the world of nature. |
+| 9. Play | Laughing, playing, enjoying recreation. |
+| 10. Control over one's environment | Political: taking part effectively in the political choices that govern one's life. Material: holding property and seeking work on an equal basis with others. |
+
+Nussbaum holds that "a life that lacks any one of these capabilities, no matter what else it has, will fall short of being a good human life" (p. 42). Item 3, for example, reads in part:
 
 > Bodily integrity. Being able to move freely from place to place; being able to be secure against violent assault, including sexual assault, marital rape, and domestic violence [...]
 >

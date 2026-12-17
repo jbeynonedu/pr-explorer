@@ -4,8 +4,8 @@ title: Simone de Beauvoir
 type: theory
 units: [3]
 section: feminist-philosophy
-status: checked
-related: [feminist-philosophy, sex-gender, butler, free-will, public-private, patriarchy, liberal-feminism, modus-ponens, valid, sound]
+status: approved
+related: [feminist-philosophy, sex-gender, butler, free-will, patriarchy, liberal-feminism, modus-ponens, valid, sound]
 sources: [beauvoir-parshley, sep-beauvoir, sep-feminism-gender, butler-1999, stock-2021, case-single-sex-spaces]
 ---
 
@@ -40,7 +40,7 @@ Beauvoir did not deny biology; the first chapter of *The Second Sex*, "The Data 
 
 ## 4. Immanence and transcendence
 
-In existentialist terms, *transcendence* is the free activity of going beyond what is given: pursuing projects, creating, shaping the world. *Immanence* is being confined to what is given, repeating tasks that maintain life rather than change it. Beauvoir argued that women have been confined to immanence: men "propose to stabilise her as object and to doom her to immanence". This links her analysis to the critique of the [public/private distinction](public-private).
+In existentialist terms, *transcendence* is the free activity of going beyond what is given: pursuing projects, creating, shaping the world. *Immanence* is being confined to what is given, repeating tasks that maintain life rather than change it. Beauvoir argued that women have been confined to immanence: men "propose to stabilise her as object and to doom her to immanence".
 
 <!-- tab: The argument -->
 ## Standard form
@@ -109,7 +109,7 @@ Judith Butler, building on Beauvoir, notes that for her "it is [...] never possi
 
 <!-- tabs-end -->
 ## Related concepts
-[Feminist philosophy](feminist-philosophy) · [Sex and gender](sex-gender) · [Judith Butler](butler) · [Free will](free-will) · [The public/private distinction](public-private) · [Patriarchy and oppression](patriarchy) · [Modus ponens](modus-ponens)
+[Feminist philosophy](feminist-philosophy) · [Sex and gender](sex-gender) · [Judith Butler](butler) · [Free will](free-will) · [Patriarchy and oppression](patriarchy) · [Modus ponens](modus-ponens)
 
 ## Sources
 - de Beauvoir, S., *The Second Sex* (1949), trans. and ed. H. M. Parshley (London: Jonathan Cape, 1953): Introduction; Book One, ch. 1 "The Data of Biology"; Book Two, Part IV, ch. 1 "Childhood" (p. 273). Introduction quoted from the transcription at marxists.org; other passages from reproductions listed in the source pack.
