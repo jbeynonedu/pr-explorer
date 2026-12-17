@@ -4,7 +4,7 @@ title: Searle's Chinese room argument
 type: argument
 units: [2]
 section: philosophy-of-mind
-status: checked
+status: approved
 related: [artificial-intelligence, mind, physicalism, dualism, modus-tollens, necessary-sufficient, begging-the-question, jackson-qualia, chalmers-zombie, descartes-dualism]
 sources: [searle-1980, searle-1990, sep-chinese-room, bender-koller-2020]
 ---
