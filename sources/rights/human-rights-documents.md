@@ -70,6 +70,18 @@ All copied from page text in the built-in browser, 17 Dec 2026. EXACT unless mar
 >
 > Nothing in this Declaration may be interpreted as implying for any State, group or person any right to engage in any activity or to perform any act aimed at the destruction of any of the rights and freedoms set forth herein.
 
+
+### Articles 5, 25(1), 26(1) (EXACT; list numbers supplied; fetched 17 Dec 2026, same page)
+> Article 5
+>
+> No one shall be subjected to torture or to cruel, inhuman or degrading treatment or punishment.
+>
+> Article 25
+> [1] Everyone has the right to a standard of living adequate for the health and well-being of himself and of his family, including food, clothing, housing and medical care and necessary social services, and the right to security in the event of unemployment, sickness, disability, widowhood, old age or other lack of livelihood in circumstances beyond his control.
+>
+> Article 26
+> [1] Everyone has the right to education. Education shall be free, at least in the elementary and fundamental stages. Elementary education shall be compulsory. Technical and professional education shall be made generally available and higher education shall be equally accessible to all on the basis of merit.
+
 ### To source at drafting
 - The UDHR's legal status (a General Assembly declaration, not a treaty): from a UN or other authoritative page before stating it. Not stated from memory.
 

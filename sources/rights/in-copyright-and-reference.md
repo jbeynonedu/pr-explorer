@@ -43,3 +43,36 @@ In-copyright works: short quotations only, each discussed in the entry. Referenc
 - Thinker dates (two sources each): Thoreau, King, Jowett, Bentham, Hume, Stephen, Nozick, Honoré, Stone, Hart; Plato (existing pack?). Hobbes, Locke, Rawls, Mill already sourced.
 - First publication of the *Second Treatise* (1689 vs 1690 imprint) and *On Liberty* (1859) from two sources.
 - Socrates/Crito Stephanus numbers for the Laws' speech.
+
+## SEP, "Rights" (Wenar) — for `positive-negative-rights`, `moral-legal-rights`, `natural-rights`
+
+- Leif Wenar, "Rights", *Stanford Encyclopedia of Philosophy*, https://plato.stanford.edu/entries/rights/ — "First published Mon Dec 19, 2005; substantive revision Sat Jun 7, 2025"; "Copyright © 2025 by Leif Wenar". Copied in the built-in browser, 17 Dec 2026. EXACT paragraphs.
+
+> A distinction between negative and positive rights is popular among some normative theorists, especially those with a bent toward libertarianism. The holder of a negative right is entitled to non-interference, while the holder of a positive right is entitled to provision of some good or service. A right against assault is a classic example of a negative right, while a right to welfare assistance is a prototypical positive right (Narveson 1988 [2001]).
+
+> It is sometimes said that negative rights are easier to satisfy than positive rights. Negative rights can be respected simply by each person refraining from interfering with each other, while it may be difficult or even impossible to fulfill everyone’s positive rights if the sum of people’s claims outstrips the resources available.
+
+> However, when it comes to the enforcement of rights, this difference disappears. Funding a legal system that enforces citizens’ negative rights against assault may require more resources than funding a welfare system that realizes citizens’ positive rights to assistance. As Holmes and Sunstein (1999: 43) put it, in the context of citizens’ rights to state enforcement, all rights are positive. Moreover, the point is often made that the moral urgency of securing positive rights may be just as great as the moral urgency of securing negative rights (Shue 1980 [1996]). Whatever is the justificatory basis for ascribing rights—autonomy, need, or something else—there might be just as strong a moral case for fulfilling a person’s right to adequate medical care as there is for protecting that person’s right not to be assaulted.
+
+> Some argue that certain purportedly pre-institutional or “natural” positive rights—such as a natural right to health care—cannot be genuine rights because they have no determinate duty-bearers and entail no determinate duties in the absence of institutions. For example, against whom do I have a claim to health care in the absence of institutionalized medical systems? And what could I justifiably claim in such a “state of nature”? By contrast, pre-institutional “natural” negative rights—such as a natural right not to be assaulted—still entail clear duties (of non-interference) for determinate duty-bearers even in the absence of institutions. This point, originally made by O’Neill (1996, 2005), has grounded a growing body of work on the nature and status of positive human rights, or as O’Neill calls them, human rights to goods and services. (Tomalty 2014).
+
+> Rights are subject to many criticisms. Some critics attack particular rights, for example arguing that there are no genuinely natural rights (Bentham 1796, Darby 2009) or no pre-institutional positive rights (O’Neill 1996), or no human rights (Geuss 2001), or few morally justifiable property rights (Cruft 2019), or that in postcolonial contexts human rights language is conceptually impoverished or distorting (Flikschuh 2011; Hope 2016). Some criticize liberalism’s racialized and gendered oppression and exclusion (Mills 2017; Schwartzman 2006), of which rights are one part.
+
+> A conservative version of the concern maintains that positive rights (e.g., to education or health care) focus attention on needy claimants while diverting attention away from the costs on those with duties to meet such claims (Cranston 1973).
+
+- Attributions usable in entries (with "according to the SEP entry"-style care: cite Wenar in Sources): Narveson (libertarian use of the distinction); Holmes and Sunstein 1999 ("all rights are positive", in the context of enforcement); Shue 1980 (urgency of positive rights); O'Neill 1996/2005 (no determinate duty-bearers for pre-institutional positive rights); Cranston 1973 (positive rights hide costs); Bentham 1796 (no natural rights).
+
+## SEP, "Authority" (Christiano) — for `authority-civil-disobedience`, `duty-obligation`
+
+- Tom Christiano, "Authority", *Stanford Encyclopedia of Philosophy*, https://plato.stanford.edu/entries/authority/ — "First published Fri Jul 2, 2004; substantive revision Tue Oct 7, 2025"; "Copyright © 2025 by Tom Christiano". Copied in the built-in browser, 17 Dec 2026. EXACT.
+- Contents (EXACT): 1. Clarifying the Idea of Political Authority and Related Notions (1.1 Three Concepts of Political Authority; 1.2 The Normative Character of Authoritative Directives); 2. Theories of the Conditions of Legitimate Political Authority (2.1 Consent Theory; 2.2 Tacit Consent; 2.3 Functionalist Theories; 2.4 Instrumentalist Justifications; 2.5 Reasonable Consensus Conceptions; 2.6 Democratic Conceptions; 2.7 Associative Obligations).
+
+> The basic question of political authority asks whether anyone has the right to impose such directives, and if so, under what conditions.
+
+> Some anarchist philosophers have thought that political authority is neither necessary nor sufficient for solving the social problems above.
+
+> Most contemporary political philosophers distinguish the non-normative, descriptive notion of de facto authority from the normative notion of authority, and they accord explanatory priority to the latter (Raz 1986: 25–28). On this view, to say that the state is a de facto authority is to say that the state maintains public order and it issues commands and makes rules that are generally obeyed by subjects because many of them (or some important subset of them such as state officials) think of it as having authority in the normative sense.
+
+> We can usefully distinguish theoretical authorities from practical authorities. A theoretical authority’s judgment (e.g., A’s doctor’s judgment about a medical diagnosis) is a reason to adopt the belief expressed by the judgment. By contrast, a practical authority issues directives that are reasons for action rather than belief.
+
+> [...] the following three commonly presupposed concepts: political authority as (1) the justified issuance and coercive enforcement of directives (the liberty to rule); (2) the normative power to impose duties, and (3) the right to rule.

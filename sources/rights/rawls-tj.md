@@ -51,9 +51,9 @@ p. 97:
 p. 98:
 > Now in contrast with obligations, it is characteristic of natural duties that they apply to us without regard to our voluntary acts.
 
-> Thus we have a natural duty not to be cruel, and a duty to help another, whether or not we have committed ourselves to these actions.
+> Thus we have a natural duty not to be cruel, and a duty to help another, whether or not we have committed ourselves to these actions. It is no defense or excuse to say that we have made no promise not to be cruel or vindictive, or to come to another’s aid.
 
-> The following are examples of natural duties: the duty of helping another when he is in need or jeopardy, provided that one can do so without excessive risk or loss to oneself; the duty not to harm or injure another; and the duty not to cause unnecessary suffering. The first of these duties, the duty of mutual aid, is a positive duty in that it is a duty to do something good for another; whereas the last two duties are negative in that they require us not to do something that is bad.
+> The following are examples of natural duties: the duty of helping another when he is in need or jeopardy, provided that one can do so without excessive risk or loss to oneself; the duty not to harm or injure another; and the duty not to cause unnecessary suffering. The first of these duties, the duty of mutual aid, is a positive duty in that it is a duty to do something good for another; whereas the last two duties are negative in that they require us not to do something that is bad. The distinction between positive and negative duties is intuitively clear in many cases, but often gives way.
 
 p. 99:
 > This duty requires us to support and to comply with just institutions that exist and apply to us.
@@ -71,3 +71,28 @@ p. 99:
 > Not only are many aspects of morality left aside, but no account is given of right conduct in regard to animals and the rest of nature.
 
 > Certainly it is wrong to be cruel to animals and the destruction of a whole species can be a great evil. The capacity for feelings of pleasure and pain and for the forms of life of which animals are capable clearly imposes duties of compassion and humanity in their case. I shall not attempt to explain these considered beliefs. They are outside the scope of the theory of justice, and it does not seem possible to extend the contract doctrine so as to include them in a natural way.
+
+## p. 322 (§55): fidelity to law (EXACT)
+> The law is broken, but fidelity to law is expressed by the public and nonviolent nature of the act, by the willingness to accept the legal consequences of one’s conduct.
+
+## pp. 326–328 (§57 The Justification of Civil Disobedience): three conditions (EXACT)
+p. 326 (first condition):
+> Now if one views such disobedience as a political act addressed to the sense of justice of the community, then it seems reasonable, other things equal, to limit it to instances of substantial and clear injustice, and preferably to those which obstruct the path to removing other injustices.
+
+p. 326 (status of the conditions):
+> Of course, the conditions enumerated should be taken as presumptions; no doubt there will be situations when they do not hold, and other arguments could be given for civil disobedience.
+
+p. 327 (second condition):
+> We may suppose that the normal appeals to the political majority have already been made in good faith and that they have failed. The legal means of redress have proved of no avail.
+
+> Since civil disobedience is a last resort, we should be sure that it is necessary.
+
+p. 328 (third condition, opening):
+> In certain circumstances the natural duty of justice may require a certain restraint.
+
+> If a certain minority is justified in engaging in civil disobedience, then any other minority in relevantly similar circumstances is likewise justified.
+
+(The third condition, continuing on pp. 328–329, concerns the risk that too many justified groups disobeying at once could cause serious disorder: summarise from the PDF if used; not yet copied.)
+
+## p. 326: civil disobedience and conscientious refusal (EXACT)
+> It should be noted that there is, of course, in actual situations no sharp distinction between civil disobedience and conscientious refusal.
