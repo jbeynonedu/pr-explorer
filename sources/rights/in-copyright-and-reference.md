@@ -108,3 +108,22 @@ In-copyright works: short quotations only, each discussed in the entry. Referenc
 > First, it is not a criticism of Locke since he clearly thinks that tacit consent only legitimates and obligates under conditions where there is a duly constituted authority.
 
 - Hume's own text ("Of the Original Contract", 1748, PD) not yet fetched: attribute the ship analogy "as summarised by Christiano" unless the PD text is fetched.
+
+## SEP, "Locke's Political Philosophy" (Tuckness) — for `social-contract-locke`
+
+- Alex Tuckness, "Locke's Political Philosophy", *Stanford Encyclopedia of Philosophy*, https://plato.stanford.edu/entries/locke-political/ — "First published Wed Nov 9, 2005; substantive revision Tue Oct 6, 2020"; "Copyright © 2020 by Alex Tuckness". Copied in the built-in browser, 17 Dec 2026. EXACT extracts (§4 Property and related sections).
+
+> Robert Nozick (1974) criticized this argument with his famous example of mixing tomato juice one rightfully owns with the sea. When we mix what we own with what we do not, why should we think we gain property instead of losing it? On Tully’s account, focus on the mixing metaphor misses Locke’s emphasis on what he calls the “workmanship model.” Locke believed that makers have property rights with respect to what they make just as God has property rights with respect to human beings because he is their maker.
+
+> Alan Ryan (1965) argued that since property for Locke includes life and liberty as well as estate (Two Treatises 2.87), even those without land could still be members of political society.
+
+> According to Tully, Locke realized that as soon as land became scarce, previous rights acquired by labor no longer held since “enough and as good” was no longer available for others. Once land became scarce, property could only be legitimated by the creation of political society.
+
+> Waldron (1988) claims that, contrary to Macpherson (1962), Tully (1980), and others, Locke did not recognize a sufficiency condition at all. He notes that, strictly speaking, Locke makes sufficiency a sufficient rather than necessary condition when he says that labor generates a title to property “at least where there is enough, and as good left in common for others” (Two Treatises 2.27).
+
+> He also joins the chorus of those who find Locke’s appeal to consent to the introduction of money inadequate to justify the very unequal property holdings that now exist.
+(Context: Simmons 1992.)
+
+> Tully (1993) and Barbara Arneil (1996) point out that Locke was interested in and involved in the affairs of the American colonies and that Locke’s theory of labor led to the convenient conclusion that the labor of Native Americans generated property rights only over the animals they caught, not the land on which they hunted which Locke regarded as vacant and available for the taking. David Armitage (2004) even argues that there is evidence that Locke was actively involved in revising the Fundamental Constitutions of Carolina at the same time he was drafting the chapter on property for the Second Treatise. Mark Goldie (1983), however, cautions that we should not miss the fact that political events in England were still Locke’s primary focus in writing the Second Treatise.
+
+> On the other end of the spectrum, more scholars have adopted the view of Dunn (1969), Tully (1980), and Ashcraft (1986) that it is natural law, not natural rights, that is primary.
