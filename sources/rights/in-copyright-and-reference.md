@@ -28,7 +28,7 @@ In-copyright works: short quotations only, each discussed in the entry. Referenc
 
 > On the most widely accepted account, civil disobedience is a public, non-violent and conscientious breach of law undertaken with the aim of bringing about a change in laws or government policies (Rawls 1999, 320). On this account, people who engage in civil disobedience operate at the boundary of fidelity to law, have general respect for their regime, and are willing to accept the legal consequences of their actions, as evidence of their fidelity to the rule of law.
 
-> In a public lecture that Thoreau gave twice in 1848, he justified his tax refusal as a way to withdraw cooperation with the government and he called on his fellow townspeople to do the same. Thoreau’s lecture, titled “The Rights and Duties of the Individual in relation to Government,” formed the basis of his 1849 essay, “Resistance to Civil Government.” In 1866, four years after Thoreau’s death, the essay was republished under the title “Civil Disobedience.”
+> Henry David Thoreau is widely credited with coining the term civil disobedience. For years, Thoreau refused to pay his state poll tax as a protest against the institution of slavery, the extermination of Native Americans, and the war against Mexico. When a Concord, Massachusetts, constable named Sam Staples asked Thoreau to pay his back taxes in 1846 and Thoreau refused, Staples escorted him to jail. In a public lecture that Thoreau gave twice in 1848, he justified his tax refusal as a way to withdraw cooperation with the government and he called on his fellow townspeople to do the same. Thoreau’s lecture, titled “The Rights and Duties of the Individual in relation to Government,” formed the basis of his 1849 essay, “Resistance to Civil Government.” In 1866, four years after Thoreau’s death, the essay was republished under the title “Civil Disobedience.”
 
 (This gives a second source for the 1849 date and title, and for Thoreau's death in 1862 by implication; still confirm the death year directly.)
 
@@ -134,7 +134,7 @@ In-copyright works: short quotations only, each discussed in the entry. Referenc
 
 > Later, Mill distinguishes between genuine harm and mere offense. In order to satisfy the harm principle, an action must violate or risk violation of those important interests of others in which they have a right (I 12; III 1; IV 3, 10; IV 12; V 5).
 
-> These distinctions allow Mill to defend a categorical approach to liberal rights. To decide whether an individual’s liberty ought to be protected, we must ascertain to which category the potential restriction of liberty belongs: offense, moralism, paternalism, and harm prevention.
+> These distinctions allow Mill to defend a categorical approach to liberal rights. To decide whether an individual’s liberty ought to be protected, we must ascertain to which category the potential restriction of liberty belongs: offense, moralism, paternalism, and harm prevention. Mill seems to permit or forbid restrictions on liberty by category, claiming that the only restrictions that are permissible involve harm prevention.
 
 > This means that the harm principle is not in fact Mill’s only principle, because we cannot decide whether regulations that would prevent harm should be adopted without appealing to the principle of utility. But even if harm prevention is not sufficient to justify restricting liberty, Mill does appear to claim that it is necessary.
 
@@ -142,7 +142,7 @@ In-copyright works: short quotations only, each discussed in the entry. Referenc
 
 > Second, even the exercise of basic liberties is limited by the harm principle, which justifies restricting liberty to prevent harm to others. Even expressive liberties can be restricted when their exercise poses a “clear and present danger” to others.
 
-> But Mill does not in fact accept a blanket prohibition on paternalism. He allows paternalistic restrictions on selling oneself into slavery (V 11).
+> The necessity claim that the harm principle makes is more robust if we interpret it as the basic liberties harm prevention principle. But, even so interpreted, the necessity claim is still false. For all versions of the harm principle insist that paternalism is an impermissible rationale for restriction. But Mill does not in fact accept a blanket prohibition on paternalism. He allows paternalistic restrictions on selling oneself into slavery (V 11).
 
 ## SEP, "Original Position" (Freeman) — for `veil-of-ignorance`
 

@@ -51,6 +51,14 @@ Both Acts: Queensland Legislation (Office of the Queensland Parliamentary Counse
 > (ii)by the express or implied consent of the owner or occupier; or
 > (iii)on payment of money;
 
+### s 4 Definitions (extract: Commissioner; EXACT, copied 17 Dec 2026 from the same page text)
+> Commissioner means the Commissioner of the Police Service within the meaning of the Police Service Administration Act 1990;
+
+### s 8(1) Giving of assembly notice (EXACT)
+> (1)An assembly notice is to be given—
+> (a)to the Commissioner; and
+> (b)if it is proposed that the assembly will be held in, or pass through, a place that is a park, reserve, pedestrian mall, square or other public place—to any local authority having jurisdiction in relation to the place.
+
 ### s 5 Right of peaceful assembly (EXACT)
 > (1)A person has the right to assemble peacefully with others in a public place.
 > (2)The right is subject only to such restrictions as are necessary and reasonable in a democratic society in the interests of—

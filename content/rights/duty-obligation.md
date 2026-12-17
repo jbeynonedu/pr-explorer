@@ -11,13 +11,13 @@ sources: [mill-utilitarianism-v, rawls-tj, hobbes-leviathan, thinker-dates]
 
 # Duty and obligation
 
-**A *duty* is something a person is required to do, or required not to do. In the study of rights, duties matter because rights and duties come in pairs: if you have a right, someone else has a duty towards you. An *obligation*, in the narrower sense many philosophers use, is a requirement a person takes on by their own voluntary act, such as a promise, an agreement or consenting to an arrangement.**
+**A *duty* is something a person is required to do, or required not to do. In the study of rights, duties matter because most rights come paired with duties: if you have a right, someone else usually has a duty towards you. An *obligation*, in the narrower sense many philosophers use, is a requirement a person takes on by their own voluntary act, such as a promise, an agreement or consenting to an arrangement.**
 
 In everyday speech "duty" and "obligation" are used interchangeably. This entry explains the narrower distinction. For duty in moral philosophy generally (Kant, Ross, conflicting duties), see [duty](duty).
 
 ## Rights and duties as a pair
 
-A right always points at someone who must respect it. Your right not to be assaulted is matched by everyone else's duty not to assault you. Your right to the return of a book you lent is matched by the borrower's duty to return it.
+Most rights point at someone who must respect them. (Some philosophers, such as Hobbes, also use "right" for a mere liberty with no matching duty: see [Hobbes](social-contract-hobbes).) Your right not to be assaulted is matched by everyone else's duty not to assault you. Your right to the return of a book you lent is matched by the borrower's duty to return it.
 
 Not every duty has a matching right, though. John Stuart Mill (1806–1873) notes that moral writers divide duties into "duties of perfect and of imperfect obligation". Imperfect duties, such as charity, are binding, but "not towards any definite person, nor at any prescribed time". He then gives the sense in which "philosophic jurists" use the terms:
 
@@ -55,7 +55,7 @@ The distinction raises one of the central questions of political philosophy: is 
 
 - If political obligations are obligations in the narrow sense, they must arise from something citizens have done, such as consenting. Thomas Hobbes (1588–1679) holds that "there being no obligation on any man, which ariseth not from some act of his own" (*Leviathan*, 1651, ch. XXI, para. 10). Social contract theories ([Hobbes](social-contract-hobbes), [Locke](social-contract-locke)) try to identify that act.
 - Most citizens have never made an explicit promise to obey. So contract theorists appeal to tacit consent or to accepting the benefits of a society, and critics ask whether that is enough.
-- Rawls offers a different answer for most citizens: a *natural duty* of justice, which "requires us to support and to comply with just institutions that exist and apply to us" (p. 99), whether or not we have consented. On his view this applies to just (or nearly just) institutions; he holds that "it is not possible to have an obligation to autocratic and arbitrary forms of government" (p. 96).
+- Rawls offers a different answer for most citizens: a *natural duty* of justice, which "requires us to support and to comply with just institutions that exist and apply to us" (p. 99), whether or not we have consented. On his view this duty applies to just (or nearly just) institutions. Obligations, too, need a just background: under his principle of fairness, "it is not possible to have an obligation to autocratic and arbitrary forms of government" (p. 96).
 
 Whether there is a duty or obligation to obey the law, and what follows when a law is unjust, is taken up in [authority and civil disobedience](authority-civil-disobedience).
 

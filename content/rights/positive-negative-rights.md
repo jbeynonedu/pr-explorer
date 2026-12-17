@@ -15,7 +15,7 @@ sources: [sep-rights, rawls-tj, human-rights-documents]
 
 ## The distinction
 
-Leif Wenar's summary in the *Stanford Encyclopedia of Philosophy* puts it this way: "The holder of a negative right is entitled to non-interference, while the holder of a positive right is entitled to provision of some good or service." His examples are a right against assault (negative) and a right to welfare assistance (positive).
+Leif Wenar's summary in the *Stanford Encyclopedia of Philosophy* puts it this way: "The holder of a negative right is entitled to non-interference, while the holder of a positive right is entitled to provision of some good or service." His examples, given with a citation to Narveson (1988), are a right against assault (negative) and a right to welfare assistance (positive).
 
 The Universal Declaration of Human Rights (1948) contains both kinds:
 
@@ -32,14 +32,14 @@ Many rights do not sort neatly. Rawls himself notes that the distinction "is int
 - **Property.** Others must not take your things (negative), but the state is expected to register titles, enforce contracts and police theft (positive).
 - **Peaceful assembly.** Others must not break up a peaceful gathering (negative). Whether the state must also take steps to make assembly possible is a further question.
 
-How a right is classified can depend on whose duty is in view: a right can be negative against other citizens and positive against the state that enforces it.
+How a right is classified can depend on whose duty is in view. One way to put Holmes and Sunstein's point (below) is that a right can be negative against other citizens and positive against the state that enforces it.
 
 ## Why the distinction matters
 
 The distinction is "popular among some normative theorists, especially those with a bent toward libertarianism" (Wenar). Two lines of argument use it:
 
-- **Negative rights are basic.** Negative rights can be respected by everyone at once, just by leaving others alone, while positive rights may be impossible to fulfil "if the sum of people's claims outstrips the resources available" (Wenar). Onora O'Neill argues that "natural" positive rights, such as a natural right to health care, have no definite duty-bearer outside institutions, unlike a natural right not to be assaulted (as summarised by Wenar). Maurice Cranston argues that positive rights direct attention to claimants and away from the costs on those who must meet the claims (as summarised by Wenar).
-- **Positive rights are just as basic.** Others reply that enforcing negative rights also costs money: Stephen Holmes and Cass Sunstein argue that, as far as state enforcement goes, all rights are positive. Henry Shue argues that securing positive rights can be just as morally urgent as securing negative ones (both as summarised by Wenar).
+- **Negative rights are basic.** Negative rights can be respected by everyone at once, just by leaving others alone, while positive rights may be impossible to fulfil "if the sum of people's claims outstrips the resources available" (Wenar). O'Neill (1996, 2005) argues that "natural" positive rights, such as a natural right to health care, have no definite duty-bearer outside institutions, unlike a natural right not to be assaulted (as summarised by Wenar). Cranston (1973) argues that positive rights direct attention to claimants and away from the costs on those who must meet the claims (as summarised by Wenar).
+- **Positive rights are just as basic.** Others reply that enforcing negative rights also costs money: Holmes and Sunstein (1999) argue that, as far as state enforcement goes, all rights are positive. Shue (1980) argues that securing positive rights can be just as morally urgent as securing negative ones (both as summarised by Wenar).
 
 These positions shape larger political theories, such as [libertarianism](libertarianism) and [social liberalism](social-liberalism). The question of which rights a society must guarantee is one where reasonable people disagree.
 

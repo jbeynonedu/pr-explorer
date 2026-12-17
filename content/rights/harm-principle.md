@@ -88,7 +88,7 @@ Mill's reasons for premise 1 come from utility:
 C. The rule that best serves utility permits interference only to prevent harm to others.
 ```
 
-This argument is harder to classify. As set out, the conclusion does not follow with certainty: premises 2 and 3 do not rule out that some *other* ground for interference might serve utility in some cases. To make it valid, a [hidden premise](hidden-premise) is needed, for example: "No ground for interference other than harm prevention serves utility better than liberty." Objection 4 below presses this point: if utility is the ultimate test, why not allow interference whenever it does more good than harm?
+This argument is harder to classify. As set out, the conclusion does not follow with certainty: premises 2 and 3 do not rule out that some *other* ground for interference might serve utility in some cases. To make it valid, a [hidden premise](hidden-premise) is needed, for example: "No ground for interference other than harm prevention serves utility better than liberty." With that hidden premise, premise 1 of the main argument follows on its own, so premises 2 and 3 show why Mill thinks the hidden premise is true rather than doing deductive work. Objection 4 below presses the point: if utility is the ultimate test, why not allow interference whenever it does more good than harm?
 
 ## Argument map
 
@@ -114,7 +114,7 @@ In a society where people hold different values, one person's liberty often affe
 3. **If it harms others, is interference worth it?** Harm makes interference *possible*, not automatic (ch. V, para. 3). Whether the general welfare is served by interfering "becomes open to discussion" (ch. IV, para. 3).
 4. **Does the setting change the act?** As the corn-dealer example shows, the same expression can be protected in one setting and restricted in another.
 
-Brink calls this Mill's "categorical approach to liberal rights": to decide whether a liberty should be protected, ask whether the proposed restriction is based on offence, moralism, paternalism or harm prevention; only harm prevention can justify it.
+Brink calls this Mill's "categorical approach to liberal rights": to decide whether a liberty should be protected, ask whether the proposed restriction is based on offence, moralism, paternalism or harm prevention. On Brink's reading, "Mill seems to permit or forbid restrictions on liberty by category, claiming that the only restrictions that are permissible involve harm prevention" (Objection 3 below shows the difficulty).
 
 <!-- tab: Objections and replies -->
 ## 1. Is any conduct purely self-regarding?
@@ -127,19 +127,19 @@ Mill raises this objection himself (ch. IV, para. 8): almost everything we do af
 
 The principle depends on what "harm" means. If any distress counts, almost everything harms someone and the principle protects little. If only physical injury counts, it may protect too much. Brink reads Mill as requiring that an action "violate or risk violation of those important interests of others in which they have a right", and as distinguishing harm from "mere offense".
 
-*Reply:* On this reading the principle is not empty, but it depends on a prior account of which interests are rights, which Mill grounds in utility. Critics can then ask whether that account is clear enough to settle hard cases.
+*Reply:* On this reading the principle is not empty, but it depends on a prior account of which interests are rights, which Mill grounds in utility. Whether that account is clear enough to settle hard cases is a question for evaluation.
 
 ## 3. Mill makes exceptions
 
-Mill allows that "offences against decency" done in public may be prohibited (ch. V, para. 7), and, as Brink notes, he allows "paternalistic restrictions on selling oneself into slavery (V 11)". Brink concludes that "the harm principle is not in fact Mill's only principle", because utility is needed to decide which harms to prevent.
+Mill allows that "offences against decency" done in public may be prohibited, though he himself places them "within the category of offences against others" (ch. V, para. 7); whether that fits premise 1 is a matter of interpretation. More clearly, as Brink notes, he allows "paternalistic restrictions on selling oneself into slavery (V 11)". Brink concludes that "the harm principle is not in fact Mill's only principle", because utility is needed to decide which harms to prevent.
 
-*Reply:* Defenders can accept that harm prevention is a *necessary* condition for interference, not a sufficient one, which is how Brink reads Mill: "even if harm prevention is not sufficient to justify restricting liberty, Mill does appear to claim that it is necessary".
+*Response:* Defenders can accept that harm prevention is not a *sufficient* condition for interference. Brink notes that "Mill does appear to claim that it is necessary", but argues that, because of the slavery case, "the necessity claim is still false". Whether the slavery exception can be reconciled with the principle remains an open question.
 
-## 4. Utility might justify more interference
+## 4. A question about the foundation: could utility justify more interference?
 
 If utility is "the ultimate appeal", interference with self-regarding conduct might sometimes produce more happiness than liberty would. Then the harm principle would not follow from utility.
 
-*Reply:* Mill's case is that, in the long run and "in the largest sense", individuals are the best judges of their own good, and that liberty is needed for discussion, individuality and progress (chs. II–III). Whether this is true is partly an empirical question.
+*Reply:* Mill's case is that, in the long run and "in the largest sense", each person "is the person most interested in his own well-being" and has "means of knowledge immeasurably surpassing those that can be possessed by anyone else" (ch. IV, para. 4), and that liberty is needed for discussion, individuality and progress (chs. II–III). Whether this is true is partly an empirical question.
 
 <!-- tab: Evaluating it -->
 ## How to evaluate the harm principle
@@ -154,7 +154,7 @@ If utility is "the ultimate appeal", interference with self-regarding conduct mi
 
 - Mill says an opinion "may justly incur punishment when delivered orally to an excited mob". Where is the line between expressing an opinion and instigating harm? Who should draw it?
 - When one person's exercise of liberty inconveniences others without violating their rights, does the harm principle allow any restriction? Should it?
-- Mill's "others" are human beings. Could the harm principle be extended to animals, or to future generations? What would change if it were?
+- Mill's examples of "others" are all human beings. Could the harm principle be extended to animals, or to future generations? What would change if it were?
 - Is offence ever a kind of harm?
 
 <!-- tabs-end -->

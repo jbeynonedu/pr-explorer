@@ -150,6 +150,8 @@ Source: Wikisource, https://en.wikisource.org/wiki/Declaration_of_the_Rights_of_
 - Parliament of Australia, Parliamentary Joint Committee on Human Rights, Inquiry into Australia's Human Rights Framework, ch. 2: "Queensland became the most recent jurisdiction to pass a HRA with the passage of the Human Rights Act 2019 (Qld) (the Queensland HRA). Based on the Charter, the QLD HRA protects 23 civil, political, social and cultural rights."; also "The Australian Bill of Rights Bill 1985 [...] passed the House of Representatives but encountered difficulties in the Senate, eventually being withdrawn in 1986."
 - Australian Human Rights Commission, *Human rights – what do I need to know?* (2008): the guide lists objections to a national Human Rights Act that it answers, including "Power will be transferred from the democratically-elected Parliament to unelected judges", "There is no historical basis for national human rights law in Australia" and "A federal Human Rights Act is constitutionally flawed". (The AHRC and ACT HRC advocate a national Act: attribute positions to them; do not state their view as fact.)
 
+- Australian Human Rights Commission, "Australia's constitutional, legislative and policy framework" (Australian Human Rights Assessment 2026), humanrights.gov.au (WebSearch snippet, 17 Dec 2026, EXACT): "The Australian Government should introduce a national Human Rights Act."
+
 ## 6. Christopher Stone, "Should Trees Have Standing?" (1972) (WebSearch snippets, 17 Dec 2026)
 
 - Citation: Christopher D. Stone, "Should Trees Have Standing?—Toward Legal Rights for Natural Objects", *Southern California Law Review* 45 (1972), pp. 450–501 (Taylor & Francis reprint record; also cited as 45 S. Cal. L. Rev. 450 (1972) by Babcock).

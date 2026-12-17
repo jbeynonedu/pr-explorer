@@ -105,3 +105,17 @@ p. 329 (EXACT):
 
 ## p. 326: civil disobedience and conscientious refusal (EXACT)
 > It should be noted that there is, of course, in actual situations no sharp distinction between civil disobedience and conscientious refusal.
+
+## Added at Checked (17 Dec 2026), from the PDF (EXACT)
+p. 96 (§18, principle of fairness and obligations):
+> By the principle of fairness it is not possible to be bound to unjust institutions, or at least to institutions which exceed the limits of tolerable injustice (so far undefined). In particular, it is not possible to have an obligation to autocratic and arbitrary forms of government.
+
+p. 326 (§57, first condition, continued):
+> For this reason there is a presumption in favor of restricting civil disobedience to serious infringements of the first principle of justice, the principle of equal liberty, and to blatant violations of the second part of the second principle, the principle of fair equality of opportunity.
+
+p. 123 (§25):
+> This means that while they know that they have some rational plan of life, they do not know the details of this plan, the particular ends and interests which it is calculated to promote.
+
+> To meet this difficulty, I postulate that they accept the account of the good touched upon in the preceding chapter: they assume that they normally prefer more primary social goods rather than less.
+
+(The p. 326 "no sharp distinction" sentence is in §56.)

@@ -52,20 +52,20 @@ The parties do not know which position they will occupy, and the choice is perma
 
 ## 5. What the veil leaves out
 
-Rawls limits his theory to relations between persons. He writes that "no account is given of right conduct in regard to animals and the rest of nature" (p. 448). He holds that "it is wrong to be cruel to animals" and that animals' capacity for pleasure and pain "clearly imposes duties of compassion and humanity in their case", but that these duties "are outside the scope of the theory of justice, and it does not seem possible to extend the contract doctrine so as to include them in a natural way" (p. 448).
+Rawls limits his theory to relations between persons. He writes that "no account is given of right conduct in regard to animals and the rest of nature" (p. 448). He holds that "it is wrong to be cruel to animals" and that animals' capacity for pleasure and pain "clearly imposes duties of compassion and humanity in their case", but that these beliefs, which he does not attempt to explain, "are outside the scope of the theory of justice, and it does not seem possible to extend the contract doctrine so as to include them in a natural way" (p. 448).
 
 <!-- tab: The argument -->
 ## Standard form
 
 ```sf
-1. The principles of justice are the principles that would be agreed to in a fair initial situation.
-2. The original position, with its veil of ignorance, is a fair initial situation.
+1. The principles of justice are the principles that would be agreed to in the fair initial situation for choosing them.
+2. The original position, with its veil of ignorance, is the fair initial situation for choosing them.
 IC. The principles of justice are the principles that would be agreed to in the original position. (1, 2)
-3. Rational parties in the original position would agree to equal basic liberties for all and to inequalities only where they benefit the least advantaged, with fair equality of opportunity.
+3. Rational parties in the original position would agree to these principles and no others: equal basic liberties for all, and inequalities only where they benefit the least advantaged, with fair equality of opportunity.
 C. The principles of justice are equal basic liberties for all and inequalities only where they benefit the least advantaged, with fair equality of opportunity. (IC, 3)
 ```
 
-**Classification.** Deductive and valid: if justice is whatever would be agreed in a fair situation, the original position is that situation, and the two principles are what would be agreed there, the conclusion follows. The work is done by the premises:
+**Classification.** Deductive and valid: if justice is whatever would be agreed in the fair situation for choosing it, the original position is that situation, and the two principles (and no others) are what would be agreed there, the conclusion follows. The work is done by the premises:
 
 - **Premise 1** is the contract idea itself: justice as what fair procedure produces (Rawls's "pure procedural justice", p. 118).
 - **Premise 2** assumes that hiding self-knowledge removes bias and that nothing relevant is hidden.
@@ -96,13 +96,13 @@ John Harsanyi (1920–2000) argued that under complete uncertainty it is more ra
 
 ## 2. No one can choose without knowing their ends (communitarian critics)
 
-Alasdair MacIntyre (1981) and Michael Sandel (1982) are among critics who argue that the parties could not make a rational choice at all, "since we cannot decide upon ethical principles without knowing our primary purposes in life, the values of community, or certain other final ends and commitments" (Freeman's summary). On this view the person behind the veil is too thin to be a chooser.
+Alasdair MacIntyre (1929–2025) and Michael Sandel are among critics (in works of 1981 and 1982) who argue that the parties could not make a rational choice at all, "since we cannot decide upon ethical principles without knowing our primary purposes in life, the values of community, or certain other final ends and commitments" (Freeman's summary). On this view the person behind the veil is too thin to be a chooser.
 
-*Reply:* Rawls holds that the parties know they have fundamental interests in pursuing some conception of the good, and general facts about society, even if they do not know which conception is theirs (Freeman).
+*Reply:* Rawls holds that the parties know they have a plan of life even though they do not know what it is: "while they know that they have some rational plan of life, they do not know the details of this plan" (p. 123). They also know general facts about society, and assume that they prefer more of the basic goods any plan needs rather than less (p. 123).
 
 ## 3. Rights come before society (Nozick)
 
-Robert Nozick (1938–2002) argued that "the state of nature, not the original position, is the appropriate perspective", since "individuals moral and property rights are pre-social" (Freeman's summary). On this view, Rawls's method can only produce "patterned" principles of distribution and ignores how people actually came to hold what they have.
+Robert Nozick (1938–2002) argued that the state of nature, not the original position, "is the appropriate perspective from which to ascertain fundamental principles of justice", since "individuals moral and property rights are pre-social" (Freeman's summary). On this view, Rawls's method can only produce "patterned" principles of distribution and ignores how people actually came to hold what they have.
 
 *Reply:* Rawls replies that the difference principle does not fit any fixed pattern but grounds fair distributions in a fair social process (as summarised by Freeman).
 
@@ -121,7 +121,7 @@ Rawls himself excludes "animals and the rest of nature" from the theory of justi
 2. **Premise 1.** Is justice whatever fair procedure produces? Does a hypothetical agreement bind real people?
 3. **Premise 2.** Is the original position fair? Does hiding self-knowledge remove bias, or does it remove things that matter morally (communitarian critics)? Who is represented behind the veil (Okin; animals)?
 4. **Premise 3.** Would rational parties choose by maximin? Test it against Harsanyi's alternative. What hidden premises about risk does each side rely on?
-5. **The principles.** Even if the method is sound, do the two principles follow? Could the parties agree on something else, such as a guaranteed minimum with average utility above it?
+5. **The principles.** Even if the method is fair, do the two principles follow? Could the parties agree on something else, such as a guaranteed minimum with average utility above it?
 
 ## Questions to explore
 
@@ -135,6 +135,6 @@ Rawls himself excludes "animals and the rest of nature" from the theory of justi
 [Social contract theory: Hobbes](social-contract-hobbes) · [Social contract theory: Locke](social-contract-locke) · [Natural rights and human rights](natural-rights) · [Positive and negative rights](positive-negative-rights) · [Authority and civil disobedience](authority-civil-disobedience) · [Duty and obligation](duty-obligation) · [Utilitarianism](utilitarianism) · [Liberal feminism](liberal-feminism) · [Social liberalism](social-liberalism) · [Hidden premise](hidden-premise)
 
 ## Sources
-- Rawls, J., *A Theory of Justice*, rev. edn (Cambridge, MA: Harvard University Press, 1999), pp. 11, 53–54, 118 (and n. 11), 133, 266, 448 (§§3, 11, 24, 26, 46, 77). First published 1971.
+- Rawls, J., *A Theory of Justice*, rev. edn (Cambridge, MA: Harvard University Press, 1999), pp. 11, 53–54, 118 (and n. 11), 123, 133, 266, 448 (§§3, 11, 24, 25, 26, 46, 77). First published 1971.
 - Freeman, S., "Original Position", *Stanford Encyclopedia of Philosophy* (rev. 24 Oct 2023): Harsanyi; MacIntyre and Sandel; Nozick; Rawls's replies.
 - Okin, S. M., *Justice, Gender, and the Family* (New York: Basic Books, 1989), p. 94.

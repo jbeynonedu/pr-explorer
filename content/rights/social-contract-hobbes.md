@@ -13,7 +13,7 @@ sources: [hobbes-leviathan, locke-second-treatise, sep-authority, thinker-dates]
 
 **Thomas Hobbes (1588–1679) argued in *Leviathan* (1651) that without government, human life would be a "war of every man against every man". To escape it, rational people would agree with one another to give up their right to govern themselves to a sovereign with enough power to keep the peace. Rights, on this view, are given up for security, and the sovereign's authority comes from that agreement.**
 
-Hobbes wrote during and after the English Civil War (1642–1651). Quotations are from *Leviathan*, cited by chapter and paragraph (paragraphs counted in the Standard Ebooks edition, whose spelling is modernised).
+Quotations are from *Leviathan*, cited by chapter and paragraph (paragraphs counted in the Standard Ebooks edition, whose spelling is modernised).
 
 <!-- tab: Key ideas -->
 ## 1. The state of nature
@@ -53,7 +53,7 @@ Three features follow:
 - **The sovereign does no injustice to subjects.** Each subject is the "author" of the sovereign's actions, so "he that complaineth of injury from his sovereign complaineth of that whereof he himself is author" (ch. XVIII, para. 6). Hobbes allows that sovereigns "may commit iniquity, but not injustice or injury in the proper signification".
 - **The sovereign judges what threatens the peace.** This includes being "judge of what opinions and doctrines are averse and what conducing to peace; and consequently, on what occasions, how far, and what men are to be trusted withal, in speaking to multitudes of people" (ch. XVIII, para. 9).
 
-Hobbes also holds that a person who dissents from the majority's choice of sovereign "must now consent with the rest", and that one who makes "protestation against any of their decrees [...] does contrary to his covenant, and therefore unjustly" (ch. XVIII, para. 5).
+Hobbes also holds that a person who dissented from the majority's choice of sovereign at the institution of the commonwealth "must now consent with the rest". By joining the assembly, the dissenter "tacitly covenanted to stand to what the major part should ordain: and therefore if he refuse to stand thereto, or make protestation against any of their decrees, he does contrary to his covenant, and therefore unjustly" (ch. XVIII, para. 5).
 
 ## 5. What subjects keep
 
@@ -63,7 +63,7 @@ Hobbes does not say subjects give up everything. Some rights "no man can be unde
 >
 > — Hobbes, *Leviathan*, ch. XXI, para. 12
 
-But "To resist the sword of the commonwealth in defence of another man, guilty or innocent, no man hath liberty" (ch. XXI, para. 17). Beyond these limits, the subject's other liberties "depend on the silence of the law": where the sovereign has made no rule, the subject may do as they judge best (para. 18). And the obligation to obey lasts "as long, and no longer, than the power lasteth by which he is able to protect them" (para. 21): "The end of obedience is protection."
+But "To resist the sword of the commonwealth in defence of another man, guilty or innocent, no man hath liberty" (ch. XXI, para. 17). Hobbes makes one exception in the same paragraph: men who "have already resisted the sovereign power unjustly", and expect death, have the liberty "to join together, and assist and defend one another", because "they but defend their lives". Beyond these limits, the subject's other liberties "depend on the silence of the law": where the sovereign has made no rule, the subject may do as they judge best (para. 18). And the obligation to obey lasts "as long, and no longer, than the power lasteth by which he is able to protect them" (para. 21): "The end of obedience is protection."
 
 <!-- tab: The argument -->
 ## Standard form
@@ -100,12 +100,11 @@ IC. N ⊃ L
 
 ```sf
 1. Each subject has authorised all the sovereign's actions (the covenant).
-2. A person who authorises an action is its author.
-3. No one can do injury (injustice) to themselves.
-C. The sovereign's actions do no injury to any subject, so no subject can justly accuse the sovereign of injustice.
+2. Whoever acts by authority from another does no injury to the one by whose authority they act.
+C. The sovereign's actions do no injury to any subject.
 ```
 
-This is Hobbes's reasoning in ch. XVIII, para. 6. To make it valid, a further hidden premise is needed: that an action a person has authorised counts as that person's own action. Hobbes limits the conclusion with section 5 of Key ideas: the covenant cannot transfer the right to resist those who would kill, wound or imprison you.
+Both premises are Hobbes's own (ch. XVIII, para. 6: "he that doth anything by authority from another doth therein no injury to him by whose authority he acteth"). The argument is deductive and valid. From the conclusion Hobbes infers that a subject who complains of injury from the sovereign "complaineth of that whereof he himself is author". Hobbes limits the conclusion with section 5 of Key ideas: the covenant cannot transfer the right to resist those who would kill, wound or imprison you.
 
 ## Argument map
 
@@ -118,10 +117,10 @@ flowchart TD
   IC --> C["C. Rational people will covenant<br/>to authorise a sovereign"]
   P4["4. Only a covenant authorising an<br/>enforcing sovereign can end it"] --> C
   P5["5. (HP) Rational people do whatever<br/>is the only way to avoid that life"] --> C
-  O1["Locke: an absolute sovereign<br/>is as dangerous as the state of nature"] -.->|rejects| P4
+  O1["Locke: an unaccountable sovereign is<br/>more dangerous than the state of nature"] -.->|challenges| C
   O2["Hume: most people never<br/>consented to anything"] -.->|challenges| C
 ```
-*Text alternative:* Premises 1–3 support the intermediate conclusion that without a common power life would be nasty, brutish and short. With premise 4 and the hidden premise 5, this supports the conclusion. Locke's objection rejects premise 4's claim that only an unlimited sovereign will do; the consent objection challenges whether any real agreement took place.
+*Text alternative:* Premises 1–3 support the intermediate conclusion that without a common power life would be nasty, brutish and short. With premise 4 and the hidden premise 5, this supports the conclusion. Locke's objection challenges the kind of sovereign the conclusion licenses, one that subjects cannot hold to account; the consent objection challenges whether any real agreement took place.
 
 <!-- tab: Objections and replies -->
 ## 1. An absolute sovereign is no safer (Locke)
@@ -134,13 +133,15 @@ John Locke (1632–1704) argues that giving one ruler unlimited power, while eve
 
 In other words, people would not escape the small dangers of their neighbours only to hand themselves to a much greater danger.
 
-*Reply:* Hobbes anticipates the objection that "the condition of subjects is very miserable". He answers that "the state of man can never be without some incommodity or other", and that the worst that any government can do "is scarce sensible, in respect of the miseries, and horrible calamities, that accompany a civil war" (ch. XVIII, para. 20). In other words, even a bad sovereign is better than no sovereign. The disagreement turns on premise 4: is a sovereign with unlimited power the only way to secure peace, or could limited government do it?
+*Reply:* Hobbes anticipates the objection that "the condition of subjects is very miserable". He answers that "the state of man can never be without some incommodity or other", and that the worst that any government can do "is scarce sensible, in respect of the miseries, and horrible calamities, that accompany a civil war" (ch. XVIII, para. 20). In other words, even a bad sovereign is better than no sovereign. The disagreement is over the kind of sovereign: must it be one that subjects cannot hold to account (ch. XVIII, paras. 4–7), or could limited government secure peace?
 
 ## 2. No one actually consented
 
 Most people never made any covenant. David Hume (1711–1776) argued that staying in your country is not consent, comparing a person carried onto a ship against their will, whose only alternative to obeying the captain is to throw themselves into a stormy sea (as summarised by Christiano).
 
-*Reply:* Hobbes's argument does not depend on a historical agreement. He says a commonwealth can also arise "by natural force" (a commonwealth by acquisition, ch. XVII, para. 15), and that "Covenants entered into by fear [...] are obligatory" (ch. XIV, para. 27); "Fear and liberty are consistent" (ch. XXI, para. 3). His claim is that rational people *would* agree, and that the obligation to obey follows protection. Consent theorists such as A. John Simmons hold that a person's right not to have duties imposed on them can be waived only by consent; since few people ever consent, they conclude that few if any states have legitimate authority (as summarised by Christiano; see [duty and obligation](duty-obligation)). Christiano notes, on the other side, that people seem bound by commitments made to avoid a terrible cost, such as combatants who promise to lay down arms.
+Consent theorists such as A. John Simmons go further: a person's right not to have duties imposed on them can be waived only by consent, and since few people ever consent, few if any states have legitimate authority (as summarised by Christiano; see [duty and obligation](duty-obligation)).
+
+*Reply:* Hobbes holds that consent given out of fear still binds. A commonwealth may arise "by natural force" (a commonwealth by acquisition, ch. XVII, para. 15), and "even in commonwealths, if I be forced to redeem myself from a thief by promising him money, I am bound to pay it, till the civil law discharge me" (ch. XIV, para. 27); "Fear and liberty are consistent" (ch. XXI, para. 3). Christiano notes, on the same side, that people seem bound by commitments made to avoid a terrible cost, such as combatants who promise to lay down arms. Whether an agreement made under fear, or one a person is only assumed to have made, can ground an obligation is the question at issue.
 
 ## 3. Is the state of nature realistic?
 
@@ -148,7 +149,7 @@ There may never have been a "war of every man against every man". Hobbes concede
 
 ## 4. Too little room for rights against the state
 
-On Hobbes's view, a subject has almost no rights against the sovereign: liberties depend on "the silence of the law", and protest against the majority's decrees is unjust (ch. XVIII, para. 5). Locke and later natural-rights theorists hold that people have rights that no government may take away (see [Locke](social-contract-locke) and [natural rights and human rights](natural-rights)).
+On Hobbes's view, a subject has almost no rights against the sovereign: liberties depend on "the silence of the law" (ch. XXI, para. 18), and a dissenter who makes "protestation against any of their decrees" acts "unjustly" (ch. XVIII, para. 5). Locke and later natural-rights theorists hold that people have rights that no government may take away (see [Locke](social-contract-locke) and [natural rights and human rights](natural-rights)).
 
 *Reply:* For Hobbes, the alternative is worse. Rights that each person interprets and enforces for themselves return everyone to the state of nature, because there is no judge to decide disputes except "the sword" (ch. XVIII, para. 4).
 
@@ -157,16 +158,16 @@ On Hobbes's view, a subject has almost no rights against the sovereign: libertie
 
 1. **Classify it.** Deductive; valid as reconstructed once the hidden premise is added.
 2. **Premises 1–3 (the state of nature).** Are these empirical claims about how people would behave, or a thought experiment? What evidence supports them: Hobbes's examples of locked doors and civil war, or other evidence about societies without states?
-3. **Premise 4 (only a sovereign).** This is where Locke presses. Is an unlimited sovereign the *only* way out, or would a limited government with rights for subjects do as well?
+3. **Premise 4 and the conclusion (what kind of sovereign).** This is where Locke presses. Is a sovereign that subjects cannot hold to account the *only* way out, or would a limited government with rights for subjects do as well?
 4. **Hidden premise 5.** Do rational people always choose security first? What about people who value liberty, or religion, more than their lives?
 5. **Consent.** Does the conclusion show that people *have* an obligation to obey, or only that they *would* agree? Is a hypothetical agreement binding?
-6. **The limits.** Is Hobbes consistent in giving subjects an inalienable right to resist being killed while denying them a right to resist in defence of others?
+6. **The limits.** Is Hobbes consistent in giving subjects an inalienable right to resist being killed, and allowing the already condemned to defend one another, while denying any liberty to resist the sovereign in defence of others?
 
 ## Questions to explore
 
-- Hobbes says the sovereign is the judge of "on what occasions, how far, and what men are to be trusted withal, in speaking to multitudes of people". What would a society look like in which this principle governed public meetings and marches? What would supporters and critics of that society each point to?
+- Hobbes says the sovereign is the judge of "on what occasions, how far, and what men are to be trusted withal, in speaking to multitudes of people". What would follow if the sovereign alone decided this? What would supporters and critics of that arrangement each point to?
 - Hobbes holds that the subject's liberties "depend on the silence of the law". Is a liberty that exists only where the law is silent a right at all?
-- Hobbes's subjects may defend their own lives, but not resist "in defence of another man". Which kinds of political action, if any, does that leave room for?
+- Hobbes's subjects may defend their own lives, but have no liberty to resist the sovereign "in defence of another man". Which kinds of political action, if any, does that leave room for?
 - Is security the first thing a government owes its citizens? What else, if anything, could outweigh it?
 
 <!-- tabs-end -->
@@ -176,4 +177,4 @@ On Hobbes's view, a subject has almost no rights against the sovereign: libertie
 ## Sources
 - Hobbes, T., *Leviathan* (1651), chs XIII, XIV, XVII, XVIII, XXI. Standard Ebooks edition (from the Online Library of Liberty transcription of *The English Works*, vol. III); paragraph numbers count paragraphs in that edition.
 - Locke, J., *Second Treatise of Government* (1689; dated 1690), §93. Project Gutenberg #7370.
-- Christiano, T., "Authority", *Stanford Encyclopedia of Philosophy* (rev. 7 Oct 2025), §2.2 (Hume's ship analogy; Beran's reply).
+- Christiano, T., "Authority", *Stanford Encyclopedia of Philosophy* (rev. 7 Oct 2025), §§2.1–2.2 (Simmons; Hume's ship analogy; the reply on commitments made under threat).

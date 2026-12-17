@@ -34,9 +34,9 @@ The social contract theorists begin by imagining people in a "state of nature", 
 
 "Diffidence" here means distrust. People attack for gain, for safety and for reputation. Without a common power to keep them in awe, the result is a war "of every man, against every man" (para. 8). Yet Hobbes does not describe humans as only aggressive: "The passions that incline men to peace, are fear of death; desire of such things as are necessary to commodious living; and a hope by their industry to obtain them. And reason suggesteth convenient articles of peace" (para. 14). Nor does he condemn human nature: "The desires and other passions of man are in themselves no sin" (para. 10).
 
-**John Locke (1632–1704)** in his *Second Treatise of Government* (1689; dated 1690) describes the state of nature as "a state of perfect freedom" and "a state also of equality" (*Second Treatise*, §4). It has a law of nature, and "reason, which is that law, teaches all mankind, who will but consult it, that being all equal and independent, no one ought to harm another in his life, health, liberty, or possessions" (§6). But Locke's view is not simply optimistic. People are judges in their own cases, and "self-love will make men partial to themselves and their friends" (§13); "the greater part" are "no strict observers of equity and justice" (§123). So the state of nature is unsafe, though not a state of war.
+**John Locke (1632–1704)** in his *Second Treatise of Government* (1689; dated 1690) describes the state of nature as "a state of perfect freedom" and "[a] state also of equality" (*Second Treatise*, §4). It has a law of nature, and "reason, which is that law, teaches all mankind, who will but consult it, that being all equal and independent, no one ought to harm another in his life, health, liberty, or possessions" (§6). But Locke's view is not simply optimistic. People are judges in their own cases, and "self-love will make men partial to themselves and their friends" (§13); "the greater part" are "no strict observers of equity and justice" (§123). So the state of nature is unsafe, though not a state of war.
 
-The difference matters. For Hobbes, the danger of human nature without government is so great that almost any government is better. For Locke, people can know the moral law by reason, which gives them natural rights that a government must respect (see [Hobbes](social-contract-hobbes) and [Locke](social-contract-locke)).
+The difference matters. For Hobbes, the danger of human nature without government is so great that almost any government is better (*Leviathan*, ch. XVIII, para. 20). For Locke, people can know the moral law by reason, which gives them natural rights that a government must respect (see [Hobbes](social-contract-hobbes) and [Locke](social-contract-locke)).
 
 ## Human nature in rights documents
 
@@ -44,7 +44,9 @@ Modern human rights documents also rest on claims about human beings. The Univer
 
 ## Is there a human nature?
 
-Not everyone accepts that there is a fixed human nature at all. Roughley reports that the "starkest" disagreement is "whether the expression 'human nature' refers to anything at all". Some reasons for denying it are anthropological: what looks natural may be a product of culture. Others are biological: the human species, like any species, is "an essentially historical product of evolution". And some argue that merely using the concept is "typically, or even necessarily, pernicious" (Roughley's summary).
+Not everyone accepts that there is a fixed human nature at all. Roughley reports that the "starkest" disagreement is "whether the expression 'human nature' refers to anything at all". Some reasons for denying it are anthropological: what looks natural may be a product of culture. Others are biological: the human species, like any species, is "an essentially historical product of evolution".
+
+Roughley also reports a different kind of worry, about how the concept is used rather than whether it refers: some argue that merely using it is "typically, or even necessarily, pernicious".
 
 When you evaluate an argument about rights, it is worth identifying its view of human nature, asking whether that view is descriptive or normative, and asking what evidence supports it. This applies equally to Hobbes's, Locke's and any other account.
 
@@ -53,6 +55,6 @@ When you evaluate an argument about rights, it is worth identifying its view of 
 
 ## Sources
 - Roughley, N., "Human Nature", *Stanford Encyclopedia of Philosophy* (first published 15 Mar 2021).
-- Hobbes, T., *Leviathan* (1651), ch. XIII, paras. 1, 6, 8, 10, 14 (paragraphs counted in the Standard Ebooks edition).
+- Hobbes, T., *Leviathan* (1651), ch. XIII, paras. 1, 6, 8, 10, 14; ch. XVIII, para. 20 (paragraphs counted in the Standard Ebooks edition).
 - Locke, J., *Second Treatise of Government* (1689; dated 1690), §§4, 6, 13, 123. Project Gutenberg #7370.
 - United Nations, Universal Declaration of Human Rights (1948), Preamble and Article 1, un.org.
