@@ -13,8 +13,6 @@ sources: [butler-1999, sep-feminism-gender, nussbaum-1999b, case-single-sex-spac
 
 **Judith Butler argues in *Gender Trouble* (1990) that gender is *performative*: it is not an inner essence that our behaviour expresses, but an effect produced by repeated acts within a framework of social norms. Because gender is made by repetition, it can be repeated differently, and so changed.** Butler is one of the most influential, and most contested, figures in feminist philosophy and queer theory.
 
-Page numbers below are from the 1999 Routledge edition of *Gender Trouble*, which has a new preface; the pages differ from the 1990 first edition.
-
 <!-- tab: Key ideas -->
 ## 1. Anti-essentialism
 
