@@ -4,7 +4,7 @@ title: Feminist philosophy
 type: term
 units: [3]
 section: feminist-philosophy
-status: approved
+status: checked
 related: [sex-gender, patriarchy, liberal-feminism, radical-feminism, de-beauvoir, butler, firestone, mackinnon, nussbaum, descriptive-normative, hasty-generalisation]
 sources: [hooks-2000, crenshaw-1989, sep-feminist-political-philosophy, sep-liberal-feminism, sep-feminist-power, sep-feminist-ethics, sep-feminism-gender, thinker-dates]
 ---
@@ -33,6 +33,13 @@ The definition is deliberately broad: it leaves open what counts as sexism and h
 ## A brief history
 
 In the English-speaking world, a "first wave" of feminism is usually dated from the 1840s to the 1920s. It developed a language of equal rights and won women the vote, though its campaigns for political, educational and economic reform focused mainly on middle-class white women. A "second wave" from the 1960s drew on the civil rights movements and on consciousness-raising among women. Earlier writers such as Mary Wollstonecraft (1759–1797), author of *A Vindication of the Rights of Woman* (1792), are often treated as forerunners (see [liberal feminism](liberal-feminism)).
+
+```fig
+file: suffrage-petition-1893-nz.jpg
+alt: Six large paper rolls of a petition lying on a purple background, one partly unrolled to show handwritten signatures.
+caption: The rolls of the 1893 women’s suffrage petition to the New Zealand Parliament. Archives New Zealand describes New Zealand as the first self-governing nation in which women won the vote, in 1893.
+credit: “The 1893 Women’s Suffrage Petition” by Archives New Zealand (Le 1/1893/7a), via Wikimedia Commons. Licensed CC BY-SA 2.0 (creativecommons.org/licenses/by-sa/2.0); reduced in size, and shared under the same licence.
+```
 
 ## Where the thinkers fit
 

@@ -4,7 +4,7 @@ title: Socialism
 type: theory
 units: [4]
 section: political-philosophy
-status: approved
+status: checked
 related: [human-nature, formal-substantive-equality, justice-equity-fairness, positive-negative-freedom, social-liberalism, libertarianism, anarchism, democracy, hidden-premise]
 sources: [owen-new-view-of-society, marx-engels-manifesto, marx-preface-1859, engels-socialism-utopian-scientific, sep-socialism, sep-marx, sep-anarchism, bakunin-god-and-the-state, thinker-dates-pp]
 ---
@@ -47,6 +47,13 @@ In the Third Essay he states that "the character of man is, without a single exc
 **Historical materialism.** Marx held that the way a society produces its goods shapes its law, politics and ideas. In the Preface to *A Contribution to the Critique of Political Economy* (1859) he writes that "the economic structure of society" is "the real foundation, on which rise legal and political superstructures", and that "It is not the consciousness of men that determines their existence, but, on the contrary, their social existence determines their consciousness" (tr. N. I. Stone). Wolff and Leopold (SEP "Karl Marx") summarise the theory as the idea "that forms of society rise and fall as they further and then impede the development of human productive power".
 
 **Class struggle.** "The history of all hitherto existing society is the history of class struggles" (*Manifesto of the Communist Party*, 1848, I, tr. Samuel Moore). Under capitalism the classes are the bourgeoisie, who own the means of production, and the proletariat, who must sell their labour. The state is not neutral: "The executive of the modern State is but a committee for managing the common affairs of the whole bourgeoisie" (I).
+
+```fig
+file: communist-manifesto-1848-title-page.jpg
+alt: Printed title page in German blackletter reading Manifest der Kommunistischen Partei. Veröffentlicht im Februar 1848. London. A name has been added in pencil below the title.
+caption: Title page of the Manifesto of the Communist Party, published in German in London in February 1848. The printed page names no author; the name below the title was added later by hand.
+credit: Via Wikimedia Commons. Public domain in Australia.
+```
 
 **Exploitation and alienation.** Marx argued that capitalists profit by paying workers less than the value their labour creates (Wolff and Leopold). Capitalism also alienates: workers are separated from what they make, from their work, from their human nature and from one another (Wolff and Leopold). Marx held that work could be "creative and fulfilling" in a different society.
 

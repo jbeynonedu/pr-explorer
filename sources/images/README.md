@@ -39,3 +39,16 @@ Read in the cloud browser:
 - `remember-belgium-poster.jpg`: British; published by the Parliamentary Recruiting Committee, London, Poster No. 16, March 1915 (Commons date field 1914); printer Henry Jenkinson Ltd, Kirkstall, Leeds; collections AWM ARTV00843, National Army Museum, Library of Congress. Commons licence: public domain (anonymous, life+70 or fewer). Scan by Jean-Pol Grandmont, released with no separate licence. Anonymous work published 1915: expired in Australia.
 - `brandreth-allcock-ad.jpg`: Commons: poster, circa 1885 "per source", unknown author, source Westchester County Archives; tagged PD-US-expired. Anonymous work published c. 1885: expired in Australia.
 - `eclipse-1919-positive.jpg`: Commons: 29 May 1919; Plate 1 of Dyson, Eddington and Davidson (1920), Phil. Trans. R. Soc. A; caption quoted there: "a half-tone reproduction of one of the negatives taken with the 4-inch lens at Sobral. This shows the position of the stars". Photograph taken before 1955: expired in Australia. Photographer not named, so not credited.
+
+## Title pages and suffrage petition (added 18 Dec 2026)
+John asked for title pages, suffrage material and objects of the ideologies; no portraits or photographs of identifiable people (a group portrait of the Womanhood Suffrage League of NSW, 1902, was found and not used for that reason). No places were added: none found whose link to an entry the entry text supports.
+
+| File | What it is | Source (Commons) | Used in | Rights |
+| --- | --- | --- | --- | --- |
+| `vindication-1792-title-page.jpg` | Wollstonecraft, *Vindication*, Boston 1792 (first American edition per Commons) | `Vindication1b.jpg` ("Originally from: Library of Congress", per Commons search snippet) | `liberal-feminism` | 1792 printed work |
+| `suffrage-petition-1893-nz.jpg` | Rolls of the 1893 NZ women's suffrage petition | `The_1893_Women's_Suffrage_Petition_(16734429368).jpg`, Archives New Zealand on Flickr; Archives NZ ref. Le 1 1893/7a; page read in the cloud browser | `feminist-philosophy` | CC BY-SA 2.0 (attribution and licence in credit; reduced in size from a screenshot of the file page; reference printed on image: Le 1/1893/7a) |
+| `on-liberty-1859-title-page.jpg` | Mill, *On Liberty*, London 1859, first edition | `On_Liberty_(first_edition_title_page_via_facsimile).jpg` (scan of a 1974 facsimile) | `harm-principle` | 1859 printed work |
+| `two-treatises-1690-title-page.jpg` | Locke, *Two Treatises*, London 1690 | `Locke_treatises_of_government_page.jpg` (Commons snippet gives a loc.gov source URL; not confirmed, so not credited) | `social-contract-locke` | 1690 printed work |
+| `communist-manifesto-1848-title-page.jpg` | *Manifest der Kommunistischen Partei*, London, Feb 1848 | `Manifest_der_kommunistischen_Partei_(Marx)_001.jpg` | `socialism` | 1848 printed work |
+| `dieu-et-letat-1882-title-page.jpg` | Bakunin, *Dieu et l'État*, Geneva 1882 | `Dieu_et_l'état.jpg` | `anarchism` | 1882 printed work |
+| `representative-government-1861-title-page.jpg` | Mill, *Considerations on Representative Government*, London 1861 | `John_Stuart_Mill,_Considerations_on_Representative_Government_(1st_ed,_1861,_title_page).jpg` | `democracy` | 1861 printed work |

@@ -4,7 +4,7 @@ title: "Mill's harm principle"
 type: argument
 units: [4]
 section: rights
-status: approved
+status: checked
 related: [utilitarianism, moral-legal-rights, positive-negative-rights, authority-civil-disobedience, natural-rights, duty-obligation, valid, hidden-premise]
 sources: [mill-on-liberty, mill-utilitarianism-v, sep-mill-brink, thinker-dates]
 ---
@@ -12,6 +12,13 @@ sources: [mill-on-liberty, mill-utilitarianism-v, sep-mill-brink, thinker-dates]
 # Mill's harm principle
 
 **John Stuart Mill (1806–1873) argued in *On Liberty* (1859) that the only legitimate reason for society to interfere with a person's liberty, by law or by the pressure of public opinion, is to prevent harm to others. A person's own good is not enough. Over conduct that concerns only themselves, "the individual is sovereign".** The principle sets a limit on what governments and majorities may do, and it gives a way of sorting conflicts between one person's liberty and another's interests.
+
+```fig
+file: on-liberty-1859-title-page.jpg
+alt: Printed title page reading On Liberty, by John Stuart Mill, London: John W. Parker and Son, West Strand, M.DCCC.LIX.
+caption: Title page of the first edition of On Liberty (London, 1859).
+credit: From a facsimile of the first edition, via Wikimedia Commons. Public domain in Australia.
+```
 
 Quotations from *On Liberty* are cited by chapter and paragraph. For Mill's utilitarianism, see [utilitarianism](utilitarianism).
 

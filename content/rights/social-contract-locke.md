@@ -4,7 +4,7 @@ title: "Social contract theory: Locke"
 type: argument
 units: [4]
 section: rights
-status: approved
+status: checked
 related: [natural-rights, social-contract-hobbes, human-nature, authority-civil-disobedience, duty-obligation, moral-legal-rights, positive-negative-rights, modus-ponens, hidden-premise]
 sources: [locke-second-treatise, hobbes-leviathan, sep-locke-political, sep-authority, human-rights-documents, thinker-dates]
 ---
@@ -14,6 +14,13 @@ sources: [locke-second-treatise, hobbes-leviathan, sep-locke-political, sep-auth
 **John Locke (1632–1704) argued in the *Second Treatise of Government* (1689; dated 1690) that people have natural rights to life, liberty and property before any government exists. They agree to form a political society only to protect those rights better. So government's power is limited by its purpose, and a government that breaks this trust may be resisted and replaced.** Locke's account of how people come to own things, the labour theory of property, is part of the same argument.
 
 The *Two Treatises* were published anonymously. Quotations are from the *Second Treatise*, cited by Locke's own section numbers (§), with his spelling.
+
+```fig
+file: two-treatises-1690-title-page.jpg
+alt: Printed title page reading Two Treatises of Government: In the former, The false Principles, and Foundation of Sir Robert Filmer, And his Followers, are Detected and Overthrown. The latter is an Essay concerning the True Original, Extent, and End of Civil Government. London, Printed for Awnsham Churchill, at the Black Swan in Ave-Mary-Lane, by Amen-Corner, 1690. No author is named.
+caption: Title page of Two Treatises of Government (London, 1690). No author is named on it.
+credit: Via Wikimedia Commons. Public domain in Australia.
+```
 
 <!-- tab: Key ideas -->
 ## 1. A state of nature with a law of nature

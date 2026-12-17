@@ -4,7 +4,7 @@ title: Anarchism
 type: theory
 units: [4]
 section: political-philosophy
-status: approved
+status: checked
 related: [authority-civil-disobedience, human-nature, positive-negative-freedom, libertarianism, socialism, democracy, social-contract-hobbes, modus-ponens, hidden-premise]
 sources: [sep-anarchism, sep-libertarianism, sep-nozick, bakunin-god-and-the-state, rothbard-new-liberty, engels-socialism-utopian-scientific, thinker-dates-pp]
 ---
@@ -26,6 +26,13 @@ Andrew Fiala's entry in the *Stanford Encyclopedia of Philosophy* defines anarch
 ## Bakunin: authority, privilege and the state
 
 Bakunin wrote "from within the global socialist movement", responding to "a Marxist and Hegelian view of the state" (Fiala). His *God and the State* was published after his death; quotations below are from the Mother Earth edition.
+
+```fig
+file: dieu-et-letat-1882-title-page.jpg
+alt: Printed title page reading Dieu et l’État par Michel Bakounine, Genève, Imprimerie Jurassienne, 1882.
+caption: Title page of Dieu et l’État (God and the State), Geneva, 1882, published after Bakunin’s death.
+credit: Via Wikimedia Commons. Public domain in Australia.
+```
 
 **Human development.** Bakunin names "three fundamental principles" of human development: "(1) _human animality_; (2) _thought_; and (3) _rebellion_. To the first properly corresponds _social and private economy_; to the second, _science_; to the third, _liberty_." Humanity, for Bakunin, grows by thinking and by rebelling against authority.
 

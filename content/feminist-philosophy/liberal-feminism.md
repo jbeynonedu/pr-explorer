@@ -4,7 +4,7 @@ title: Liberal feminism
 type: term
 units: [3]
 section: feminist-philosophy
-status: approved
+status: checked
 related: [feminist-philosophy, nussbaum, mackinnon, radical-feminism, kantian-ethics, utilitarianism, modus-ponens, valid]
 sources: [sep-liberal-feminism, mill-1869, taylor-mill-1851, wollstonecraft-1792, sep-wollstonecraft, okin-1989, nussbaum-1999, mackinnon-1987, thinker-dates]
 ---
@@ -41,6 +41,13 @@ This is [modus ponens](modus-ponens), so it is [valid](valid). Much early libera
 ## The founders: Wollstonecraft and the Mills
 
 **Mary Wollstonecraft** (1759–1797) argued in *A Vindication of the Rights of Woman* (1792) that virtue depends on reason: "it is a farce to call any being virtuous whose virtues do not result from the exercise of its own reason" (ch. II). She attributed women's apparent weakness, in part, to "a false system of education, gathered from the books written on this subject by men", who were "more anxious to make them alluring mistresses than rational wives" (Introduction). So women should be educated as rational human beings. Her book criticises existing ideas about educating women, "most notably Rousseau's Emile (1762)", as the *Stanford Encyclopedia of Philosophy* puts it. Jean-Jacques Rousseau (1712–1778) had warned that educated women would have less power over men; she replied: "This is the very point I aim at. I do not wish them to have power over men; but over themselves" (ch. IV).
+
+```fig
+file: vindication-1792-title-page.jpg
+alt: Printed title page reading A Vindication of the Rights of Woman: with Strictures on Political and Moral Subjects, by Mary Wollstonecraft, printed at Boston by Peter Edes for Thomas and Andrews, MDCCXCII.
+caption: Title page of the first American edition of A Vindication of the Rights of Woman (Boston, 1792).
+credit: Library of Congress copy, via Wikimedia Commons. Public domain in Australia.
+```
 
 **John Stuart Mill** (1806–1873) made the same point about nature and upbringing in *The Subjection of Women* (1869):
 

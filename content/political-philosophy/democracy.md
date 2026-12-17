@@ -4,7 +4,7 @@ title: Democracy
 type: term
 units: [4]
 section: political-philosophy
-status: approved
+status: checked
 related: [authority-civil-disobedience, formal-substantive-equality, positive-negative-freedom, harm-principle, anarchism, socialism, social-liberalism, hidden-premise]
 sources: [sep-democracy, plato-republic, mill-representative-government, mill-on-liberty, bakunin-god-and-the-state, marx-engels-manifesto, aec-compulsory-voting, thinker-dates-pp]
 ---
@@ -21,6 +21,13 @@ Tom Christiano and Sameer Bajaj's entry in the *Stanford Encyclopedia of Philoso
 
 - **Direct democracy:** citizens make the laws themselves. "Athenian democracy involved direct democracy for the making of laws and sortition for the choice of officials" (Christiano and Bajaj). Sortition is choosing officials by lot.
 - **Representative democracy:** citizens elect representatives who make the laws. John Stuart Mill (1806–1873) argued in *Considerations on Representative Government* (1861) that "this ideally best form of government will be found in some one or other variety of the Representative System" (ch. II).
+
+```fig
+file: representative-government-1861-title-page.jpg
+alt: Printed title page reading Considerations on Representative Government, by John Stuart Mill, London, Parker, Son, and Bourn, West Strand, MDCCCLXI, with handwritten owners’ names at the top.
+caption: Title page of Considerations on Representative Government (London, 1861).
+credit: Via Wikimedia Commons. Public domain in Australia.
+```
 
 **An Australian example.** Australia is a representative democracy in which voting is compulsory. The *Commonwealth Electoral Act 1918*, s 245(1), states: "It shall be the duty of every elector to vote at each election". The Australian Electoral Commission (AEC), which states that it has no official view, summarises the debate: "Proponents of compulsory voting argue that voting is a civic duty comparable to other duties citizens perform, such as taxation, compulsory education and jury duty", while "Opponents argue that it is an infringement of liberty to force people to vote, and that the ill informed and those with little interest in politics are forced to the polls."
 
