@@ -4,7 +4,7 @@ title: Libertarianism
 type: theory
 units: [4]
 section: political-philosophy
-status: checked
+status: approved
 related: [social-contract-locke, natural-rights, positive-negative-freedom, positive-negative-rights, justice-equity-fairness, formal-substantive-equality, social-liberalism, anarchism, socialism, veil-of-ignorance, hidden-premise]
 sources: [locke-second-treatise, sep-libertarianism, sep-nozick, sep-justice-distributive, sep-equality, rothbard-new-liberty, rawls-tj, thinker-dates-pp]
 ---

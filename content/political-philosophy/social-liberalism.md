@@ -4,7 +4,7 @@ title: Social liberalism
 type: theory
 units: [4]
 section: political-philosophy
-status: checked
+status: approved
 related: [veil-of-ignorance, positive-negative-freedom, formal-substantive-equality, justice-equity-fairness, libertarianism, socialism, harm-principle, liberal-feminism, hidden-premise]
 sources: [green-liberal-legislation, green-political-obligation, sep-green, sep-liberty, rawls-tj, sep-equality, sep-justice-distributive, sep-nozick, sep-socialism, thinker-dates-pp]
 ---

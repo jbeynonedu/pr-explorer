@@ -4,7 +4,7 @@ title: Popper's demarcation problem
 type: argument
 units: [2]
 section: philosophy-of-science
-status: checked
+status: approved
 related: [falsification, pseudoscience, hypothetico-deductive, modus-tollens, hypothetical-syllogism, necessary-sufficient, induction-in-science, empiricism, reasoning-in-science]
 sources: [popper-conjectures-refutations, popper-lsd, kuhn-1970, lakatos-science-pseudoscience, laudan-1983, sep-pseudo-science, thinker-dates]
 ---
@@ -42,9 +42,9 @@ Einstein's theory was different. It predicted that starlight passing near the su
 
 ```fig
 file: eclipse-1919-positive.jpg
-alt: Photograph of a total solar eclipse, showing the dark disc and the corona, with a few short white dashes near the edges.
-caption: A photograph of the 1919 total solar eclipse, labelled a “positive” in the source record.
-credit: Via Wikimedia Commons; expedition, photographer and rights basis to be confirmed.
+alt: Photograph of a total solar eclipse, showing the dark disc and the corona, with short white dashes marking the positions of stars.
+caption: A photograph of the total solar eclipse of 29 May 1919, taken at Sobral with a 4-inch lens, printed as a positive. Short white dashes mark the positions of stars.
+credit: Plate 1 in Dyson, Eddington and Davidson, Philosophical Transactions of the Royal Society A (1920); photograph taken 1919. Via Wikimedia Commons. Public domain in Australia (photograph taken before 1955).
 ```
 
 ## The criterion

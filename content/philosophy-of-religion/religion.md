@@ -4,7 +4,7 @@ title: Religion
 type: term
 units: [2]
 section: philosophy-of-religion
-status: checked
+status: approved
 related: [god, ontological-argument, cosmological-argument, teleological-argument, problem-of-evil, necessary-sufficient, credible, falsification, pseudoscience, morality]
 sources: [sep-concept-of-religion, sep-concepts-of-god, abs-census-2021, kierkegaard-fear-trembling, sep-kierkegaard, pascal-pensees-krailsheimer, sep-pascal-wager, flew-falsification, law-2023]
 ---

@@ -33,3 +33,9 @@ Australia has no general fair use. Working assumption: published works are in th
 - Credit lines for `remember-belgium-poster`, `brandreth-allcock-ad` and `eclipse-1919-positive` say "to be confirmed": John (or a later chat with browser access) must check the Commons file pages for source, date, maker and licence tag. The eclipse credit must rest on "photograph taken in 1919", not on authors of the 1920 report; whether the plate is Sobral or Principe is unconfirmed.
 - Reproduction conditions of the British Museum and AWM are separate from copyright expiry.
 - Hobbes frontispiece: attribution to Bosse is conventional.
+
+## Commons file pages confirmed (18 Dec 2026)
+Read in the cloud browser:
+- `remember-belgium-poster.jpg`: British; published by the Parliamentary Recruiting Committee, London, Poster No. 16, March 1915 (Commons date field 1914); printer Henry Jenkinson Ltd, Kirkstall, Leeds; collections AWM ARTV00843, National Army Museum, Library of Congress. Commons licence: public domain (anonymous, life+70 or fewer). Scan by Jean-Pol Grandmont, released with no separate licence. Anonymous work published 1915: expired in Australia.
+- `brandreth-allcock-ad.jpg`: Commons: poster, circa 1885 "per source", unknown author, source Westchester County Archives; tagged PD-US-expired. Anonymous work published c. 1885: expired in Australia.
+- `eclipse-1919-positive.jpg`: Commons: 29 May 1919; Plate 1 of Dyson, Eddington and Davidson (1920), Phil. Trans. R. Soc. A; caption quoted there: "a half-tone reproduction of one of the negatives taken with the 4-inch lens at Sobral. This shows the position of the stars". Photograph taken before 1955: expired in Australia. Photographer not named, so not credited.

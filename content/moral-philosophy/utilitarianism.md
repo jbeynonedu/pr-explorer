@@ -4,7 +4,7 @@ title: Utilitarianism
 type: theory
 units: [3]
 section: moral-philosophy
-status: checked
+status: approved
 related: [happiness, suffering, value, right, good, kantian-ethics, virtue-ethics, hypothetical-syllogism, modus-ponens, is-ought, composition-division, valid, sound, plausible, credible]
 sources: [bentham-ipml, bentham-rationale-of-reward, mill-utilitarianism, harsanyi-1977, singer-practical-ethics, nozick-1974, rawls-1971, foot-1967, thomson-1976-1985, williams-1973, sep-consequentialism, sep-rule-consequentialism, iep-experience-machine, sep-mill, iep-mill-ethics, sep-well-being, sep-bernard-williams, facial-recognition, thinker-dates]
 ---

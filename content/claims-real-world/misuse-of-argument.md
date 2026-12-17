@@ -4,7 +4,7 @@ title: Use and misuse of argument
 type: term
 units: [1]
 section: claims-real-world
-status: checked
+status: approved
 related: [justification-persuasion, cognitive-bias, confirmation-bias, credible, straw-man, ad-hominem, slippery-slope, ad-populum, ad-verecundiam, appeal-to-nature, ad-misericordiam, strong-weak]
 sources: [bland-reason-ch4-relevance, bland-reason-ch5-charity, acl-s18, accc-false-misleading, ucsf-bw-1969]
 ---
@@ -84,8 +84,8 @@ With the hidden premise written in, the argument is valid, so everything rests o
 ```fig
 file: brandreth-allcock-ad.jpg
 alt: Colour advertisement showing a child and a dog sitting on a jetty, with an Allcock’s Porous Plaster on the child’s back; text reads Allcock’s Porous Plasters are the best, and Brandreth’s Pills.
-caption: A printed advertisement for plasters and pills. Its text claims that the plasters “are the best”.
-credit: Advertisement for Allcock’s Porous Plasters and Brandreth’s Pills, via Wikimedia Commons; date and maker to be confirmed. Rights basis to be confirmed.
+caption: A patent-medicine poster from about 1885. Its text claims that the plasters “are the best”.
+credit: Advertising poster for Allcock’s Porous Plasters and Brandreth’s Pills, United States, about 1885, author unknown; Westchester County Archives, via Wikimedia Commons. Public domain in Australia.
 ```
 
 Other common techniques have their own entries: the [illicit appeal to nature](appeal-to-nature) and the illicit appeal to emotion, such as fear ([ad misericordiam](ad-misericordiam)).

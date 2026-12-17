@@ -4,7 +4,7 @@ title: The problem of evil and suffering
 type: argument
 units: [2]
 section: philosophy-of-religion
-status: checked
+status: approved
 related: [evil, god, omnipotence, omniscience, benevolence, good, valid, sound, modus-tollens, hidden-premise, deductive-vs-inductive, free-will, suffering]
 sources: [hume-dialogues, sep-problem-of-evil, iep-logical-problem-of-evil, iep-evidential-problem-of-evil, aquinas-summa, augustine-privation, thinker-dates]
 ---

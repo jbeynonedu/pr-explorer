@@ -4,7 +4,7 @@ title: The hypothetico-deductive method
 type: term
 units: [2]
 section: philosophy-of-science
-status: checked
+status: approved
 related: [hypothesis, falsification, modus-tollens, affirming-the-consequent, reasoning-in-science, induction-in-science, popper-demarcation, cause, fallibility]
 sources: [hempel-pns, popper-lsd, popper-conjectures-refutations, sep-confirmation]
 ---
@@ -105,7 +105,7 @@ caption: Deaths from childbed fever in the two maternity divisions. Hand-washing
 credit: Data: Hempel, Philosophy of Natural Science (1966), ch. 2, pp. 3, 5. Drawn for this Explorer.
 ```
 
-**Rejected hypotheses.** Some current explanations conflicted with known facts: for example, the Second Division was more crowded, not less. Others he tested. One held that dread at the priest's appearance, preceded by an attendant ringing a bell, made patients ill. *Prediction:* if the priest comes by another route, without the bell, deaths will fall. The priest did so; deaths did not fall, so the hypothesis was rejected (modus tollens). Delivering women on their sides, as in the Second Division, made no difference either.
+**Rejected hypotheses.** Some current explanations conflicted with known facts: for example, the Second Division was more crowded, not less. Others he tested. One held that dread at the priest's appearance, preceded by an attendant ringing a bell, made patients ill. *Prediction:* if the priest comes by another route, without the bell, deaths will fall. The priest did so; deaths did not fall, so the hypothesis was rejected (modus tollens). Delivering women on their sides in the First Division made no difference either.
 
 **A new hypothesis.** In 1847 a colleague, Kolletschka, died after a puncture wound in the finger from a student's scalpel during an autopsy, with symptoms like those of childbed fever. Semmelweis concluded that "cadaveric matter" carried on the hands of doctors and students, who came straight from dissections to examine women, was causing the fever. (The Second Division was staffed by midwives, who did not dissect.)
 
