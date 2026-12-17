@@ -11,7 +11,7 @@ sources: [locke-second-treatise, hobbes-leviathan, bentham-anarchical-fallacies,
 
 # Natural rights and human rights
 
-***Natural rights* are rights that people have by nature, independently of any law or government: rights that laws should recognise, not rights that laws create. *Human rights* are rights that every human being has simply as a human being. The two ideas are related: both claim rights that hold independently of any particular law, though the Universal Declaration of Human Rights (1948) speaks of "inherent dignity" rather than of natural law or God.** Whether such rights exist, what grounds them, and who can hold them, are open questions.
+***Natural rights* are rights that people have by nature, independently of any law or government: rights that laws should recognise, not rights that laws create. *Human rights* are rights that every human being has simply as a human being. The two ideas are related: both claim rights that hold independently of any particular law, and the Universal Declaration of Human Rights (1948) grounds human rights in "the inherent dignity" of "all members of the human family".** Whether such rights exist, what grounds them, and who can hold them, are open questions.
 
 <!-- tab: Natural rights -->
 ## The idea
@@ -71,7 +71,7 @@ Documents like these differ in status:
 
 In Australia, the Australian Human Rights Commission notes that "Australia lacks a Bill of Rights, but there are safeguards through the Constitution and legislation." The ACT, Victoria and Queensland have human rights Acts. Queensland's *Human Rights Act 2019* recognises "The inherent dignity and worth of all human beings" and "The equal and inalienable human rights of all human beings" (Preamble).
 
-Whether Australia should have a national human rights Act is debated. The Australian Human Rights Commission argues that "The Australian Government should introduce a national Human Rights Act." Objections it reports and responds to include that power would be "transferred from the democratically-elected Parliament to unelected judges" (*Human rights – what do I need to know?*, 2008).
+Whether Australia should have a national human rights Act is debated. The Australian Human Rights Commission argues that "The Australian Government should introduce a national Human Rights Act" (Australian Human Rights Assessment, 2026). Objections it reports and responds to include that power would be "transferred from the democratically-elected Parliament to unelected judges" (*Human rights – what do I need to know?*, 2008).
 
 <!-- tab: Objections and replies -->
 ## 1. There are no natural rights (Bentham)
@@ -96,7 +96,7 @@ O'Neill (1996, 2005) argues that some supposed natural rights, such as a natural
 
 Wenar's survey reports critics who argue that there are no human rights at all (Geuss), and that "in postcolonial contexts human rights language is conceptually impoverished or distorting" (Flikschuh; Hope). Others criticise liberalism's "racialized and gendered oppression and exclusion", of which rights are one part (Mills; Schwartzman).
 
-*Response:* The UDHR presents itself as "a common standard of achievement for all peoples and all nations". Whether a standard drafted in 1948 can be universal, or whether it carries the assumptions of particular traditions, is one of the main questions in evaluating human rights claims.
+*Reply:* The UDHR presents itself as "a common standard of achievement for all peoples and all nations". Whether a standard drafted in 1948 can be universal, or whether it carries the assumptions of particular traditions, is one of the main questions in evaluating human rights claims.
 
 <!-- tab: Who can have rights? -->
 ## Extending rights
@@ -105,7 +105,7 @@ Who or what can hold rights is a live question. Answers depend on what grounds r
 
 ## Animals
 
-Peter Singer's (born 1946) principle of equal consideration of interests holds that "we give equal weight in our moral deliberations to the like interests of all those affected by our actions" (*Practical Ethics*, 1993, p. 21), including animals who can suffer (see [suffering](suffering)). John Rawls (1921–2002) held that "it is wrong to be cruel to animals" and that their capacity for pleasure and pain "imposes duties of compassion and humanity", but that these beliefs are "outside the scope of the theory of justice" (*A Theory of Justice*, rev. edn 1999, p. 448). A view tying rights to contracts faces a further problem: Hobbes held that "To make covenants with brute beasts, is impossible" (*Leviathan*, ch. XIV, para. 22).
+The principle of equal consideration of interests proposed by Peter Singer (born 1946) holds that "we give equal weight in our moral deliberations to the like interests of all those affected by our actions" (*Practical Ethics*, 1993, p. 21), including animals who can suffer (see [suffering](suffering)). John Rawls (1921–2002) held that "it is wrong to be cruel to animals" and that their capacity for pleasure and pain "imposes duties of compassion and humanity", but that these beliefs are "outside the scope of the theory of justice" (*A Theory of Justice*, rev. edn 1999, p. 448). A view tying rights to contracts faces a further problem: Hobbes held that "To make covenants with brute beasts, is impossible" (*Leviathan*, ch. XIV, para. 22).
 
 ## The environment
 

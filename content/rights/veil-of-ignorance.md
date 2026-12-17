@@ -96,7 +96,7 @@ John Harsanyi (1920–2000) argued that under complete uncertainty it is more ra
 
 ## 2. No one can choose without knowing their ends (communitarian critics)
 
-Alasdair MacIntyre (1929–2025) and Michael Sandel are among critics (in works of 1981 and 1982) who argue that the parties could not make a rational choice at all, "since we cannot decide upon ethical principles without knowing our primary purposes in life, the values of community, or certain other final ends and commitments" (Freeman's summary). On this view the person behind the veil is too thin to be a chooser.
+Alasdair MacIntyre (1929–2025) and Sandel are among critics (in works of 1981 and 1982) who argue that the parties could not make a rational choice at all, "since we cannot decide upon ethical principles without knowing our primary purposes in life, the values of community, or certain other final ends and commitments" (Freeman's summary). On this view the person behind the veil is too thin to be a chooser.
 
 *Reply:* Rawls holds that the parties know they have a plan of life even though they do not know what it is: "while they know that they have some rational plan of life, they do not know the details of this plan" (p. 123). They also know general facts about society, and assume that they prefer more of the basic goods any plan needs rather than less (p. 123).
 

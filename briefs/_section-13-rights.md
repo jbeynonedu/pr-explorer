@@ -71,3 +71,8 @@ All 10 entries in `content/rights/`, in tracker order. Sources added at drafting
 - Te Awa Tupua lines to re-verify against legislation.govt.nz.
 - King: one version (UPenn) quoted; John's unit version differs.
 - Stone described from secondary sources only.
+
+## Checked (17 Dec 2026)
+Three independent checkers (key terms; Hobbes and Locke; Mill, Rawls, natural rights) and one re-checker (all changed text). Every quotation checked by script against the packs, the Standard Ebooks / Gutenberg texts and John's Rawls PDF; every validity claim by truth table or finite model. Fixes: invalid or loosely worded standard forms repaired (Hobbes second argument, Locke core and labour arguments, Rawls, natural rights, Mill's utility argument note); unsourced items cut or sourced (Civil War date, Pateman p. 6 → p. 2, Thoreau jail/poll tax via Delmas, PAA ss 4, 8(1), 10(2)(c)); Hobbes XVIII.5 "protestation" quoted in context and XXI.17 exception added; Freeman typo, Brink wording, Rawls "these beliefs" (p. 448), Mill IV.4 scope; first names not in packs removed (O'Neill etc. in citation style). Pack additions under "Added at Checked". Rows set to `checked`; review preview rebuilt.
+
+**Open for John:** living authors without dates (Pateman, Singer "born 1946" per the approved neighbours, Sandel, Tully, Waldron); entries over brief length (accepted by John 17 Dec, "happy with all that"); Thoreau text variant (PG #71 "then I say" vs 71-0 "then, I say"); *Crito* Stephanus numbers not given.

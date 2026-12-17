@@ -88,7 +88,7 @@ Mill's reasons for premise 1 come from utility:
 C. The rule that best serves utility permits interference only to prevent harm to others.
 ```
 
-This argument is harder to classify. As set out, the conclusion does not follow with certainty: premises 2 and 3 do not rule out that some *other* ground for interference might serve utility in some cases. To make it valid, a [hidden premise](hidden-premise) is needed, for example: "No ground for interference other than harm prevention serves utility better than liberty." With that hidden premise, premise 1 of the main argument follows on its own, so premises 2 and 3 show why Mill thinks the hidden premise is true rather than doing deductive work. Objection 4 below presses the point: if utility is the ultimate test, why not allow interference whenever it does more good than harm?
+This argument is harder to classify. As set out, the conclusion does not follow with certainty: premises 2 and 3 do not rule out that some *other* ground for interference might serve utility in some cases. To make it valid, a [hidden premise](hidden-premise) is needed, for example: "No ground for interference other than harm prevention serves utility better than liberty." With that hidden premise, premise 1 of the main argument follows from this argument's premise 1 and the hidden premise alone, so premises 2 and 3 show why Mill thinks the hidden premise is true rather than doing deductive work. Objection 4 below presses the point: if utility is the ultimate test, why not allow interference whenever it does more good than harm?
 
 ## Argument map
 
@@ -133,13 +133,13 @@ The principle depends on what "harm" means. If any distress counts, almost every
 
 Mill allows that "offences against decency" done in public may be prohibited, though he himself places them "within the category of offences against others" (ch. V, para. 7); whether that fits premise 1 is a matter of interpretation. More clearly, as Brink notes, he allows "paternalistic restrictions on selling oneself into slavery (V 11)". Brink concludes that "the harm principle is not in fact Mill's only principle", because utility is needed to decide which harms to prevent.
 
-*Response:* Defenders can accept that harm prevention is not a *sufficient* condition for interference. Brink notes that "Mill does appear to claim that it is necessary", but argues that, because of the slavery case, "the necessity claim is still false". Whether the slavery exception can be reconciled with the principle remains an open question.
+*Reply:* Defenders can accept that harm prevention is not a *sufficient* condition for interference. Brink notes that "Mill does appear to claim that it is necessary", but argues that, because of the slavery case, "the necessity claim is still false". Whether the slavery exception can be reconciled with the principle remains an open question.
 
 ## 4. A question about the foundation: could utility justify more interference?
 
 If utility is "the ultimate appeal", interference with self-regarding conduct might sometimes produce more happiness than liberty would. Then the harm principle would not follow from utility.
 
-*Reply:* Mill's case is that, in the long run and "in the largest sense", each person "is the person most interested in his own well-being" and has "means of knowledge immeasurably surpassing those that can be possessed by anyone else" (ch. IV, para. 4), and that liberty is needed for discussion, individuality and progress (chs. II–III). Whether this is true is partly an empirical question.
+*Reply:* Mill's case is that, in the long run and "in the largest sense", each person "is the person most interested in his own well-being", and that "with respect to his own feelings and circumstances, the most ordinary man or woman has means of knowledge immeasurably surpassing those that can be possessed by anyone else" (ch. IV, para. 4), and that liberty is needed for discussion, individuality and progress (chs. II–III). Whether this is true is partly an empirical question.
 
 <!-- tab: Evaluating it -->
 ## How to evaluate the harm principle

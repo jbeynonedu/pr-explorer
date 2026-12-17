@@ -99,7 +99,7 @@ IC. N ⊃ L
 ## A second argument: why subjects may not resist
 
 ```sf
-1. Each subject has authorised all the sovereign's actions (the covenant).
+1. The sovereign acts by authority from each subject (the covenant).
 2. Whoever acts by authority from another does no injury to the one by whose authority they act.
 C. The sovereign's actions do no injury to any subject.
 ```
@@ -161,7 +161,7 @@ On Hobbes's view, a subject has almost no rights against the sovereign: libertie
 3. **Premise 4 and the conclusion (what kind of sovereign).** This is where Locke presses. Is a sovereign that subjects cannot hold to account the *only* way out, or would a limited government with rights for subjects do as well?
 4. **Hidden premise 5.** Do rational people always choose security first? What about people who value liberty, or religion, more than their lives?
 5. **Consent.** Does the conclusion show that people *have* an obligation to obey, or only that they *would* agree? Is a hypothetical agreement binding?
-6. **The limits.** Is Hobbes consistent in giving subjects an inalienable right to resist being killed, and allowing the already condemned to defend one another, while denying any liberty to resist the sovereign in defence of others?
+6. **The limits.** Is Hobbes consistent in giving subjects an inalienable right to resist being killed, and allowing those who have already resisted unjustly and expect death to defend one another (unless offered a pardon), while denying any liberty to resist the sovereign in defence of others?
 
 ## Questions to explore
 
